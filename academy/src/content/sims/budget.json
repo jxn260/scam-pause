@@ -1,0 +1,43 @@
+{
+  "disclaimer": "Fictional practice budget. Categories, amounts, rates, vendors and the approval threshold are invented for training and are not any company's policy.",
+  "quarter": "Q3, Central Texas practice submarket",
+  "quoteThreshold": 2500,
+  "categories": [
+    { "id": "lighting", "name": "Lighting", "budget": 18000, "committed": 11200 },
+    { "id": "access", "name": "Access & gates", "budget": 9000, "committed": 6100 },
+    { "id": "cleaning", "name": "Cleaning", "budget": 12000, "committed": 9000 },
+    { "id": "signage", "name": "Signage", "budget": 4000, "committed": 1500 },
+    { "id": "damage", "name": "Damage repair", "budget": 7000, "committed": 5200 }
+  ],
+  "pos": [
+    { "id": "PO-1001", "vendor": "Lumen Facility Services", "category": "lighting", "rates": { "Labor (hour)": 95, "Lift rental (day)": 350, "LED fixture": 420 } },
+    { "id": "PO-1002", "vendor": "SparkleCo Cleaning", "category": "cleaning", "rates": { "Cleaning visit": 85 } },
+    { "id": "PO-1003", "vendor": "GateWorks", "category": "access", "rates": { "Labor (hour)": 110, "Gate motor": 1450 } },
+    { "id": "PO-1004", "vendor": "SignRight", "category": "signage", "rates": { "Sign panel": 640, "Labor (hour)": 80 } }
+  ],
+  "paidInvoiceNumbers": ["L-2207"],
+  "errorTypes": [
+    { "id": "duplicate", "label": "Duplicate (already paid)" },
+    { "id": "wrong_rate", "label": "Rate doesn't match the PO" },
+    { "id": "work_not_done", "label": "Billed work not done or not received" },
+    { "id": "missing_po", "label": "No valid PO" },
+    { "id": "math_error", "label": "Math or total error" }
+  ],
+  "items": [
+    { "kind": "po", "id": "R1", "vendor": "Lumen Facility Services", "category": "lighting", "amount": 3100, "hasQuote": true, "approvedVendor": true, "inScope": true, "urgent": true, "text": "Replace 4 failed pole heads at Site C (the lot is partly dark). Quote attached." },
+    { "kind": "invoice", "id": "INV-A", "invoiceNo": "L-2231", "vendor": "Lumen Facility Services", "poId": "PO-1001", "lines": [ { "item": "Labor (hour)", "qty": 6, "rate": 95 }, { "item": "Lift rental (day)", "qty": 1, "rate": 350 }, { "item": "LED fixture", "qty": 2, "rate": 420 } ], "statedTotal": 1760, "received": { "Labor (hour)": 6, "Lift rental (day)": 1, "LED fixture": 2 } },
+    { "kind": "po", "id": "R2", "vendor": "SparkleCo Cleaning", "category": "cleaning", "amount": 4800, "hasQuote": true, "approvedVendor": true, "inScope": true, "urgent": false, "text": "Add weekly pressure washing at all sites for the rest of the quarter. Nice to have, not tied to a complaint trend." },
+    { "kind": "invoice", "id": "INV-B", "invoiceNo": "L-2207", "vendor": "Lumen Facility Services", "poId": "PO-1001", "lines": [ { "item": "Labor (hour)", "qty": 4, "rate": 95 }, { "item": "LED fixture", "qty": 1, "rate": 420 } ], "statedTotal": 800, "received": { "Labor (hour)": 4, "LED fixture": 1 } },
+    { "kind": "invoice", "id": "INV-C", "invoiceNo": "SC-0918", "vendor": "SparkleCo Cleaning", "poId": "PO-1002", "lines": [ { "item": "Cleaning visit", "qty": 12, "rate": 95 } ], "statedTotal": 1140, "received": { "Cleaning visit": 12 } },
+    { "kind": "po", "id": "R3", "vendor": "GateWorks", "category": "access", "amount": 3400, "hasQuote": true, "approvedVendor": true, "inScope": true, "urgent": true, "text": "Emergency gate motor replacement at Site D. The gate is stuck closed and the site is effectively down." },
+    { "kind": "invoice", "id": "INV-D", "invoiceNo": "GW-5512", "vendor": "GateWorks", "poId": "PO-1003", "lines": [ { "item": "Labor (hour)", "qty": 4, "rate": 110 }, { "item": "Gate motor", "qty": 1, "rate": 1450 } ], "statedTotal": 1890, "received": { "Labor (hour)": 4, "Gate motor": 0 } },
+    { "kind": "po", "id": "R4", "vendor": "QuickFix LLC", "category": "damage", "amount": 2800, "hasQuote": false, "approvedVendor": false, "inScope": true, "urgent": false, "text": "Replace two bollards at Site G. A new vendor emailed directly. No quote breakdown and no COI on file." },
+    { "kind": "invoice", "id": "INV-E", "invoiceNo": "PP-311", "vendor": "Patch & Pave", "poId": null, "lines": [ { "item": "Asphalt patch", "qty": 1, "rate": 2300 } ], "statedTotal": 2300, "received": { "Asphalt patch": 1 } },
+    { "kind": "po", "id": "R5", "vendor": "SignRight", "category": "signage", "amount": 1900, "hasQuote": true, "approvedVendor": true, "inScope": true, "urgent": false, "text": "Wayfinding signs for new Site H, where drivers can't find the chargers. Quote attached." },
+    { "kind": "invoice", "id": "INV-F", "invoiceNo": "SR-207", "vendor": "SignRight", "poId": "PO-1004", "lines": [ { "item": "Sign panel", "qty": 2, "rate": 640 }, { "item": "Labor (hour)", "qty": 2, "rate": 80 } ], "statedTotal": 1540, "received": { "Sign panel": 2, "Labor (hour)": 2 } },
+    { "kind": "po", "id": "R6", "vendor": "SparkleCo Cleaning", "category": "cleaning", "amount": 2000, "hasQuote": true, "approvedVendor": true, "inScope": false, "urgent": false, "text": "The host asked if your cleaning vendor could also deep-clean the hotel lobby. Quote attached." },
+    { "kind": "invoice", "id": "INV-G", "invoiceNo": "SC-0931", "vendor": "SparkleCo Cleaning", "poId": "PO-1002", "lines": [ { "item": "Cleaning visit", "qty": 10, "rate": 85 } ], "statedTotal": 850, "received": { "Cleaning visit": 10 } },
+    { "kind": "po", "id": "R7", "vendor": "Lumen Facility Services", "category": "damage", "amount": 1600, "hasQuote": true, "approvedVendor": true, "inScope": true, "urgent": true, "text": "Replace a bent bollard and its cracked base at Site R (an exposed hazard). Quote attached." },
+    { "kind": "invoice", "id": "INV-H", "invoiceNo": "GW-5530", "vendor": "GateWorks", "poId": "PO-1003", "lines": [ { "item": "Labor (hour)", "qty": 6, "rate": 125 } ], "statedTotal": 750, "received": { "Labor (hour)": 3 } }
+  ]
+}

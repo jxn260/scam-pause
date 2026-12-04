@@ -1,0 +1,36 @@
+{
+  "disclaimer": "Fictional practice portfolio. Hosts, numbers, the renewal model and the economics are invented for training.",
+  "months": 12,
+  "actionsPerMonth": 3,
+  "annualBudget": 60000,
+  "revenuePerSession": 14,
+  "upgrades": [
+    { "id": "led", "name": "LED lighting retrofit", "cost": 8000, "health": 15, "amenity": 0.3, "sessions": 0.03, "fixesOldLighting": true },
+    { "id": "canopy", "name": "Shade canopy", "cost": 30000, "health": 0, "amenity": 0.8, "sessions": 0.06 },
+    { "id": "seating", "name": "Seating area", "cost": 6000, "health": 0, "amenity": 0.3, "sessions": 0.01 },
+    { "id": "signage", "name": "Signage + wayfinding", "cost": 3000, "health": 5, "amenity": 0.2, "sessions": 0.02 },
+    { "id": "restroom", "name": "Restroom access agreement", "cost": 0, "health": 0, "amenity": 0.4, "sessions": 0.01, "needsMood": 55 }
+  ],
+  "repairCost": 2500,
+  "costShareCost": 5000,
+  "sites": [
+    { "id": "p1", "name": "Westlake Grand Hotel", "type": "Hotel garage", "stalls": 12, "sessions": 8600, "health": 62, "amenity": 3.4, "mood": 48, "expires": 3, "oldLighting": true, "hiddenIssue": "Gate schedule changed by the new garage operator" },
+    { "id": "p2", "name": "FreshMart Cedar Park", "type": "Grocery", "stalls": 16, "sessions": 11200, "health": 80, "amenity": 4.2, "mood": 74, "expires": 14, "oldLighting": false, "hiddenIssue": null },
+    { "id": "p3", "name": "Hill Country Outlets", "type": "Outlet mall", "stalls": 10, "sessions": 5100, "health": 45, "amenity": 3.0, "mood": 38, "expires": 5, "oldLighting": true, "hiddenIssue": "Two pole lights out; host facilities team frustrated" },
+    { "id": "p4", "name": "Brazos Travel Plaza", "type": "Travel center", "stalls": 20, "sessions": 14600, "health": 70, "amenity": 3.3, "mood": 60, "expires": 8, "oldLighting": false, "hiddenIssue": null },
+    { "id": "p5", "name": "Mueller Commons", "type": "Lounge site (shared amenities)", "stalls": 14, "sessions": 9800, "health": 76, "amenity": 4.4, "mood": 66, "expires": 11, "oldLighting": false, "hiddenIssue": "Lounge cleaning contract lapsed" },
+    { "id": "p6", "name": "Pflugerville Diner", "type": "Restaurant", "stalls": 8, "sessions": 3000, "health": 68, "amenity": 3.6, "mood": 70, "expires": 6, "oldLighting": false, "hiddenIssue": null },
+    { "id": "p7", "name": "Round Rock Plaza", "type": "Retail center", "stalls": 8, "sessions": 1700, "health": 55, "amenity": 2.8, "mood": 35, "expires": 4, "oldLighting": true, "hiddenIssue": "Gas cars routinely park in stalls; host security not enforcing" },
+    { "id": "p8", "name": "Domain Office Tower", "type": "Office garage", "stalls": 10, "sessions": 4200, "health": 73, "amenity": 3.8, "mood": 58, "expires": 9, "oldLighting": false, "hiddenIssue": "Wayfinding sign removed during a lobby remodel" },
+    { "id": "p9", "name": "Kyle Market Square", "type": "Grocery-anchored center", "stalls": 12, "sessions": 6900, "health": 64, "amenity": 3.2, "mood": 52, "expires": 7, "oldLighting": true, "hiddenIssue": null },
+    { "id": "p10", "name": "Lakeline Cinema", "type": "Entertainment", "stalls": 8, "sessions": 2600, "health": 82, "amenity": 3.9, "mood": 77, "expires": 18, "oldLighting": false, "hiddenIssue": null }
+  ],
+  "events": [
+    { "id": "noshow", "text": "Vendor no-show: a lighting repair slipped a week.", "health": -8, "mood": -4 },
+    { "id": "viral", "text": "A viral post complains about the site's condition. The host is embarrassed.", "health": 0, "mood": -10 },
+    { "id": "gm", "text": "New host GM. They don't know the program yet.", "health": 0, "mood": 0, "resetMood": 50 },
+    { "id": "competitor", "text": "A competing charging site opened nearby.", "health": 0, "mood": 0, "sessions": -0.06 },
+    { "id": "heat", "text": "Heat wave: drivers complain about waiting in the sun.", "health": 0, "mood": -3, "ratingHitWithoutShade": 0.2 },
+    { "id": "praise", "text": "The host received positive feedback from drivers who shop there.", "health": 0, "mood": 8 }
+  ]
+}
