@@ -1,0 +1,297 @@
+{
+  "id": "m3",
+  "number": 3,
+  "title": "Operations, data & customer experience",
+  "description": "Triage site issues, do the SLA and Pareto math, keep app data true to the site, and turn ticket patterns into preventative maintenance campaigns. All examples use fictional practice data.",
+  "lessons": [
+    {
+      "id": "m3-l1",
+      "title": "Ticket triage: from noise to a next step",
+      "minutes": 8,
+      "competencies": [
+        "siteIssues",
+        "customerExperience"
+      ],
+      "summary": "Turn every incoming site issue into five fields (category, severity, customer impact, owner, next step) so nothing sits unowned.",
+      "sections": [
+        {
+          "heading": "Why triage is the job",
+          "body": "A market asset manager in charging operations sees issues arrive from many directions: driver feedback, site host calls and emails, social media posts, field techs, and internal teams. The posting for this kind of role measures success on **time to resolution** and **quality of resolution**. Both start at triage. A ticket that is mis-categorized goes to the wrong vendor. A ticket with the wrong severity waits behind trivia. A ticket with no owner simply ages.\n\nTriage is not fixing. It is the fast, disciplined act of deciding **what this is, how bad it is, who owns it, and what happens next**, ideally within minutes of the ticket landing. Industry service-management frameworks such as ITIL describe the same idea for IT incidents: log, categorize, prioritize, assign, then resolve. You are applying that pattern to physical sites.\n\nA good rule: no ticket leaves your hands without all five fields filled in. If you cannot fill one, the next step is to get that information, and that next step has a due time."
+        },
+        {
+          "heading": "The five fields",
+          "body": "1. **Category.** What kind of issue is it? Use a short, stable list so data stays clean over time. A practical non-charging list: lighting, access/gate, signage/wayfinding, app or listing info, amenities (restroom, lounge, seating), cleanliness, damage (bollards, wheel stops, curbs, equipment housing), parking/ICE-ing (non-EVs blocking stalls), and safety/security. Charging hardware faults usually belong to a separate service team, so tag and route them rather than working them yourself.\n2. **Severity.** How serious is the condition itself (safety, access, comfort)? See the matrix below.\n3. **Customer impact.** How many drivers does it touch and how badly? A dark lot at a 20-stall site that is busy at night touches far more people than a faded sign at a quiet 6-stall site.\n4. **Owner.** One named person or team, not \"facilities\" or \"someone at the host.\" Owners can be you, a contracted vendor, the site host, or an internal team (service, deployment, digital/app, data).\n5. **Next step with a date.** \"Dispatch lighting vendor, ETA confirmed by 4 pm today\" is a next step. \"Look into it\" is not.\n\nWrite the fields so a teammate could pick up the ticket tomorrow without calling you."
+        },
+        {
+          "heading": "A simple severity matrix",
+          "body": "The matrix below is a **fictional practice framework**, not any company's official policy. Real severity definitions and response targets come from the team's own SLAs. Think of it as two questions: *Is anyone at risk?* and *Can drivers still use the site normally?*\n\n- **Sev 1 (urgent, same day or faster):** an immediate safety risk or the site is effectively unusable. Examples: exposed wiring or a knocked-over bollard near a cabinet, a gate locked during posted open hours so nobody can enter, a fully dark lot at night, a trip or fall hazard in a walkway.\n- **Sev 2 (high, within 1 to 2 days in this practice framework):** the site works but the experience is clearly degraded for many drivers. Examples: half the lights out, app hours wrong so drivers arrive to a locked garage after closing, restroom locked during posted hours, several stalls blocked by construction without notice.\n- **Sev 3 (medium, within about a week):** noticeable but limited. Examples: a single light out, overflowing trash, a damaged wheel stop, unclear wayfinding signage.\n- **Sev 4 (low, batch it):** cosmetic or nice-to-have. Examples: faded paint, a scuffed sign, a request for a new bench.\n\nThen adjust for **customer impact**. A Sev 3 at your highest-volume site on a holiday weekend may deserve Sev 2 treatment. A viral social post does not change the physical severity, but it raises urgency for communication and may raise priority. Keep severity (the condition) separate from priority (the order you work things), and write down why you bumped something."
+        },
+        {
+          "heading": "Owners and next steps that actually move",
+          "body": "Assigning an owner is where tickets most often stall. A few habits help:\n\n- **Route by contract.** If a vendor holds the lighting service agreement, the next step is a work order to that vendor, not an email to the host asking them to call an electrician. If the host maintains the restroom under its agreement, the owner is the host contact by name.\n- **Split mixed tickets.** \"Dark lot and app says 24/7 but gate locks at 11 pm\" is two tickets: lighting (vendor) and app info (digital/data team). Link them so the story stays together.\n- **Set the follow-up for yourself.** Even when someone else owns the fix, you own the outcome. Put a check-in time on the ticket.\n- **Close with evidence.** A photo of the repaired light at night, a confirmation that the listing changed, or the vendor's completion note. Quality of resolution means the problem is truly gone, not just that a ticket was closed.\n\nWatch for **repeat tickets**: the same issue at the same site within a short window, often 30 days in many service teams [verify]. Repeats suggest the fix treated a symptom. They are your input for the root-cause and preventative maintenance lessons later in this module."
+        },
+        {
+          "heading": "Worked example (fictional)",
+          "body": "A fictional driver writes at 9:40 pm: \"Got to the hotel garage site, app says open 24/7, gate arm is down and nobody at the desk. Had 8% battery.\" A second message from a different driver says the same 20 minutes later.\n\n- **Category:** access/gate, plus a linked app-info ticket.\n- **Severity:** Sev 1 for the access ticket. Drivers with low charge cannot reach the stalls during posted hours.\n- **Customer impact:** high. It is night, drivers are low on charge, and there are already two reports.\n- **Owner:** the host's garage operator for tonight's access (named night manager), and the internal digital/data team for the listing hours.\n- **Next step:** call the host night contact now and ask them to open the gate or post an attendant; ask the listing owner to correct hours to match actual access by the next business morning; follow up at 10:30 pm to confirm the gate is open.\n\nNotice the triage took two minutes and produced two owners, two deadlines and one follow-up. That is the rhythm the role rewards."
+        }
+      ],
+      "experienceMap": "You already triage in a regulated, deadline-driven queue at Sun Life: requests from 15+ broker partners across a 30+ account portfolio have to be sorted by urgency, routed to the right internal owner, and turned around inside an SLA you helped cut from 72 hours to 24 to 48 hours. At Samuels & Associates you saw building-service issues (fire safety, HVAC, cleaning) routed to the vendor who held the contract. The gap is physical: you have not yet triaged safety hazards or night-time access failures at an EV site, so practice the severity matrix until judging safety versus comfort is automatic.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "A ticket says: \"Restroom locked, app shows restroom available, lot also has one light out.\" What is the best triage move?",
+          "options": [
+            "Log one ticket under amenities and send it to the host",
+            "Split it into linked tickets: amenity access (host), app info (digital/data), and lighting (lighting vendor), each with an owner and date",
+            "Mark it Sev 1 because the customer is upset",
+            "Close it and wait to see whether more drivers complain"
+          ],
+          "answer": 1,
+          "explanation": "Mixed tickets should be split so each problem has one owner and one next step. Linking them keeps the full customer story visible."
+        },
+        {
+          "type": "order",
+          "prompt": "Put the triage steps in a sensible order for a new incoming ticket.",
+          "items": [
+            "Read the report and confirm the site and location on site",
+            "Assign a category",
+            "Set severity, then adjust priority for customer impact",
+            "Name a single owner",
+            "Write the next step with a due time and your own follow-up"
+          ],
+          "explanation": "Confirm what and where, classify it, judge how bad, decide who, then commit to a dated next step. This mirrors the log, categorize, prioritize, assign pattern used in service management."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: on Friday at 6 pm you get a social post with photos of a faded stall-number sign at a quiet 6-stall site. It has 400 likes. What severity and action fit best?",
+          "options": [
+            "Sev 4 condition; reply or route a reply through the right social/comms channel acknowledging it, and batch the sign fix into the next signage work order",
+            "Sev 1, dispatch a sign vendor tonight",
+            "Ignore it because social media is not a real channel",
+            "Sev 2, ask the host to repaint it this weekend"
+          ],
+          "answer": 0,
+          "explanation": "Severity reflects the physical condition, which is cosmetic. Visibility raises communication urgency, not physical severity. Acknowledge through the proper channel and batch the fix."
+        }
+      ],
+      "interviewNote": "Expect a prompt like \"You have 30 new tickets this morning, walk me through how you handle them.\" Name the five fields and the safety-first rule. A line you could use: \"I don't let a ticket leave my hands without a category, a severity, a named owner and a dated next step, and I separate how bad the condition is from how fast it needs to move.\""
+    },
+    {
+      "id": "m3-l2",
+      "title": "SLA math, Pareto, trends and root causes",
+      "minutes": 10,
+      "competencies": [
+        "dataAnalysis",
+        "siteIssues"
+      ],
+      "summary": "Calculate SLA attainment correctly, find the few categories that drive most tickets, and dig to root causes with 5 whys and a fishbone.",
+      "sections": [
+        {
+          "heading": "SLA math you can do on a napkin",
+          "body": "An SLA (service level agreement) sets a target time to respond or resolve. The basic metrics:\n\n- **SLA attainment rate** = tickets resolved within target / tickets with a target that closed in the period.\n- **Mean time to resolution (MTTR)** = total resolution hours / number of resolved tickets.\n- **Median time to resolution** = the middle value when resolution times are sorted. Medians resist outliers, so report both.\n- **Backlog aging** = how many open tickets are already past target, and by how much.\n\n**Worked example (fictional data).** In one quarter a fictional market closes 127 tickets. 75 met their target.\n\n- SLA rate = 75 / 127 = 0.591, about **59%**.\n- To reach a **90%** target on the same 127 tickets you would need 0.90 x 127 = 114.3, so **115** on time. You are **40 tickets** short.\n\nNotice that the 40 misses rarely spread evenly. If 25 of them are gate tickets waiting on one host, fixing that one relationship moves the rate from 59% to (75 + 25) / 127 = 79%. That is why you segment SLA misses by category, site and owner before proposing anything.\n\nTwo cautions. First, decide whether the clock pauses while waiting on a host or a part, and say so in reports; quiet changes to clock rules make trends meaningless. Second, a high SLA rate with many repeat tickets is a false win."
+        },
+        {
+          "heading": "Pareto: find the vital few",
+          "body": "The Pareto principle (popularized in quality management by Joseph Juran) says a small number of causes typically produce most of the effect. In ticket data that often means two or three categories make up most of the volume. It is a tendency, not a law, so check your own numbers.\n\n**How to build one:** count tickets by category, sort largest to smallest, and add a cumulative percentage column.\n\n**Worked example (fictional, 127 tickets):**\n\n- Lighting 38 (29.9%, cumulative 29.9%)\n- Access/gate 29 (22.8%, cumulative 52.8%)\n- App info 21 (16.5%, cumulative 69.3%)\n- Cleanliness 15 (11.8%, cumulative 81.1%)\n- Amenities 11 (8.7%, cumulative 89.8%)\n- Signage 8 (6.3%, cumulative 96.1%)\n- Damage 5 (3.9%, cumulative 100%)\n\nArithmetic check: 38 + 29 + 21 + 15 + 11 + 8 + 5 = 127. The top three categories are **69%** of volume and the top four are **81%**. A plan that attacks lighting, access and app info addresses most of what drivers experience. Also build a second Pareto weighted by **SLA misses** or **cost**, because the biggest volume category is not always the most expensive or the slowest."
+        },
+        {
+          "heading": "Spotting trends without fooling yourself",
+          "body": "- **Normalize.** 30 tickets at a site with 15,000 monthly sessions is very different from 30 at a site with 1,500. Use tickets per 1,000 sessions. Fictional example: Site A has 30 tickets and 15,000 sessions, so 30 / 15,000 x 1,000 = **2.0 per 1,000**. Site B has 12 tickets and 1,500 sessions, so 12 / 1,500 x 1,000 = **8.0 per 1,000**. Site B is the real outlier.\n- **Compare like periods.** Month over month can mislead because of seasons (shorter days mean more lighting tickets in winter, more heat complaints in summer). Compare to the same period last year when you have it.\n- **Look for step changes.** A jump that starts on a specific date usually has a specific cause: a new site opened, a host changed gate hours, a vendor contract changed.\n- **Use a run chart.** Plot weekly counts in time order. Several points in a row above the average is a signal; a single spike is often noise.\n- **Check the data first.** A spike can come from a category relabel or a duplicate import. Confirm before you escalate."
+        },
+        {
+          "heading": "Root cause tools: 5 whys and fishbone",
+          "body": "**5 whys.** Ask \"why?\" repeatedly until you reach a cause you can actually fix. Five is a guide, not a rule. Fictional example from the hotel garage site:\n\n1. Why did drivers get stuck? The gate was closed at 11:30 pm.\n2. Why was it closed when the app said open? The listing says 24/7, but the garage locks at 11 pm.\n3. Why does the listing say 24/7? Hours were entered from the original site plan at opening.\n4. Why were they not corrected? Nobody validated hours on site during the opening checklist.\n5. Why not? The checklist did not include a night-time access test.\n\nThe root cause is a **process gap** (validation checklist), not \"the gate.\" Fixes: correct the listing now, negotiate after-hours access with the host, and add a night access test to site-opening validation.\n\n**Fishbone (Ishikawa) diagram.** Write the problem at the \"head\" and brainstorm causes along bones. Common manufacturing bones are the 6 Ms (methods, machines, materials, manpower, measurement, mother nature/environment). For sites, a practical adaptation: **People** (host staff, vendor crews), **Process** (checklists, dispatch), **Equipment** (fixtures, gates, photocells), **Environment** (weather, daylight, vandalism), **Information** (app listing, signage), and **Vendors/contracts** (SLAs, response terms). On a phone or in a notebook, list the bones as bullets, then circle the two or three causes with evidence behind them."
+        },
+        {
+          "heading": "Putting it together",
+          "body": "A strong analysis reads in one breath: \"We closed 127 tickets at 59% SLA against a 90% target. Three categories make up 69% of volume. Lighting is concentrated at two older sites, access misses come from one garage whose hours never matched the app, and the damage vendor has no response SLA. Fixing those three root causes recovers most of the 40-ticket gap.\" Every number in that sentence came from the arithmetic above. Interviewers listen for whether your conclusions trace back to the data."
+        }
+      ],
+      "experienceMap": "You have done this kind of work: trend analysis on census and claims data at Sun Life, and you measured your own process change when the automated pricing and reporting workflow cut SLA turnaround from 72 hours to 24 to 48 hours. Reuse that story to show you track before-and-after. What is new is field ticket data, where the causes are physical (fixtures, gates, weather) and you will need site visits to confirm what the data suggests.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "Fictional: 200 tickets closed, 150 within SLA. How many more on-time tickets (same total) would you need to hit 90%?",
+          "options": [
+            "15",
+            "40",
+            "50",
+            "30"
+          ],
+          "answer": 3,
+          "explanation": "90% of 200 is 180. 180 minus 150 is 30."
+        },
+        {
+          "type": "order",
+          "prompt": "Order the steps to build a Pareto chart of ticket categories.",
+          "items": [
+            "Pick the period and clean the data (duplicates, mislabeled categories)",
+            "Count tickets by category",
+            "Sort categories from largest to smallest",
+            "Compute each category's share and the cumulative percentage",
+            "Identify the few categories that make up most of the volume"
+          ],
+          "explanation": "Clean, count, sort, accumulate, then interpret. Skipping the cleaning step is the most common way to draw the wrong conclusion."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: Site X logged 40 tickets last month (20,000 sessions). Site Y logged 15 (2,500 sessions). Your manager asks which site needs attention first.",
+          "options": [
+            "Site X, because it has more tickets",
+            "Neither; ticket counts are not useful",
+            "Site Y, because it has 6.0 tickets per 1,000 sessions versus 2.0 at Site X",
+            "Both equally, since they are in the same market"
+          ],
+          "answer": 2,
+          "explanation": "Normalize by usage: 40/20,000 x 1,000 = 2.0 and 15/2,500 x 1,000 = 6.0. Site Y's drivers hit problems three times as often."
+        }
+      ],
+      "interviewNote": "Case studies in this kind of role often hand you a ticket dataset and an SLA gap. Show the math out loud: the rate, the gap in tickets, and the Pareto. A line you could use: \"Before I propose fixes, I segment the misses. In this data three categories drive 69% of volume, so that's where the plan goes.\""
+    },
+    {
+      "id": "m3-l3",
+      "title": "Data hygiene: validations, app accuracy and bug escalations",
+      "minutes": 9,
+      "competencies": [
+        "customerExperience",
+        "dataAnalysis"
+      ],
+      "summary": "Keep what drivers see in the app true to what they find on site, and escalate mismatches in a way engineers can act on.",
+      "sections": [
+        {
+          "heading": "Why the data is part of the site",
+          "body": "To a driver, the site is not only asphalt and stalls. It is the listing they saw while planning the trip: location pin, number of stalls, hours, access instructions, amenities, and any restrictions. If the app says 24/7 and the garage locks at 11 pm, the driver experiences a broken site even though every charger works. The job description for this kind of role explicitly includes **site-opening validations, UI/app bug escalations and Trip Planner optimization flags**, so data accuracy is a core part of the customer experience, not paperwork.\n\nPublic information is limited on exactly which fields any given charging network exposes in its app, so treat the field list below as a general practice list rather than a description of any specific product [verify]."
+        },
+        {
+          "heading": "Site-opening validation checklist (practice version)",
+          "body": "Run this on site or with fresh photos before or at opening. Compare what you see against what the listing says.\n\n1. **Location pin** lands at the entrance drivers should use, not the center of a large property.\n2. **Access path**: entrance driveway, garage level, gate or ticket arm, and whether a code, ticket or validation is needed.\n3. **Hours**: posted site hours, gate hours, and host business hours. Test after dark if access could change at night.\n4. **Stall count and numbering** match the physical layout; accessible stalls are marked where required by applicable rules [verify local requirements].\n5. **Restrictions**: height clearance in garages, parking fees, time limits, towing signage.\n6. **Amenities listed** (restrooms, food, lounge, Wi-Fi) are real, open during the listed hours, and reachable on foot.\n7. **Wayfinding**: signs from the street and inside garages lead to the stalls.\n8. **Lighting** at night across stalls and walkways.\n9. **Host contacts**: day and after-hours names and numbers on file.\n10. **Photos** of entrance, signage, stalls and amenities, saved with date and time.\n\nEvery mismatch becomes a ticket with an owner. A validation is only done when the listing and the site agree."
+        },
+        {
+          "heading": "Writing a bug escalation engineers can act on",
+          "body": "Digital and engineering teams receive many reports. Clear ones get fixed sooner. A good escalation is **specific, reproducible, scoped and evidenced**.\n\n**BAD example (fictional):**\n\n*\"App is wrong at the Austin garage site again. Customers are mad. Please fix ASAP!!\"*\n\nProblems: which site, which field, what is wrong, since when, how many affected, what is right?\n\n**GOOD example (fictional):**\n\n*Subject: Listing hours wrong at [fictional] Riverside Hotel Garage site, drivers locked out after 11 pm*\n\n- **What:** App listing shows hours as 24/7. Actual vehicle access ends at 11:00 pm when the garage gate locks; reopens 6:00 am.\n- **Where:** Site name and internal site ID, listing hours field (seen in iOS and Android app, versions noted).\n- **Evidence:** photo of posted garage hours taken 12/2 at 11:20 pm; host email confirming gate schedule; 6 driver tickets 11/18 to 12/2 (IDs attached).\n- **Impact:** drivers arriving after 11 pm cannot reach stalls; 2 reports mention low battery.\n- **Expected:** listing shows actual access hours, or an access note, until after-hours access is agreed with the host.\n- **Ask and timing:** correct listing hours; please confirm owner and target date by end of day Thursday. I'm working the host side in parallel.\n\nNotice the GOOD version separates the data fix (listing) from the physical fix (host access) and names who is working each."
+        },
+        {
+          "heading": "Trip Planner and routing flags",
+          "body": "Navigation and trip-planning tools route drivers to sites based on location, availability and expected charging. Public descriptions of how any specific trip planner weighs sites are general, so do not claim internal logic in an interview [verify]. What you can own is **flagging when routing sends drivers somewhere that will disappoint them**. Practical examples (fictional):\n\n- A site with chronic after-hours access problems still being recommended for late-night arrivals.\n- A pin that sends drivers to the wrong side of a large shopping center.\n- Long-term construction closing half the stalls while the listing shows the full count.\n- A seasonal closure (for example a resort garage) that is not reflected.\n\nA good flag states the condition, the evidence, the time window, and what you recommend (for example a temporary note or an adjusted stall count) and lets the owning team decide the mechanism."
+        },
+        {
+          "heading": "Keep the data clean over time",
+          "body": "- **Stable categories and definitions.** If \"access\" sometimes means gates and sometimes means parking enforcement, your trend charts lie.\n- **One source of truth per field.** Know who owns hours, stall counts, amenities and contacts, and update the source, not a side spreadsheet.\n- **Re-validate on change.** Host renovation, new gate operator, new tenant, construction, or seasonal hours all trigger a check.\n- **Close the loop.** After a data fix, confirm in the live app and note the date. Then watch tickets for that site for the next few weeks."
+        }
+      ],
+      "experienceMap": "You already care about data accuracy for a living: at Sun Life, pricing and reporting depend on clean census data, and building the automated workflow meant defining fields and catching bad inputs before they reached a broker. At Samuels you built a contract and renewal tracker that had to stay correct across 150+ agreements. Both translate directly to keeping a site listing true. The gap is product context: you have not escalated software bugs to an engineering team, so practice the GOOD template until it is habit.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "Which element most improves the chance an engineering team fixes a listing bug quickly?",
+          "options": [
+            "Marking the message urgent in capital letters",
+            "Specific site and field, actual vs. expected value, evidence and impact, plus a clear ask with a date",
+            "Copying as many managers as possible",
+            "Describing how frustrated customers are"
+          ],
+          "answer": 1,
+          "explanation": "Engineers need to locate, reproduce and scope the issue. Specifics and evidence do that; volume and emotion do not."
+        },
+        {
+          "type": "order",
+          "prompt": "Order these parts of a site-opening validation visit.",
+          "items": [
+            "Pull the current listing (pin, hours, stalls, amenities, restrictions)",
+            "Approach as a driver would, from the street, following signage and the pin",
+            "Check stalls, access, amenities and lighting against the listing",
+            "Photograph and log every mismatch with time and date",
+            "Open tickets with owners and confirm the listing is corrected"
+          ],
+          "explanation": "Know what drivers were told, experience it like a driver, compare, document, then act and close the loop."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: a host renovates its lobby and the restroom listed in the app will be closed for six weeks. Nothing is broken yet and no tickets have come in. What do you do?",
+          "options": [
+            "Request an amenity update or temporary note for the six weeks, log the change with an end date, and set a reminder to re-validate when it reopens",
+            "Wait for complaints, then react",
+            "Remove the site from the app",
+            "Ask the host to cancel the renovation"
+          ],
+          "answer": 0,
+          "explanation": "Proactive data changes prevent tickets. Re-validating on change, with an end date, keeps the listing true both now and later."
+        }
+      ],
+      "interviewNote": "Interviewers may ask how you would make sure a new site opens right. Walk through the validation checklist and close with how you escalate a mismatch. A line you could use: \"A site isn't validated until the listing and the pavement agree, including at night.\""
+    },
+    {
+      "id": "m3-l4",
+      "title": "Preventative maintenance campaigns",
+      "minutes": 9,
+      "competencies": [
+        "dataAnalysis",
+        "propertyMgmt",
+        "financials"
+      ],
+      "summary": "Use ticket patterns to justify a fix across many sites at once, size it, weigh cost and benefit, and prove it worked.",
+      "sections": [
+        {
+          "heading": "From reactive tickets to a campaign",
+          "body": "Reactive maintenance fixes what broke. **Preventative maintenance (PM)** fixes or services things on a schedule or by condition before they break. A **PM campaign** is a planned push across several sites to remove a recurring failure: replacing aging lighting with LED, adding gate-hour signage, refreshing worn stall paint, installing protective bollards, or adding scheduled cleaning visits.\n\nThe goal is fewer tickets, faster resolution of the ones that remain, and a better driver experience. Campaigns compete for budget, so you need a pattern, a size, a cost/benefit case and a way to measure results."
+        },
+        {
+          "heading": "Step 1: find the pattern",
+          "body": "Start from the analysis tools in the previous lesson:\n\n- **Pareto by category** tells you which issue type dominates.\n- **Normalized rates by site** (tickets per 1,000 sessions) tell you where it concentrates.\n- **Repeat tickets** at the same site signal a fix that does not last.\n- **Asset age and type** often explain the pattern. Older fixtures, a particular photocell model, or one gate type may account for most failures.\n- **Seasonality** shows whether the problem is worse in winter (shorter days, more lighting use) or in summer (heat, storms).\n\n**Fictional example:** 38 lighting tickets in a quarter across 8 sites. 31 of them (82%) come from two sites built years earlier with older fixtures. The other six sites average about one lighting ticket a quarter each. The pattern is age-related, concentrated, and repeating."
+        },
+        {
+          "heading": "Step 2: size the campaign and the cost/benefit",
+          "body": "Sizing means deciding **which sites, what work, what cost, and what timeline**. Then compare cost against the benefit you expect.\n\n**Fictional worked example (LED retrofit):**\n\n- Scope: 2 sites, LED retrofit at **$6,000 per site** = **$12,000**.\n- Expected effect: about **80% fewer lighting tickets** at those sites (assumption from vendor data and similar retrofits; validate it).\n- Current lighting tickets at the two sites: 31 per quarter, about 124 per year.\n- Avoided tickets per year: 0.80 x 124 = **about 99**.\n- Fictional average cost per lighting dispatch: **$180** (vendor call-out plus parts).\n- Avoided reactive spend per year: 99 x $180 = **$17,820**.\n- **Simple payback** = $12,000 / $17,820 per year = **0.67 years, about 8 months**.\n\nThat is before counting benefits that are harder to price: fewer dark-lot safety concerns, better ratings, fewer SLA misses, and less of your own time chasing vendors. LED fixtures also generally use less energy than older lamp types (a widely documented benefit), which may matter if the energy bill is shared with or paid by the host [verify billing arrangement per site].\n\nAlso write down **what you will not do**: the six low-ticket sites stay on reactive service for now. Saying no is part of sizing."
+        },
+        {
+          "heading": "Step 3: plan and run it",
+          "body": "1. **Confirm the baseline** with site visits: photos at night, fixture counts, and any host constraints (access hours, permits, landlord approvals).\n2. **Scope of work** for the vendor: fixture count and type, light levels or coverage expectations, disposal of old fixtures, schedule, and cleanup.\n3. **Quotes and approval:** get bids, issue a purchase order, and align with the host on timing and any cost share (see Module 4).\n4. **Communicate:** tell the host when crews will be on site; flag any temporary stall closures for the listing.\n5. **Execute and inspect:** visit or get night photos after completion before approving the invoice."
+        },
+        {
+          "heading": "Step 4: measure before vs after",
+          "body": "A campaign is not done when the crew leaves. It is done when you can show the effect.\n\n- **Same metric, same definition:** lighting tickets per 1,000 sessions at the treated sites.\n- **Matching windows:** for example 90 days before vs 90 days after, ideally the same season year over year, because shorter winter days inflate lighting tickets.\n- **A comparison group:** compare treated sites to untreated sites over the same period. If untreated sites also dropped 30%, some of your drop was seasonal or market-wide.\n\n**Fictional result:** treated sites fell from 31 to 7 lighting tickets per quarter (a 77% drop). Untreated sites went from 7 to 6 (a 14% drop). The difference, roughly 63 percentage points, is a fair estimate of the campaign's effect. Report the actual payback using real spend and real avoided dispatches, and say plainly if it missed the forecast.\n\nClose with a one-paragraph summary to stakeholders and a recommendation: extend to the next tier of sites, adjust the scope, or stop."
+        }
+      ],
+      "experienceMap": "At Samuels & Associates you ran annual RFPs and renewals for building services such as fire safety inspections, equipment replacement, HVAC, maintenance and cleaning across a 20+ property portfolio. That is the vendor side of a PM program. At Sun Life your trend analysis on claims data is the same pattern-finding skill. The gaps are honest ones: you have not sized or approved capital spend yourself, and you have not managed EV-site hardware. Lead with the method and the math, and say you would validate assumptions with field data.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "Fictional: a $9,000 campaign is expected to avoid 60 dispatches a year at $150 each. What is the simple payback?",
+          "options": [
+            "About 6 months",
+            "About 18 months",
+            "2 years",
+            "1 year"
+          ],
+          "answer": 3,
+          "explanation": "Annual savings = 60 x $150 = $9,000. Payback = $9,000 / $9,000 per year = 1 year."
+        },
+        {
+          "type": "order",
+          "prompt": "Order the phases of a preventative maintenance campaign.",
+          "items": [
+            "Find the pattern in ticket data",
+            "Confirm the baseline with site visits",
+            "Size the campaign and build the cost/benefit case",
+            "Get quotes, approval and a purchase order, then execute",
+            "Measure before vs after against a comparison group"
+          ],
+          "explanation": "Data points to the problem, visits confirm it, sizing justifies it, procurement delivers it, and measurement proves it."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: after a gate-signage campaign, gate tickets at treated sites fell 40%. Untreated sites fell 35% over the same months. What should you report?",
+          "options": [
+            "The campaign cut gate tickets by 40%",
+            "The campaign failed and should be reversed",
+            "The campaign likely had a small effect (about 5 points beyond the market-wide drop); investigate what drove the overall decline before scaling",
+            "Nothing; wait a year"
+          ],
+          "answer": 2,
+          "explanation": "A comparison group shows most of the drop happened everywhere. Report the difference honestly and look for the shared cause."
+        }
+      ],
+      "interviewNote": "If a case includes a lighting or gate problem, propose a targeted campaign with payback math and a measurement plan. A line you could use: \"I'd retrofit the two sites driving 82% of lighting tickets, which pays back in about eight months on these numbers, and I'd prove it with a before-and-after against the untreated sites.\""
+    }
+  ]
+}

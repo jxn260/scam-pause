@@ -1,0 +1,223 @@
+{
+  "id": "m4",
+  "number": 4,
+  "title": "Money: budgets, POs & invoices",
+  "description": "Build a quarterly budget, use the right purchase orders, audit invoices with a three-way match, and make the money case with payback, cost per ticket and value at risk. All figures are fictional practice data.",
+  "lessons": [
+    {
+      "id": "m4-l1",
+      "title": "Quarterly budgets, POs and approvals",
+      "minutes": 9,
+      "competencies": [
+        "financials"
+      ],
+      "summary": "Build a quarterly site-operations budget, choose the right type of purchase order, and understand approvals and accruals in plain terms.",
+      "sections": [
+        {
+          "heading": "What a quarterly ops budget looks like",
+          "body": "Every company runs its own budgeting process, tools and approval limits, and none of the specifics below describe any particular employer. They are general practice that applies to most operations roles. A market-level budget for non-charging site upkeep is usually built from a few lines:\n\n- **Recurring services** (run rate): cleaning, landscaping, snow removal where relevant, scheduled inspections, monitoring.\n- **Reactive repairs**: lighting, gates, signage, damage, vandalism. Forecast from history: tickets per quarter x average cost per ticket.\n- **Planned projects / PM campaigns**: LED retrofits, signage refreshes, bollard programs.\n- **Amenity or host commitments**: cost shares, parking validation, restroom access agreements.\n- **Contingency**: a small reserve for surprises. Many teams use a few percent of the total, but your finance partner sets the norm [verify with team practice].\n\n**Fictional worked example (one market, one quarter):**\n\n- Recurring services: 8 sites x $1,200 per month x 3 months = **$28,800**\n- Reactive repairs: 40 tickets x $250 average = **$10,000**\n- Planned project: LED retrofit at 1 site = **$6,000**\n- Contingency: 5% of the subtotal ($44,800) = **$2,240**\n- **Total = $47,040**\n\nThen you track **budget vs actual** monthly and explain variances. A variance is not a failure; an unexplained variance is."
+        },
+        {
+          "heading": "Purchase orders: standard vs blanket",
+          "body": "A **purchase order (PO)** is the buyer's formal commitment to pay a vendor for specific goods or services at agreed prices. Issuing a PO before work starts gives you control: the price, scope and approval are on record before the invoice arrives.\n\n- **Standard PO:** one specific purchase with a defined scope, quantity and price. Use it for one-time work such as an LED retrofit at one site for a quoted $6,000.\n- **Blanket PO:** a PO with a total dollar cap and a time window (often a quarter or a year) that covers repeated purchases from one vendor under agreed rates. Use it for recurring or unpredictable-but-frequent work, such as a lighting vendor's reactive dispatches at contracted call-out and hourly rates. Each invoice draws down the remaining balance.\n\n**Fictional example:** a blanket PO of $15,000 for a gate vendor for Q1. Invoices of $1,800, $2,400 and $950 have been billed. Remaining balance = 15,000 - (1,800 + 2,400 + 950) = 15,000 - 5,150 = **$9,850**. If you see the balance running out by week 8, you request an increase early instead of letting work stop or invoices sit unpaid.\n\nSome organizations also use contract POs or release orders against a master agreement; terminology varies by company and ERP system [verify]."
+        },
+        {
+          "heading": "Approvals and controls",
+          "body": "Most companies use a **delegation of authority**: spend above certain amounts needs higher-level approval. You do not need to know any specific company's thresholds to talk about the principles:\n\n- **Separation of duties:** the person who requests, the person who approves and the person who pays are not all the same person.\n- **Approve before work, not after:** a PO after the fact (sometimes called an after-the-fact PO) is a control failure to be explained, not a routine.\n- **Match the PO to the scope:** if the vendor's quote says 12 fixtures, the PO says 12 fixtures.\n- **Change orders:** when scope grows, approve the change in writing and update the PO before the extra work is done.\n- **Document why:** a one-line justification on every PO (\"Sev 2 lighting at Site 4, 6 tickets in 30 days\") makes audits and budget reviews easy."
+        },
+        {
+          "heading": "Accruals in plain terms",
+          "body": "Accounting under accrual principles records costs in the period the work happened, not the period the invoice arrives or gets paid. If a vendor finishes a $6,000 repair on March 28 but invoices on April 15, finance wants that $6,000 recorded in **March**, the quarter when you received the service. That estimate, booked before the invoice, is an **accrual**.\n\nWhy you care as an operations owner:\n\n- At month-end or quarter-end, finance may ask: \"What work was done but not yet invoiced?\" You are the person who knows.\n- Without accruals, your quarter looks under budget and the next quarter looks over budget, and both stories are wrong.\n- Keep a simple list: vendor, PO, work completed date, estimated amount, and whether you have proof of completion.\n\n**Fictional example:** at Q1 close you have three completed jobs with no invoice yet: $6,000 (LED retrofit), $850 (gate repair), $400 (sign replacement). You report **$7,250** to accrue. When the invoices arrive in April, they are matched against the accrual instead of hitting April's spend."
+        },
+        {
+          "heading": "Running the budget week to week",
+          "body": "1. **Weekly:** check open POs and remaining balances, approve invoices that match, and note upcoming commitments.\n2. **Monthly:** compare budget vs actual by line, explain any variance over a threshold you and your manager agree on (for example 10%), and update the forecast.\n3. **Quarter-end:** submit accruals, close out finished POs, and carry lessons into next quarter's plan.\n4. **Always:** tie spend back to outcomes (tickets avoided, SLA improvement, host commitments met). Budgets get approved for people who show what money buys."
+        }
+      ],
+      "experienceMap": "You have worked next to the money without owning a budget: at Samuels you drafted and executed 150+ vendor agreements and reviewed 120+ legal invoices in TimeSolv, so you know how a scope, a rate and a bill relate. At Sun Life you manage a portfolio of about $18M in annualized premium, which is revenue rather than spend but builds comfort with large numbers and variance. Be direct about the gap: you have not built or owned a quarterly operating budget or issued POs in an ERP system. Say you would learn the team's tools and thresholds quickly and show this lesson's structure as how you think about it.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "A lighting vendor will do frequent, unpredictable reactive repairs at contracted rates over the quarter. Which PO type fits best?",
+          "options": [
+            "A standard PO for each repair after it is invoiced",
+            "A blanket PO with a dollar cap and time window",
+            "No PO; pay from invoices",
+            "A capital project PO"
+          ],
+          "answer": 1,
+          "explanation": "Blanket POs cover recurring purchases from one vendor at agreed rates, with a cap and a time window. Each invoice draws down the balance."
+        },
+        {
+          "type": "order",
+          "prompt": "Order the steps for a one-time repair project done the right way.",
+          "items": [
+            "Define the scope of work",
+            "Get and compare quotes",
+            "Obtain approval and issue a standard PO",
+            "Vendor completes the work and you verify it",
+            "Match the invoice to the PO and completion, then approve payment"
+          ],
+          "explanation": "Commit before work starts, verify before you pay. This sequence prevents after-the-fact POs and unverified invoices."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: a vendor finished a $3,200 gate repair on June 29. The invoice will not arrive until mid-July. Finance asks for Q2 accruals on June 30. What do you do?",
+          "options": [
+            "Report a $3,200 accrual for Q2 with the PO number and completion evidence",
+            "Nothing, since there is no invoice yet",
+            "Ask the vendor to delay the work record until July",
+            "Pay the vendor directly so it shows in Q2"
+          ],
+          "answer": 0,
+          "explanation": "The work happened in Q2, so the cost belongs in Q2. You flag it as an accrual with evidence; finance books it."
+        }
+      ],
+      "interviewNote": "Hands-on budgets and POs are a real gap in your background, so expect probing. Show structure and honesty. A line you could use: \"I haven't owned a PO system yet, but I've drafted 150-plus vendor agreements and audited 120-plus invoices, so I know that scope, PO and invoice must tell the same story, and I'd use blanket POs for reactive work and standard POs for projects.\""
+    },
+    {
+      "id": "m4-l2",
+      "title": "Invoice audits and the three-way match",
+      "minutes": 9,
+      "competencies": [
+        "financials",
+        "vendorMgmt"
+      ],
+      "summary": "Approve only invoices that match the PO and verified work, and catch the common billing errors before money leaves.",
+      "sections": [
+        {
+          "heading": "The three-way match",
+          "body": "**Three-way match** is a standard accounts-payable control. Before paying, you compare three documents:\n\n1. **The purchase order (PO):** what you agreed to buy, at what price and quantity.\n2. **The receipt or proof of completion:** evidence the goods arrived or the work was done (a goods receipt, a completion report, before-and-after photos, a site visit note).\n3. **The invoice:** what the vendor is billing.\n\nIf all three agree within a small tolerance your company allows, approve. If not, hold and resolve. A **two-way match** (PO vs invoice only) is weaker because it does not prove the work happened, which matters a lot for field services at sites you cannot see every day.\n\nFor field work, a good proof of completion includes: date and time on site, technician name, what was done, parts used, and photos. Night photos for lighting work are worth asking for in the scope of work."
+        },
+        {
+          "heading": "Common billing errors to catch",
+          "body": "- **Duplicate invoices:** same work billed twice, often with a new invoice number or a slightly different date. Check vendor, amount, site and service date together, not just the invoice number.\n- **Wrong rates:** hourly or call-out rate higher than the contract, overtime billed for daytime work, or markup on parts above the agreed percentage.\n- **Unapproved scope:** extra work not in the PO and not covered by an approved change order (\"while we were there we also replaced two signs\").\n- **Work not done or incomplete:** billed for 10 fixtures, photos show 7; billed for a gate repair, but tickets show the gate still failing the next day.\n- **Missing or wrong PO:** no PO number, or a PO for a different site or vendor. This is both an error and a process failure to fix.\n- **Tax and math errors:** line items that do not add up, tax on items that may not be taxable or tax missing where it applies. Sales-tax treatment of services varies by state and service type, so route questions to your tax or AP team rather than deciding yourself [verify per state].\n- **Quantity or unit errors:** hours billed exceeding time on site, or materials billed in the wrong unit."
+        },
+        {
+          "heading": "Worked audit (fictional)",
+          "body": "**PO 4471** (standard): replace 8 LED pole fixtures at fictional Site 3, $520 per fixture installed, total $4,160. No tax on this PO line per AP guidance (fictional).\n\n**Completion evidence:** vendor report dated 3/12 lists 6 fixtures installed; 2 back-ordered. Night photos show 6 new fixtures.\n\n**Invoice 9902:**\n\n- 8 fixtures x $560 = $4,480\n- Lift rental = $350\n- Subtotal = $4,830\n\n**Audit findings:**\n\n1. **Quantity:** 8 billed vs 6 completed. Billable fixtures = 6.\n2. **Rate:** $560 billed vs $520 on PO. Correct line = 6 x $520 = **$3,120**.\n3. **Unapproved scope:** lift rental is not on the PO. If the quote included it, it should have been on the PO; if not, it needs a change order. Hold this line.\n4. **Correct amount to approve now:** **$3,120**, versus $4,830 billed. Difference = **$1,710**.\n\n**Action:** reject or short-pay per your AP process, send the vendor a clear note listing each discrepancy, and ask for a corrected invoice. When the last 2 fixtures are installed and verified, they can bill 2 x $520 = $1,040."
+        },
+        {
+          "heading": "How to write the dispute note",
+          "body": "Keep it factual and specific so the vendor can fix it fast and the relationship stays good.\n\n*\"Hi [name], thanks for the quick work at Site 3. We can't approve invoice 9902 as submitted. Per PO 4471 the rate is $520 per fixture, and your completion report and photos show 6 of 8 installed. Please reissue for 6 x $520 = $3,120. The lift rental ($350) isn't on the PO; if it was part of your quote, send it over and I'll review a change order. Once the last 2 fixtures are in, bill those separately with photos. Thanks.\"*\n\nNotice: no accusation, every number traceable to a document, and a clear path to get paid."
+        },
+        {
+          "heading": "Building an audit habit",
+          "body": "1. Never approve without a PO number and proof of completion.\n2. Keep a log of contracted rates per vendor where you can see it while approving.\n3. Check duplicates by vendor + site + date + amount.\n4. Spot-check field work with site visits or host confirmation, especially high-dollar or repeated jobs.\n5. Track vendor error rate (invoices needing correction / invoices received). Repeated errors are a vendor-performance topic at renewal."
+        }
+      ],
+      "experienceMap": "This is one of your strongest bridges. At Samuels you reviewed 120+ legal invoices in TimeSolv, checking billed time and rates against engagement terms, and you drafted 150+ vendor agreements, so you know what the contract says the vendor may bill. The difference here is the receipt leg: field work must be verified with photos, reports or site visits, and you have not yet audited construction or facilities invoices. Practice the worked audit until the three-way logic is automatic.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "Which three documents make up a three-way match?",
+          "options": [
+            "Quote, contract and invoice",
+            "Budget, purchase order and invoice",
+            "Work order, ticket and payment",
+            "Purchase order, receipt or proof of completion, and invoice"
+          ],
+          "answer": 3,
+          "explanation": "The PO shows what was agreed, the receipt or completion proof shows what was delivered, and the invoice shows what is billed."
+        },
+        {
+          "type": "order",
+          "prompt": "Order the invoice audit steps.",
+          "items": [
+            "Confirm the invoice references a valid PO for the right vendor and site",
+            "Check for duplicates by vendor, site, date and amount",
+            "Compare quantities against proof of completion",
+            "Compare rates and scope against the PO and contract",
+            "Recalculate math and tax, then approve, short-pay or reject with a clear note"
+          ],
+          "explanation": "Start with the PO link and duplicate check, verify delivery, verify price and scope, then the math, then decide."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: a cleaning vendor's invoice matches the PO rate and visit count, but the host emailed last week that two of the scheduled visits did not happen. What do you do?",
+          "options": [
+            "Approve it because it matches the PO",
+            "Reject the invoice and terminate the vendor",
+            "Hold the invoice, ask the vendor for visit logs or photos for each date, and approve only verified visits",
+            "Ask the host to pay for the missing visits"
+          ],
+          "answer": 2,
+          "explanation": "Matching the PO is only two legs. The receipt leg is in doubt, so you get evidence before paying, and track it for vendor performance."
+        }
+      ],
+      "interviewNote": "If asked about invoice approval, describe the three-way match and give one concrete catch. A line you could use: \"At Samuels I reviewed 120-plus invoices against engagement terms; here I'd add the receipt leg, so nothing gets paid without a PO, matching rates and proof the work was done.\""
+    },
+    {
+      "id": "m4-l3",
+      "title": "Payback, cost per ticket, value at risk and budget exceptions",
+      "minutes": 10,
+      "competencies": [
+        "financials",
+        "hostRelations"
+      ],
+      "summary": "Use a few simple formulas to make the case for spend, share costs fairly with hosts, and ask for an exception on one page.",
+      "sections": [
+        {
+          "heading": "The formulas you will use most",
+          "body": "- **Cost per ticket** = total reactive spend / tickets resolved (in the same period and scope).\n- **Simple payback (years)** = upfront cost / annual savings (or annual benefit).\n- **Annual savings** = avoided tickets per year x cost per ticket (+ any other avoided cost, such as energy).\n- **Value at risk (this course's practical definition)** = sessions at risk x revenue per session over a period. It estimates what is exposed if a site is lost or badly degraded.\n- **Return on investment (ROI)** = (benefit - cost) / cost, for a stated period.\n- **Budget variance** = actual - budget; **variance %** = (actual - budget) / budget.\n\nNote that \"value at risk\" also has a formal meaning in finance (a statistical risk measure). In an operations conversation, define it out loud the way you mean it to avoid confusion.\n\n**Fictional quick checks:**\n\n- Reactive spend $40,260 across 127 tickets: cost per ticket = 40,260 / 127 = **$317** (rounded).\n- Variance: 40,260 - 40,000 = **$260 over**, which is 260 / 40,000 = **0.65%**."
+        },
+        {
+          "heading": "Value at risk: why host retention is a money topic",
+          "body": "**Fictional example:** a hotel site with 9,000 sessions per month, average revenue per session of $14 (fictional figure for practice), and its host agreement expires in 4 months. The host is unhappy because drivers lack restroom access after 10 pm.\n\n- Monthly revenue = 9,000 x $14 = **$126,000**\n- Annual revenue at risk = $126,000 x 12 = **$1,512,000**\n\nRevenue is not profit, and drivers might shift to a nearby site, so this overstates the true loss. Still, it frames the decision: a $4,000 per year parking validation program or a $0 restroom access agreement is small compared to what the relationship protects. Say both the number and its caveats; interviewers reward that honesty.\n\nA useful comparison is **cost of the fix as a share of value at risk**: $4,000 / $1,512,000 = **0.26%**."
+        },
+        {
+          "heading": "Payback worked example and cost sharing with hosts",
+          "body": "**Fictional:** a shade canopy at a travel-center site costs **$30,000**. The host is open to splitting it.\n\n- With a 50/50 split, your share = **$15,000**.\n- Suppose shade is expected to reduce heat and comfort complaints and lift the site rating, and you estimate it protects or adds 300 sessions per month (an assumption to validate). Extra revenue = 300 x $14 x 12 = **$50,400 per year**.\n- Payback on your share = 15,000 / 50,400 = **0.30 years, about 3.6 months**. On the full cost it would be 30,000 / 50,400 = about 7 months.\n\n**Cost-sharing structures** you can propose (general practice, not any specific company's policy):\n\n- **Split by benefit:** the host gains foot traffic and customer comfort; you gain driver experience. A 50/50 or 60/40 split reflects shared benefit.\n- **Split by ownership:** whoever owns the asset after installation pays more and maintains it.\n- **In-kind:** host covers ongoing maintenance or cleaning; you cover capital.\n- **Tied to term:** cost share linked to a renewal or extension so both sides commit for long enough to earn the payback.\n\nPut any agreed split in writing, in whatever form your legal and real estate partners require [verify agreement process]."
+        },
+        {
+          "heading": "Asking for a budget exception: the one-page structure",
+          "body": "When you need money that is not in the plan, make it easy to say yes. One page, in this order:\n\n1. **The ask:** amount, what it buys, by when. \"Requesting $12,000 in Q3 for LED retrofits at Sites 2 and 5.\"\n2. **The problem with data:** \"31 of 38 lighting tickets this quarter came from these two sites; repeat rate is high; two dark-lot safety reports.\"\n3. **Options considered:** do nothing (cost and risk), keep patching (cost per year), retrofit (cost and effect), and any cheaper partial option.\n4. **The numbers:** cost, annual savings, payback, value at risk, and any host cost share. Show the formulas.\n5. **Risks and assumptions:** \"80% reduction is based on vendor data and needs validation; lead time 4 to 6 weeks.\"\n6. **How you will measure it:** before vs after tickets per 1,000 sessions, against untreated sites, reported at 90 days.\n7. **What happens if declined:** the fallback plan and what you will stop doing.\n\n**Fictional bottom line:** \"$12,000 now avoids about $17,800 a year in reactive dispatches, pays back in about 8 months, and removes the top safety complaint at two high-volume sites.\""
+        },
+        {
+          "heading": "Common mistakes",
+          "body": "- Presenting revenue at risk as profit at risk.\n- Ignoring ongoing costs (maintenance, energy, insurance) in payback.\n- Using a forecast reduction without saying where it came from.\n- Asking for an exception after the money is spent.\n- Forgetting the host: a cost-share offer can turn a renewal risk into a partnership."
+        }
+      ],
+      "experienceMap": "At Sun Life you work with an $18M premium portfolio and price renewals, so framing what is at stake on an account and making a renewal case to brokers is familiar. At Samuels, running vendor RFPs and renewals across 20+ properties gave you a feel for comparing cost options. The gap: you have not personally written a capital request or negotiated a cost share with a landlord or host. Use the one-page structure as your template and practice the math until it is quick.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "Fictional: a $8,000 lighting upgrade avoids 40 dispatches per year at $200 each. What is the simple payback?",
+          "options": [
+            "6 months",
+            "1 year",
+            "2 years",
+            "4 years"
+          ],
+          "answer": 1,
+          "explanation": "Annual savings = 40 x $200 = $8,000. Payback = $8,000 / $8,000 = 1 year."
+        },
+        {
+          "type": "order",
+          "prompt": "Order the sections of a one-page budget exception request.",
+          "items": [
+            "The ask: amount, what it buys, by when",
+            "The problem, backed by data",
+            "Options considered, including doing nothing",
+            "The numbers: cost, savings, payback, value at risk",
+            "Risks, measurement plan and fallback if declined"
+          ],
+          "explanation": "Lead with the ask so the reader knows the decision, then justify it, compare options, show math, and close with risk and measurement."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: a host whose agreement expires in 5 months asks you to pay the full $30,000 for a canopy that also shades its own customers' parking. What is the strongest response?",
+          "options": [
+            "Propose a cost share that reflects shared benefit, tied to a renewal or extension long enough to earn the payback, with ownership and maintenance written down",
+            "Agree immediately to keep the host happy",
+            "Refuse because amenities are the host's problem",
+            "Wait until the agreement expires and renegotiate then"
+          ],
+          "answer": 0,
+          "explanation": "Shared benefit supports shared cost, and linking it to term protects the investment. Waiting risks losing the site."
+        }
+      ],
+      "interviewNote": "In a case, every recommendation should carry a number. A line you could use: \"The canopy costs $15,000 on a 50/50 split and pays back in under four months on these assumptions, and I'd tie it to a renewal so we keep the site long enough to earn it.\" Always state which figures are assumptions."
+    }
+  ]
+}

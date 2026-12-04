@@ -1,0 +1,1247 @@
+{
+  "glossary": [
+    {
+      "en": "charging stall (parking space for charging)",
+      "es": "cajón de carga",
+      "category": "charging",
+      "note": "Cajón is common in Mexico and Texas. Alternatives: espacio de carga, lugar de carga; plaza de carga in Spain."
+    },
+    {
+      "en": "parking space",
+      "es": "cajón de estacionamiento",
+      "category": "charging",
+      "note": "Also espacio or lugar. Estacionamiento is Latin American; aparcamiento is used in Spain."
+    },
+    {
+      "en": "charger / charging post",
+      "es": "cargador / poste de carga",
+      "category": "charging",
+      "note": "Estación de carga usually means the whole site."
+    },
+    {
+      "en": "charging station / site",
+      "es": "estación de carga",
+      "category": "charging",
+      "note": "Also electrolinera, heard more in Spain and parts of Latin America."
+    },
+    {
+      "en": "connector",
+      "es": "conector",
+      "category": "charging"
+    },
+    {
+      "en": "charging cable",
+      "es": "cable de carga",
+      "category": "charging"
+    },
+    {
+      "en": "cable holder / holster",
+      "es": "soporte del cable / funda del conector",
+      "category": "charging",
+      "note": "Wording varies by equipment design [verify on site]"
+    },
+    {
+      "en": "power cabinet",
+      "es": "gabinete de potencia",
+      "category": "charging",
+      "note": "Also gabinete eléctrico. Crews may simply say el gabinete."
+    },
+    {
+      "en": "transformer",
+      "es": "transformador",
+      "category": "charging"
+    },
+    {
+      "en": "switchgear",
+      "es": "tablero de distribución / equipo de maniobra",
+      "category": "charging",
+      "note": "Crews often use the English word."
+    },
+    {
+      "en": "electrical panel",
+      "es": "tablero eléctrico / panel eléctrico",
+      "category": "charging",
+      "note": "In Texas, many crews say el panel or el breaker box."
+    },
+    {
+      "en": "circuit breaker",
+      "es": "interruptor / breaker",
+      "category": "charging",
+      "note": "Breaker is very common in Texas Spanish."
+    },
+    {
+      "en": "conduit",
+      "es": "tubería conduit / ducto",
+      "category": "charging",
+      "note": "Crews often say conduit."
+    },
+    {
+      "en": "utility (power company)",
+      "es": "compañía de luz / compañía eléctrica",
+      "category": "charging"
+    },
+    {
+      "en": "meter",
+      "es": "medidor",
+      "category": "charging"
+    },
+    {
+      "en": "bollard",
+      "es": "bolardo / poste de protección",
+      "category": "charging",
+      "note": "Bolardo is understood broadly; some crews say poste."
+    },
+    {
+      "en": "wheel stop",
+      "es": "tope de estacionamiento / tope de llanta",
+      "category": "charging",
+      "note": "Tope also means speed bump in Mexico, so add de llanta or point to it."
+    },
+    {
+      "en": "curb",
+      "es": "banqueta / bordillo",
+      "category": "charging",
+      "note": "Banqueta (Mexico) is also the sidewalk; bordillo or cordón elsewhere."
+    },
+    {
+      "en": "stall number",
+      "es": "número de cajón",
+      "category": "charging"
+    },
+    {
+      "en": "charging session",
+      "es": "sesión de carga",
+      "category": "charging"
+    },
+    {
+      "en": "out of service",
+      "es": "fuera de servicio",
+      "category": "charging"
+    },
+    {
+      "en": "screen / display",
+      "es": "pantalla",
+      "category": "charging"
+    },
+    {
+      "en": "lighting",
+      "es": "iluminación / alumbrado",
+      "category": "facilities"
+    },
+    {
+      "en": "light fixture",
+      "es": "luminaria / lámpara",
+      "category": "facilities"
+    },
+    {
+      "en": "LED fixture",
+      "es": "luminaria LED",
+      "category": "facilities"
+    },
+    {
+      "en": "light pole",
+      "es": "poste de luz",
+      "category": "facilities"
+    },
+    {
+      "en": "photocell (light sensor)",
+      "es": "fotocelda",
+      "category": "facilities",
+      "note": "Also fotocélula or sensor de luz."
+    },
+    {
+      "en": "timer",
+      "es": "temporizador / timer",
+      "category": "facilities"
+    },
+    {
+      "en": "bulb / lamp",
+      "es": "foco / bombilla",
+      "category": "facilities",
+      "note": "Foco in Mexico; bombilla in Spain and elsewhere."
+    },
+    {
+      "en": "gate",
+      "es": "portón / reja",
+      "category": "facilities",
+      "note": "For a parking gate arm: pluma or barrera."
+    },
+    {
+      "en": "gate arm (parking barrier)",
+      "es": "pluma / barrera vehicular",
+      "category": "facilities"
+    },
+    {
+      "en": "access code",
+      "es": "código de acceso",
+      "category": "facilities"
+    },
+    {
+      "en": "parking garage",
+      "es": "estacionamiento techado / garaje",
+      "category": "facilities",
+      "note": "Also estacionamiento de varios niveles."
+    },
+    {
+      "en": "level / floor (garage)",
+      "es": "nivel / piso",
+      "category": "facilities"
+    },
+    {
+      "en": "signage",
+      "es": "señalización / letreros",
+      "category": "facilities"
+    },
+    {
+      "en": "sign",
+      "es": "letrero / señal",
+      "category": "facilities",
+      "note": "Rótulo in parts of Central America."
+    },
+    {
+      "en": "wayfinding signs",
+      "es": "señalización de orientación",
+      "category": "facilities"
+    },
+    {
+      "en": "restroom",
+      "es": "baño / sanitarios",
+      "category": "facilities",
+      "note": "Sanitarios is common on public signs in Mexico."
+    },
+    {
+      "en": "trash can",
+      "es": "bote de basura",
+      "category": "facilities",
+      "note": "Bote (Mexico); also basurero, cesto, papelera."
+    },
+    {
+      "en": "trash / litter",
+      "es": "basura",
+      "category": "facilities"
+    },
+    {
+      "en": "pressure washing",
+      "es": "lavado a presión",
+      "category": "facilities"
+    },
+    {
+      "en": "pavement striping",
+      "es": "pintura de rayas / balizamiento",
+      "category": "facilities",
+      "note": "Crews often say rayado."
+    },
+    {
+      "en": "pothole",
+      "es": "bache",
+      "category": "facilities"
+    },
+    {
+      "en": "landscaping",
+      "es": "jardinería / paisajismo",
+      "category": "facilities"
+    },
+    {
+      "en": "canopy / shade structure",
+      "es": "toldo / estructura de sombra",
+      "category": "facilities"
+    },
+    {
+      "en": "bench / seating",
+      "es": "banca / asientos",
+      "category": "facilities",
+      "note": "Banca (Mexico); banco elsewhere."
+    },
+    {
+      "en": "lounge",
+      "es": "sala de espera",
+      "category": "facilities"
+    },
+    {
+      "en": "security camera",
+      "es": "cámara de seguridad",
+      "category": "facilities"
+    },
+    {
+      "en": "graffiti",
+      "es": "grafiti / pintas",
+      "category": "facilities",
+      "note": "Pintas in Mexico."
+    },
+    {
+      "en": "work order",
+      "es": "orden de trabajo",
+      "category": "vendor"
+    },
+    {
+      "en": "scope of work",
+      "es": "alcance del trabajo",
+      "category": "vendor"
+    },
+    {
+      "en": "quote / estimate",
+      "es": "cotización / presupuesto",
+      "category": "vendor",
+      "note": "Many Texas crews say el estimate."
+    },
+    {
+      "en": "invoice",
+      "es": "factura",
+      "category": "vendor"
+    },
+    {
+      "en": "purchase order (PO)",
+      "es": "orden de compra",
+      "category": "vendor"
+    },
+    {
+      "en": "contract / agreement",
+      "es": "contrato / acuerdo",
+      "category": "vendor"
+    },
+    {
+      "en": "vendor / contractor",
+      "es": "proveedor / contratista",
+      "category": "vendor"
+    },
+    {
+      "en": "crew",
+      "es": "cuadrilla / equipo",
+      "category": "vendor",
+      "note": "Cuadrilla is standard; also la gente or los muchachos informally."
+    },
+    {
+      "en": "crew lead / foreman",
+      "es": "encargado / mayordomo / jefe de cuadrilla",
+      "category": "vendor",
+      "note": "Mayordomo is common in Mexican construction."
+    },
+    {
+      "en": "spare part",
+      "es": "refacción / repuesto",
+      "category": "vendor",
+      "note": "Refacción (Mexico); repuesto elsewhere."
+    },
+    {
+      "en": "back-ordered",
+      "es": "en pedido / pendiente de surtir",
+      "category": "vendor"
+    },
+    {
+      "en": "deadline",
+      "es": "fecha límite / plazo",
+      "category": "vendor"
+    },
+    {
+      "en": "proof of completion",
+      "es": "comprobante de trabajo terminado",
+      "category": "vendor"
+    },
+    {
+      "en": "before and after photos",
+      "es": "fotos de antes y después",
+      "category": "vendor"
+    },
+    {
+      "en": "change order",
+      "es": "orden de cambio",
+      "category": "vendor"
+    },
+    {
+      "en": "lift (aerial lift)",
+      "es": "elevador / plataforma elevadora",
+      "category": "vendor",
+      "note": "Crews often say el lift."
+    },
+    {
+      "en": "warranty",
+      "es": "garantía",
+      "category": "vendor"
+    },
+    {
+      "en": "budget",
+      "es": "presupuesto",
+      "category": "money",
+      "note": "Presupuesto can also mean a quote; clarify with context."
+    },
+    {
+      "en": "cost",
+      "es": "costo",
+      "category": "money",
+      "note": "Coste in Spain."
+    },
+    {
+      "en": "rate (hourly rate)",
+      "es": "tarifa (tarifa por hora)",
+      "category": "money"
+    },
+    {
+      "en": "call-out / trip charge",
+      "es": "cargo por visita / cargo de servicio",
+      "category": "money"
+    },
+    {
+      "en": "tax",
+      "es": "impuesto",
+      "category": "money"
+    },
+    {
+      "en": "payment",
+      "es": "pago",
+      "category": "money"
+    },
+    {
+      "en": "cost sharing",
+      "es": "costos compartidos / repartir los costos",
+      "category": "money"
+    },
+    {
+      "en": "approval",
+      "es": "aprobación / autorización",
+      "category": "money"
+    },
+    {
+      "en": "overtime",
+      "es": "tiempo extra / horas extras",
+      "category": "money"
+    },
+    {
+      "en": "labor",
+      "es": "mano de obra",
+      "category": "money"
+    },
+    {
+      "en": "materials",
+      "es": "materiales",
+      "category": "money"
+    },
+    {
+      "en": "lockout/tagout",
+      "es": "bloqueo y etiquetado",
+      "category": "safety",
+      "note": "Crews may say lockout in English."
+    },
+    {
+      "en": "traffic cone",
+      "es": "cono (de tráfico)",
+      "category": "safety"
+    },
+    {
+      "en": "hazard",
+      "es": "peligro / riesgo",
+      "category": "safety"
+    },
+    {
+      "en": "safety vest",
+      "es": "chaleco reflectante / chaleco de seguridad",
+      "category": "safety"
+    },
+    {
+      "en": "hard hat",
+      "es": "casco",
+      "category": "safety"
+    },
+    {
+      "en": "work zone",
+      "es": "zona de trabajo",
+      "category": "safety"
+    },
+    {
+      "en": "caution tape",
+      "es": "cinta de precaución",
+      "category": "safety"
+    },
+    {
+      "en": "trip hazard",
+      "es": "riesgo de tropiezo",
+      "category": "safety"
+    },
+    {
+      "en": "exposed wire",
+      "es": "cable expuesto / cable pelado",
+      "category": "safety"
+    },
+    {
+      "en": "high voltage",
+      "es": "alto voltaje",
+      "category": "safety"
+    },
+    {
+      "en": "incident report",
+      "es": "reporte de incidente",
+      "category": "safety",
+      "note": "Informe in more formal or Spain usage."
+    },
+    {
+      "en": "fire extinguisher",
+      "es": "extintor",
+      "category": "safety"
+    },
+    {
+      "en": "accessible stall",
+      "es": "cajón accesible / cajón para personas con discapacidad",
+      "category": "safety"
+    },
+    {
+      "en": "driver",
+      "es": "conductor / conductora",
+      "category": "customer"
+    },
+    {
+      "en": "complaint",
+      "es": "queja",
+      "category": "customer"
+    },
+    {
+      "en": "customer experience",
+      "es": "experiencia del cliente",
+      "category": "customer"
+    },
+    {
+      "en": "site host",
+      "es": "anfitrión del sitio / propietario del sitio",
+      "category": "customer",
+      "note": "No single standard term; describe the role: el dueño o administrador de la propiedad."
+    },
+    {
+      "en": "property manager",
+      "es": "administrador de la propiedad / gerente de la propiedad",
+      "category": "customer"
+    },
+    {
+      "en": "opening hours",
+      "es": "horario",
+      "category": "customer"
+    },
+    {
+      "en": "open 24 hours",
+      "es": "abierto las 24 horas",
+      "category": "customer"
+    },
+    {
+      "en": "app listing",
+      "es": "información en la aplicación / la app",
+      "category": "customer"
+    },
+    {
+      "en": "review / rating",
+      "es": "reseña / calificación",
+      "category": "customer"
+    },
+    {
+      "en": "renewal",
+      "es": "renovación",
+      "category": "customer"
+    },
+    {
+      "en": "guest parking validation",
+      "es": "validación de estacionamiento",
+      "category": "customer"
+    }
+  ],
+  "phrases": [
+    {
+      "en": "Good evening, I'm [name] from the charging team. Are you the crew lead?",
+      "es": "Buenas noches, soy [nombre] del equipo de carga. ¿Usted es el encargado?",
+      "context": "Arriving to meet a night crew. Use usted until invited otherwise."
+    },
+    {
+      "en": "Thank you for coming out tonight.",
+      "es": "Gracias por venir esta noche.",
+      "context": "Opening with a vendor crew; builds goodwill."
+    },
+    {
+      "en": "Let me show you where the problem is.",
+      "es": "Déjeme mostrarle dónde está el problema.",
+      "context": "Walking a crew to the issue."
+    },
+    {
+      "en": "Three pole lights are out: number two, four and five.",
+      "es": "Hay tres postes sin luz: el número dos, el cuatro y el cinco.",
+      "context": "Precise scope for a lighting crew."
+    },
+    {
+      "en": "Please keep at least six stalls open while you work.",
+      "es": "Por favor, deje por lo menos seis cajones abiertos mientras trabaja.",
+      "context": "Protecting driver access during work."
+    },
+    {
+      "en": "Please cone off the work area.",
+      "es": "Por favor, ponga conos alrededor del área de trabajo.",
+      "context": "Safety setup instruction."
+    },
+    {
+      "en": "Do not open or touch the charging equipment.",
+      "es": "No abra ni toque el equipo de carga.",
+      "context": "Safety boundary for non-charging vendors."
+    },
+    {
+      "en": "If you need to do anything outside the scope, call me first with a quote.",
+      "es": "Si necesita hacer algo fuera del alcance, llámeme primero con una cotización.",
+      "context": "Controlling unapproved scope."
+    },
+    {
+      "en": "To confirm, can you tell me what you're going to do first?",
+      "es": "Para confirmar, ¿me puede decir qué va a hacer primero?",
+      "context": "Checking understanding without asking only '¿entiende?'"
+    },
+    {
+      "en": "How long do you think it will take?",
+      "es": "¿Cuánto tiempo cree que va a tardar?",
+      "context": "Getting a time estimate."
+    },
+    {
+      "en": "Do you have the parts you need?",
+      "es": "¿Tiene las refacciones que necesita?",
+      "context": "Before work starts. Repuestos outside Mexico."
+    },
+    {
+      "en": "When can you get the part?",
+      "es": "¿Para cuándo puede conseguir la pieza?",
+      "context": "Part availability conversation."
+    },
+    {
+      "en": "Is there a temporary fix we can do today?",
+      "es": "¿Hay alguna solución temporal que podamos hacer hoy?",
+      "context": "When a permanent fix is delayed."
+    },
+    {
+      "en": "Please send me before and after photos.",
+      "es": "Por favor, mándeme fotos de antes y después.",
+      "context": "Proof of completion."
+    },
+    {
+      "en": "Please include the PO number on the invoice.",
+      "es": "Por favor, incluya el número de orden de compra en la factura.",
+      "context": "Invoice hygiene."
+    },
+    {
+      "en": "The invoice doesn't match the purchase order.",
+      "es": "La factura no coincide con la orden de compra.",
+      "context": "Invoice dispute, stated neutrally."
+    },
+    {
+      "en": "We can only pay for work that was completed and verified.",
+      "es": "Solo podemos pagar el trabajo que se terminó y se verificó.",
+      "context": "Explaining the three-way match."
+    },
+    {
+      "en": "Can you send a corrected invoice?",
+      "es": "¿Me puede mandar una factura corregida?",
+      "context": "Resolving a billing error."
+    },
+    {
+      "en": "I'll come back after dark to check the lights.",
+      "es": "Voy a regresar cuando oscurezca para revisar las luces.",
+      "context": "Night verification."
+    },
+    {
+      "en": "Call me if anything comes up.",
+      "es": "Llámeme si surge cualquier cosa.",
+      "context": "Closing with a crew."
+    },
+    {
+      "en": "Great work, thank you.",
+      "es": "Excelente trabajo, muchas gracias.",
+      "context": "Recognizing a crew."
+    },
+    {
+      "en": "Is it safe to work here?",
+      "es": "¿Es seguro trabajar aquí?",
+      "context": "Raising a safety concern."
+    },
+    {
+      "en": "Stop, please. That looks unsafe.",
+      "es": "Deténgase, por favor. Eso no se ve seguro.",
+      "context": "Stopping unsafe work."
+    },
+    {
+      "en": "Was anyone hurt?",
+      "es": "¿Alguien salió herido?",
+      "context": "After an incident."
+    },
+    {
+      "en": "Good morning, Mrs. Ramírez. Thank you for meeting with me.",
+      "es": "Buenos días, señora Ramírez. Gracias por reunirse conmigo.",
+      "context": "Opening a host meeting, formal register."
+    },
+    {
+      "en": "I'm sorry for the inconvenience to you and your customers.",
+      "es": "Disculpe las molestias para usted y sus clientes.",
+      "context": "Acknowledging a host's frustration."
+    },
+    {
+      "en": "I understand your concern.",
+      "es": "Entiendo su preocupación.",
+      "context": "Validating a host before problem-solving."
+    },
+    {
+      "en": "Here's what we're doing and when.",
+      "es": "Le explico lo que vamos a hacer y cuándo.",
+      "context": "Moving a host conversation to action."
+    },
+    {
+      "en": "The crew will be here Wednesday from 8 to noon.",
+      "es": "La cuadrilla va a estar aquí el miércoles de 8 a 12.",
+      "context": "Scheduling notice to a host."
+    },
+    {
+      "en": "Would that time work for you?",
+      "es": "¿Le funciona ese horario?",
+      "context": "Respecting the host's operations."
+    },
+    {
+      "en": "Is there a better day for your business?",
+      "es": "¿Hay algún día que sea mejor para su negocio?",
+      "context": "Offering alternatives to a host."
+    },
+    {
+      "en": "I'll confirm with you by Thursday morning.",
+      "es": "Le confirmo a más tardar el jueves en la mañana.",
+      "context": "Committing to a follow-up."
+    },
+    {
+      "en": "Could you show me the restroom area?",
+      "es": "¿Me podría mostrar el área de los baños?",
+      "context": "Site visit with a host."
+    },
+    {
+      "en": "What time does the gate close at night?",
+      "es": "¿A qué hora cierran el portón en la noche?",
+      "context": "Validating access hours."
+    },
+    {
+      "en": "The app says this site is open 24 hours.",
+      "es": "La aplicación dice que este sitio está abierto las 24 horas.",
+      "context": "Explaining an app mismatch to a host."
+    },
+    {
+      "en": "Could drivers have access after 11 pm?",
+      "es": "¿Sería posible que los conductores tengan acceso después de las 11 de la noche?",
+      "context": "Negotiating after-hours access."
+    },
+    {
+      "en": "Who should I call after hours?",
+      "es": "¿A quién debo llamar fuera del horario de oficina?",
+      "context": "Getting an after-hours contact."
+    },
+    {
+      "en": "We'd like to discuss sharing the cost.",
+      "es": "Nos gustaría platicar sobre compartir el costo.",
+      "context": "Opening a cost-share conversation. Platicar is common in Mexico; conversar or hablar elsewhere."
+    },
+    {
+      "en": "We value our partnership with you.",
+      "es": "Valoramos mucho nuestra relación con ustedes.",
+      "context": "Host retention; formal and warm."
+    },
+    {
+      "en": "Let's walk the site together.",
+      "es": "Recorramos el sitio juntos, si le parece.",
+      "context": "Inviting a host or vendor on a walk."
+    },
+    {
+      "en": "Can you repeat that more slowly, please?",
+      "es": "¿Me lo puede repetir más despacio, por favor?",
+      "context": "When you miss something."
+    },
+    {
+      "en": "I'll send you a summary by email.",
+      "es": "Le mando un resumen por correo.",
+      "context": "Documenting a verbal agreement."
+    },
+    {
+      "en": "Please clean the stalls and empty the trash cans.",
+      "es": "Por favor, limpie los cajones y vacíe los botes de basura.",
+      "context": "Cleaning crew scope."
+    },
+    {
+      "en": "That's not included in the contract.",
+      "es": "Eso no está incluido en el contrato.",
+      "context": "Clarifying scope with a vendor."
+    },
+    {
+      "en": "How often do you come to this site?",
+      "es": "¿Cada cuánto vienen a este sitio?",
+      "context": "Confirming service frequency."
+    }
+  ],
+  "roleplays": [
+    {
+      "id": "rp-lighting-night",
+      "title": "Directing a lighting crew at night",
+      "setting": "Fictional practice: 9 pm at an outlet-mall charging site. Three pole lights are dark. You meet the lighting contractor's crew lead, Don Roberto, in the lot.",
+      "turns": [
+        {
+          "speaker": "them",
+          "es": "Buenas noches. ¿Usted es la persona de la compañía de carga? Me dijeron que hay unas luces apagadas.",
+          "en": "Good evening. Are you the person from the charging company? They told me some lights are out."
+        },
+        {
+          "speaker": "you",
+          "options": [
+            {
+              "es": "Buenas noches, don Roberto. Sí, soy [nombre]. Gracias por venir tan tarde. Déjeme mostrarle: son tres postes, el dos, el cuatro y el cinco.",
+              "en": "Good evening, Don Roberto. Yes, I'm [name]. Thanks for coming so late. Let me show you: it's three poles, two, four and five.",
+              "correct": true,
+              "feedback": "Respectful greeting, thanks, and a precise scope with pole numbers."
+            },
+            {
+              "es": "Sí. Arregla las luces.",
+              "en": "Yes. Fix the lights.",
+              "correct": false,
+              "feedback": "Too curt and vague. Which lights? Use usted and specifics."
+            },
+            {
+              "es": "¿Entiende inglés? Es más fácil.",
+              "en": "Do you understand English? It's easier.",
+              "correct": false,
+              "feedback": "You speak Spanish; using it builds trust and reduces errors."
+            }
+          ]
+        },
+        {
+          "speaker": "them",
+          "es": "Muy bien. ¿Puedo cerrar todo el estacionamiento para trabajar más rápido?",
+          "en": "Okay. Can I close the whole lot to work faster?"
+        },
+        {
+          "speaker": "you",
+          "options": [
+            {
+              "es": "Sí, cierre todo, no importa.",
+              "en": "Yes, close everything, it doesn't matter.",
+              "correct": false,
+              "feedback": "Drivers still need to charge; closing the lot creates new tickets."
+            },
+            {
+              "es": "Prefiero que deje por lo menos seis cajones abiertos. Ponga conos solo alrededor de cada poste mientras trabaja, por favor.",
+              "en": "I'd rather you leave at least six stalls open. Please cone off only around each pole while you work.",
+              "correct": true,
+              "feedback": "Protects driver access and sets a clear safety boundary."
+            },
+            {
+              "es": "No sé, haga lo que quiera.",
+              "en": "I don't know, do whatever you want.",
+              "correct": false,
+              "feedback": "You own the site experience; give clear direction."
+            }
+          ]
+        },
+        {
+          "speaker": "them",
+          "es": "Va. Una cosa: el poste cinco tiene el cable dañado en la base. Eso es más trabajo que cambiar la fotocelda.",
+          "en": "Okay. One thing: pole five has a damaged wire at the base. That's more work than replacing the photocell."
+        },
+        {
+          "speaker": "you",
+          "options": [
+            {
+              "es": "Pues arréglelo y luego me cobra lo que sea.",
+              "en": "Well fix it and charge me whatever.",
+              "correct": false,
+              "feedback": "That invites unapproved scope and a surprise invoice."
+            },
+            {
+              "es": "Déjelo así, no hay presupuesto.",
+              "en": "Leave it, there's no budget.",
+              "correct": false,
+              "feedback": "A damaged wire may be a safety issue; you need to know the cost and risk."
+            },
+            {
+              "es": "Gracias por avisarme. ¿Es seguro dejarlo así esta noche? Mándeme una cotización con fotos antes de hacer ese trabajo extra, y por favor siga con los postes dos y cuatro.",
+              "en": "Thanks for telling me. Is it safe to leave it tonight? Send me a quote with photos before doing that extra work, and please continue with poles two and four.",
+              "correct": true,
+              "feedback": "Checks safety first, controls scope with a quote, and keeps approved work moving."
+            }
+          ]
+        },
+        {
+          "speaker": "them",
+          "es": "Sí, está seguro, lo dejo apagado y aislado. Le mando la cotización mañana temprano.",
+          "en": "Yes, it's safe, I'll leave it off and isolated. I'll send you the quote early tomorrow."
+        },
+        {
+          "speaker": "you",
+          "options": [
+            {
+              "es": "Perfecto. Para confirmar: hoy repara el dos y el cuatro, deja el cinco aislado, y mañana me manda la cotización con fotos. Regreso a las diez para revisar las luces.",
+              "en": "Perfect. To confirm: today you repair two and four, leave five isolated, and tomorrow you send the quote with photos. I'll be back at ten to check the lights.",
+              "correct": true,
+              "feedback": "Summarizes the plan and commits to a night verification."
+            },
+            {
+              "es": "Ok, bye.",
+              "en": "Okay, bye.",
+              "correct": false,
+              "feedback": "No confirmation of scope or follow-up."
+            },
+            {
+              "es": "¿Entiende todo?",
+              "en": "Do you understand everything?",
+              "correct": false,
+              "feedback": "A yes/no check rarely catches misunderstandings; summarize instead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rp-gate-part",
+      "title": "Gate vendor: the part is not available",
+      "setting": "Fictional practice: a downtown garage gate arm keeps failing. The gate contractor, Sra. Elena Torres, calls to say the replacement motor is back-ordered.",
+      "turns": [
+        {
+          "speaker": "them",
+          "es": "Buenas tardes. Le llamo por el portón del garaje del centro. La refacción del motor no está disponible; el proveedor dice que tarda tres semanas.",
+          "en": "Good afternoon. I'm calling about the downtown garage gate. The motor part isn't available; the supplier says it takes three weeks."
+        },
+        {
+          "speaker": "you",
+          "options": [
+            {
+              "es": "¿Tres semanas? Eso es inaceptable, ustedes siempre fallan.",
+              "en": "Three weeks? That's unacceptable, you always fail.",
+              "correct": false,
+              "feedback": "Blame shuts the conversation down before you find options."
+            },
+            {
+              "es": "Gracias por avisarme pronto, señora Torres. Tres semanas es mucho para los conductores. ¿Hay alguna solución temporal mientras llega la pieza?",
+              "en": "Thanks for telling me early, Mrs. Torres. Three weeks is a long time for drivers. Is there a temporary fix while the part arrives?",
+              "correct": true,
+              "feedback": "Acknowledges, states impact, and moves to options."
+            },
+            {
+              "es": "Bueno, avíseme cuando llegue.",
+              "en": "Okay, let me know when it arrives.",
+              "correct": false,
+              "feedback": "Accepting a three-week outage without exploring options leaves drivers locked out."
+            }
+          ]
+        },
+        {
+          "speaker": "them",
+          "es": "Podemos dejar la pluma levantada en modo manual, pero el dueño del garaje tiene que estar de acuerdo, por la seguridad.",
+          "en": "We can leave the arm raised in manual mode, but the garage owner has to agree, for security reasons."
+        },
+        {
+          "speaker": "you",
+          "options": [
+            {
+              "es": "Déjela levantada, yo le aviso al dueño después.",
+              "en": "Leave it up, I'll tell the owner later.",
+              "correct": false,
+              "feedback": "The host must agree first; it's their property and security."
+            },
+            {
+              "es": "Entiendo. Hablo hoy con el administrador del garaje y le confirmo. ¿Hay otro proveedor que tenga la pieza más rápido, aunque cueste un poco más?",
+              "en": "Understood. I'll talk to the garage manager today and confirm with you. Is there another supplier that has the part faster, even if it costs a bit more?",
+              "correct": true,
+              "feedback": "Respects host consent and explores a faster path."
+            },
+            {
+              "es": "No, eso no se puede.",
+              "en": "No, that's not possible.",
+              "correct": false,
+              "feedback": "Rejecting the workaround without checking with the host closes a good option."
+            }
+          ]
+        },
+        {
+          "speaker": "them",
+          "es": "Puedo buscar con otro distribuidor. Tal vez en una semana, pero sale como 300 dólares más.",
+          "en": "I can check with another distributor. Maybe one week, but it costs about 300 dollars more."
+        },
+        {
+          "speaker": "you",
+          "options": [
+            {
+              "es": "Está bien, cómprela ya.",
+              "en": "Fine, buy it now.",
+              "correct": false,
+              "feedback": "Spending without written quote and approval creates an invoice problem."
+            },
+            {
+              "es": "Mándeme por escrito la cotización con las dos opciones, la de una semana y la de tres, y le respondo mañana antes de mediodía con la aprobación.",
+              "en": "Send me the quote in writing with both options, one week and three weeks, and I'll answer tomorrow before noon with the approval.",
+              "correct": true,
+              "feedback": "Gets written options, commits to a decision time, and keeps PO control."
+            },
+            {
+              "es": "No pagamos extras nunca.",
+              "en": "We never pay extras.",
+              "correct": false,
+              "feedback": "A modest extra may be worth it for a Sev 1 access problem; evaluate it."
+            }
+          ]
+        },
+        {
+          "speaker": "them",
+          "es": "De acuerdo. Hoy en la tarde le mando la cotización.",
+          "en": "Agreed. I'll send you the quote this afternoon."
+        },
+        {
+          "speaker": "you",
+          "options": [
+            {
+              "es": "Perfecto. Entonces: usted me manda la cotización hoy, yo hablo con el administrador sobre el modo manual, y le confirmo todo mañana antes de las doce. Muchas gracias.",
+              "en": "Perfect. So: you send me the quote today, I talk to the manager about manual mode, and I confirm everything tomorrow before noon. Thank you very much.",
+              "correct": true,
+              "feedback": "Clear recap of who does what and when."
+            },
+            {
+              "es": "Ok, ya veremos.",
+              "en": "Okay, we'll see.",
+              "correct": false,
+              "feedback": "Vague; no owners or dates."
+            },
+            {
+              "es": "Mándemela cuando pueda.",
+              "en": "Send it whenever you can.",
+              "correct": false,
+              "feedback": "Removes the deadline you just agreed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rp-host-cleanliness",
+      "title": "Upset host manager: cleanliness",
+      "setting": "Fictional practice: a grocery store manager, Sr. Martínez, stops you during a site visit. Trash has been piling up around the charging stalls.",
+      "turns": [
+        {
+          "speaker": "them",
+          "es": "Disculpe, ¿usted es de la compañía de los cargadores? Mire nada más cómo está esto. Mis clientes se quejan de la basura y nadie me responde.",
+          "en": "Excuse me, are you from the charger company? Just look at this. My customers complain about the trash and nobody answers me."
+        },
+        {
+          "speaker": "you",
+          "options": [
+            {
+              "es": "Eso no es mi culpa, es del proveedor de limpieza.",
+              "en": "That's not my fault, it's the cleaning vendor's.",
+              "correct": false,
+              "feedback": "Blaming a vendor sounds evasive; the host wants ownership."
+            },
+            {
+              "es": "Sí, señor Martínez, soy [nombre]. Tiene toda la razón, esto no se ve bien. Disculpe las molestias. ¿Desde cuándo está así?",
+              "en": "Yes, Mr. Martínez, I'm [name]. You're absolutely right, this doesn't look good. Sorry for the trouble. Since when has it been like this?",
+              "correct": true,
+              "feedback": "Usted, empathy, ownership, and a question to understand the problem."
+            },
+            {
+              "es": "Oye, tranquilo, ya lo vamos a arreglar.",
+              "en": "Hey, calm down, we'll fix it.",
+              "correct": false,
+              "feedback": "Informal tú and telling an upset host to calm down sound dismissive."
+            }
+          ]
+        },
+        {
+          "speaker": "them",
+          "es": "Desde hace dos semanas. Antes venían dos veces por semana y ahora casi no vienen.",
+          "en": "For two weeks. They used to come twice a week and now they barely come."
+        },
+        {
+          "speaker": "you",
+          "options": [
+            {
+              "es": "Entiendo. Voy a revisar hoy mismo el registro de visitas del proveedor de limpieza. Mientras tanto, pido una limpieza extra para mañana.",
+              "en": "I understand. I'll review the cleaning vendor's visit log today. Meanwhile, I'll request an extra cleaning for tomorrow.",
+              "correct": true,
+              "feedback": "Investigates the cause and gives a near-term fix."
+            },
+            {
+              "es": "No creo, el contrato dice dos veces por semana.",
+              "en": "I don't think so, the contract says twice a week.",
+              "correct": false,
+              "feedback": "Contradicting the host without checking damages trust; verify first."
+            },
+            {
+              "es": "Usted podría poner a alguien de su tienda a limpiar.",
+              "en": "You could have someone from your store clean.",
+              "correct": false,
+              "feedback": "Shifting your responsibility to the host is not a good look."
+            }
+          ]
+        },
+        {
+          "speaker": "them",
+          "es": "Bueno. Pero no quiero que esto se repita. Mi contrato con ustedes se renueva este año.",
+          "en": "Okay. But I don't want this to happen again. My agreement with you renews this year."
+        },
+        {
+          "speaker": "you",
+          "options": [
+            {
+              "es": "Sí, sí, no se preocupe.",
+              "en": "Yes, yes, don't worry.",
+              "correct": false,
+              "feedback": "Empty reassurance; give concrete steps."
+            },
+            {
+              "es": "Bueno, eso lo ve otra persona.",
+              "en": "Well, someone else handles that.",
+              "correct": false,
+              "feedback": "Renewal is relationship work; don't hand it off in the moment."
+            },
+            {
+              "es": "Lo entiendo y valoramos mucho trabajar con ustedes. Le propongo esto: le mando cada semana las fotos de cada limpieza durante un mes, y nos reunimos en tres semanas para revisar cómo va.",
+              "en": "I understand, and we really value working with you. Here's my proposal: I'll send you photos of each cleaning every week for a month, and we'll meet in three weeks to review how it's going.",
+              "correct": true,
+              "feedback": "Shows value for the relationship and offers visible proof plus a follow-up."
+            }
+          ]
+        },
+        {
+          "speaker": "them",
+          "es": "Me parece bien. Aquí tiene mi tarjeta.",
+          "en": "That sounds good. Here's my card."
+        },
+        {
+          "speaker": "you",
+          "options": [
+            {
+              "es": "Muchas gracias, señor Martínez. Hoy en la tarde le mando un correo con lo que acordamos: limpieza extra mañana, fotos semanales y reunión en tres semanas.",
+              "en": "Thank you very much, Mr. Martínez. This afternoon I'll email you what we agreed: extra cleaning tomorrow, weekly photos and a meeting in three weeks.",
+              "correct": true,
+              "feedback": "Confirms in writing and recaps commitments."
+            },
+            {
+              "es": "Gracias, bye.",
+              "en": "Thanks, bye.",
+              "correct": false,
+              "feedback": "Misses the chance to confirm commitments in writing."
+            },
+            {
+              "es": "Gracias. Si vuelve a pasar, llámeme.",
+              "en": "Thanks. If it happens again, call me.",
+              "correct": false,
+              "feedback": "Puts the burden back on the host to detect problems."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rp-cleaning-scope",
+      "title": "Cleaning crew: clarifying scope",
+      "setting": "Fictional practice: you meet a new cleaning crew lead, Lupe, at a travel-center charging site to walk the scope before their first scheduled visit.",
+      "turns": [
+        {
+          "speaker": "them",
+          "es": "Hola, buenos días. Soy Lupe, la encargada. Nos dijeron que limpiemos el área de los cargadores, pero no sabemos bien qué incluye.",
+          "en": "Hi, good morning. I'm Lupe, the crew lead. They told us to clean the charger area, but we're not sure what it includes."
+        },
+        {
+          "speaker": "you",
+          "options": [
+            {
+              "es": "Limpien todo, lo que vean sucio.",
+              "en": "Clean everything, whatever looks dirty.",
+              "correct": false,
+              "feedback": "Vague scope leads to missed tasks or billing disputes."
+            },
+            {
+              "es": "Buenos días, Lupe, mucho gusto. Gracias por venir a revisarlo antes. Caminemos juntas el área y le muestro exactamente qué incluye.",
+              "en": "Good morning, Lupe, nice to meet you. Thanks for coming to review it beforehand. Let's walk the area together and I'll show you exactly what's included.",
+              "correct": true,
+              "feedback": "Friendly, appreciative, and proposes walking the scope on site. (Use juntos if you are male.)"
+            },
+            {
+              "es": "Está en el contrato, léalo.",
+              "en": "It's in the contract, read it.",
+              "correct": false,
+              "feedback": "Unhelpful; a walk-through prevents errors."
+            }
+          ]
+        },
+        {
+          "speaker": "them",
+          "es": "Muy bien. ¿Limpiamos también las pantallas de los cargadores?",
+          "en": "Okay. Do we also clean the charger screens?"
+        },
+        {
+          "speaker": "you",
+          "options": [
+            {
+              "es": "Sí, con agua y jabón.",
+              "en": "Yes, with soap and water.",
+              "correct": false,
+              "feedback": "Don't improvise on equipment; you could cause damage."
+            },
+            {
+              "es": "Claro, límpienlo todo.",
+              "en": "Sure, clean everything.",
+              "correct": false,
+              "feedback": "Same risk: the equipment is outside this vendor's scope."
+            },
+            {
+              "es": "No, el equipo de carga no está en su alcance. Solo el piso de los cajones, los botes de basura, las bancas y la banqueta alrededor.",
+              "en": "No, the charging equipment is not in your scope. Just the stall pavement, the trash cans, the benches and the sidewalk around them.",
+              "correct": true,
+              "feedback": "Clear boundary that protects the equipment and defines the work."
+            }
+          ]
+        },
+        {
+          "speaker": "them",
+          "es": "Entendido. ¿Y si encontramos algo roto, como un tope o una lámpara?",
+          "en": "Understood. And if we find something broken, like a wheel stop or a lamp?"
+        },
+        {
+          "speaker": "you",
+          "options": [
+            {
+              "es": "Repárenlo ustedes y me cobran.",
+              "en": "Fix it yourselves and bill me.",
+              "correct": false,
+              "feedback": "Repairs are outside a cleaning scope and need approval."
+            },
+            {
+              "es": "No lo arreglen. Tómenle una foto y mándenmela por mensaje con el número de cajón. Yo mando a quien corresponda.",
+              "en": "Don't fix it. Take a photo and text it to me with the stall number. I'll send the right vendor.",
+              "correct": true,
+              "feedback": "Turns the crew into extra eyes without expanding their scope."
+            },
+            {
+              "es": "Ignórenlo.",
+              "en": "Ignore it.",
+              "correct": false,
+              "feedback": "Wastes a chance to catch issues early."
+            }
+          ]
+        },
+        {
+          "speaker": "them",
+          "es": "Perfecto. Venimos los martes y viernes en la mañana.",
+          "en": "Perfect. We come Tuesdays and Fridays in the morning."
+        },
+        {
+          "speaker": "you",
+          "options": [
+            {
+              "es": "Muy bien. Para confirmar: martes y viernes, cajones, botes, bancas y banqueta, nada del equipo de carga, y fotos de antes y después en cada visita. ¿Tiene alguna pregunta?",
+              "en": "Great. To confirm: Tuesdays and Fridays, stalls, trash cans, benches and sidewalk, nothing on the charging equipment, and before and after photos each visit. Any questions?",
+              "correct": true,
+              "feedback": "Summarizes scope, frequency and proof, and invites questions."
+            },
+            {
+              "es": "Ok, nos vemos.",
+              "en": "Okay, see you.",
+              "correct": false,
+              "feedback": "No confirmation of scope or proof of work."
+            },
+            {
+              "es": "¿Entendió?",
+              "en": "Did you understand?",
+              "correct": false,
+              "feedback": "A yes/no check doesn't confirm details; summarize instead."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

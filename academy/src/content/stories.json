@@ -1,0 +1,94 @@
+[
+  {
+    "id": "s1",
+    "title": "Cutting SLA turnaround from 72h to 24-48h",
+    "situation": "At Sun Life I own a 30+ account group insurance portfolio across Houston, Austin and San Antonio (about $18M in annualized premium). Our pricing and reporting workflow took about 72 hours, and our 15+ broker partners felt the wait.",
+    "task": "Shorten turnaround without losing accuracy, so brokers got pricing and reports faster.",
+    "action": "I mapped the workflow step by step and found most of the time went to manual data pulls and report formatting, not judgment. I automated the repeatable pricing and reporting steps, standardized the inputs, and kept human review where judgment mattered. [edit: add the tools you used and who you worked with]",
+    "result": "SLA turnaround dropped from 72 hours to 24-48 hours. The lesson I'd bring to site issues: time to resolution is lost in handoffs and waiting, so remove the waits before pushing people to work faster.",
+    "competencies": [
+      "siteIssues",
+      "dataAnalysis",
+      "stakeholderComms"
+    ],
+    "source": "Sun Life Financial, Employee Benefits Internal Specialist (2023 to now)"
+  },
+  {
+    "id": "s2",
+    "title": "Running annual vendor RFPs across 20+ properties",
+    "situation": "Samuels & Associates, a Boston commercial real estate developer, renews building-service vendors every year across a 20+ property portfolio: fire safety inspections and equipment replacement, HVAC, maintenance and cleaning.",
+    "task": "Run the annual RFPs and renewals for these service categories and get agreements executed before existing ones lapsed.",
+    "action": "I prepared and issued the RFPs, compared the bids that came back, coordinated with the property management team on what each property needed, and drafted and executed the resulting agreements. [edit: add how you compared bids and an example of a choice you made]",
+    "result": "I drafted and executed 150+ vendor agreements across the portfolio during the cycle. [edit: add any outcome you can confirm, such as no lapses in coverage]",
+    "competencies": [
+      "vendorMgmt",
+      "propertyMgmt",
+      "financials"
+    ],
+    "source": "Samuels & Associates, Legal Operations Intern (summer 2022)"
+  },
+  {
+    "id": "s3",
+    "title": "Site visits with the property management team",
+    "situation": "At Samuels, the vendor contracts I worked on covered services at properties I hadn't seen, and the property management team did regular site visits.",
+    "task": "Understand how contracts and building services translated into what was actually happening at each property.",
+    "action": "I joined the property management team on site visits, saw building services and conditions first hand, and connected what I saw to the scopes and renewals I was managing. [edit: add one specific thing you noticed on a visit and what came of it]",
+    "result": "I came away knowing what to check on a property and how site conditions should shape vendor scopes and renewals. [edit: add a concrete outcome if you have one] This is the base I'd build on for regular site visits in a charging submarket.",
+    "competencies": [
+      "propertyMgmt",
+      "siteIssues"
+    ],
+    "source": "Samuels & Associates, Legal Operations Intern (summer 2022)"
+  },
+  {
+    "id": "s4",
+    "title": "Turning around a broker escalation",
+    "situation": "At Sun Life I'm the point of contact for 15+ broker partners. A broker escalated because a deliverable for one of their clients was later than they expected and their client was pressing them. [edit: add your details]",
+    "task": "Restore the broker's confidence and deliver what their client needed, without letting it happen again.",
+    "action": "I called the broker the same day rather than replying by email, listened, and acknowledged the delay without excuses. I committed to a specific delivery date, told them what I needed from them, and updated them before they had to ask. [edit: add your details] Afterward I looked at why it happened.",
+    "result": "I delivered on the date I committed to and the relationship stayed intact. [edit: add your details] The root cause fed into the workflow changes that cut turnaround from 72 hours to 24-48.",
+    "competencies": [
+      "stakeholderComms",
+      "hostRelations"
+    ],
+    "source": "Sun Life Financial, Employee Benefits Internal Specialist (2023 to now)"
+  },
+  {
+    "id": "s5",
+    "title": "Trend analysis on census and claims data",
+    "situation": "Across my 30+ Sun Life accounts, renewal issues can build quietly in census and claims data before anyone raises them.",
+    "task": "Spot accounts that need attention early, rather than reacting at renewal.",
+    "action": "I analyze census and claims data for trends across my accounts, compare changes over time, and raise what I find with the broker partner early. [edit: add a specific trend you found and what you did about it]",
+    "result": "I can get ahead of renewal conversations instead of being surprised by them. [edit: add an outcome you can confirm] In this role, the same approach applies to ticket data: Pareto by category and site, repeat tickets, and preventive maintenance campaigns.",
+    "competencies": [
+      "dataAnalysis"
+    ],
+    "source": "Sun Life Financial, Employee Benefits Internal Specialist (2023 to now)"
+  },
+  {
+    "id": "s6",
+    "title": "Building the contract and renewal tracker",
+    "situation": "At Samuels, vendor agreements across 20+ properties and several service categories all had different expiry dates, and tracking them through files and email was unreliable.",
+    "task": "Make sure no renewal was missed and everyone could see where each agreement stood.",
+    "action": "I built a contract and renewal tracker listing every agreement with its vendor, property, service category, expiry date, status and next action, and I used it to sequence the renewal work by expiry date and risk. [edit: add the tool and how the team used it]",
+    "result": "Renewals were visible in one place and sequenced by urgency across 150+ agreements. [edit: add an outcome you can confirm] This is how I'd track host agreements, vendor contracts and COIs in a charging submarket.",
+    "competencies": [
+      "vendorMgmt",
+      "propertyMgmt"
+    ],
+    "source": "Samuels & Associates, Legal Operations Intern (summer 2022)"
+  },
+  {
+    "id": "s7",
+    "title": "Auditing 120+ legal invoices in TimeSolv",
+    "situation": "At Samuels, outside legal invoices needed review before payment.",
+    "task": "Review invoices for accuracy against agreed terms before they were approved.",
+    "action": "I reviewed 120+ legal invoices in TimeSolv, checking rates, time entries and charges against the engagement terms and flagging specific line items that didn't match. [edit: add an example of an error you caught, if you have one]",
+    "result": "Invoices were checked line by line before payment. [edit: add an outcome you can confirm] The same discipline maps to the three-way match for vendor invoices here: PO, proof of work, invoice.",
+    "competencies": [
+      "financials",
+      "vendorMgmt"
+    ],
+    "source": "Samuels & Associates, Legal Operations Intern (summer 2022)"
+  }
+]

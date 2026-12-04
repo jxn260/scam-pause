@@ -1,0 +1,499 @@
+{
+  "id": "m2",
+  "number": 2,
+  "title": "Property & facilities management",
+  "description": "The heart of the role as the team moves toward amenity-rich sites: host relationships and retention, the vendor lifecycle, maintenance, amenity strategy, site visits and risk basics. Each lesson maps to your Samuels & Associates and Sun Life experience.",
+  "lessons": [
+    {
+      "id": "m2-l1",
+      "title": "Site host relationships: what hosts want and how deals work",
+      "minutes": 9,
+      "competencies": [
+        "hostRelations",
+        "propertyMgmt"
+      ],
+      "summary": "Why property owners host charging sites, the basics of license vs lease agreements, renewals and cost sharing.",
+      "sections": [
+        {
+          "heading": "Who site hosts are and why they say yes",
+          "body": "A **site host** is the property owner or operator whose land the charging site sits on: a hotel, grocery chain, shopping center landlord, restaurant, travel center or parking operator. The host is not a customer in the usual sense and not a vendor. They are a partner whose daily decisions shape the driver's experience.\n\nWhat hosts typically want from hosting chargers:\n\n- **Foot traffic and spend.** Drivers waiting 15 to 40 minutes [verify] buy coffee, groceries and meals. This is often the main reason retailers host.\n- **Guest and tenant amenity.** Hotels and office or retail landlords use chargers to attract guests and tenants.\n- **Revenue or rent,** depending on the deal structure.\n- **Sustainability and brand** goals.\n- **Low hassle.** Hosts do not want complaints at their front desk, damage to their lot, liability, or a project that eats their facilities team's time.\n\nThe last point is the one you control most. A host who only hears from you when something is wrong, or who fields angry drivers because the app hours are wrong, starts to see the site as a burden."
+        },
+        {
+          "heading": "License vs lease: the basics",
+          "body": "The legal right to put chargers on someone else's land is usually set out in a written agreement. Two common forms, described generally (actual terms vary and are set by legal teams):\n\n- **License:** permission to use a defined area for a defined purpose. It generally does not give the user an ownership-like interest in the land and may be easier to end. Licenses are common for equipment placed on someone else's property [verify with counsel for any specific jurisdiction].\n- **Lease:** grants the tenant a possessory interest in a defined space for a term, typically with stronger rights and obligations on both sides, and sometimes recorded against the property [verify].\n- **Easements** are often used for utility access, for example so the utility can reach a transformer [verify].\n\nTerms worth knowing in any host agreement:\n\n- **Term and renewal options:** initial term, automatic renewals, notice windows to renew or terminate.\n- **Premises and access:** which stalls and areas, hours of access, what happens during host construction.\n- **Responsibilities:** who maintains lighting, paving, snow, landscaping, restrooms and signage.\n- **Payments:** rent, revenue share, utility costs, or none.\n- **Insurance and indemnity:** what each side must carry and who covers which risks.\n- **Removal and restoration:** what happens to equipment at the end.\n\nYou will not draft these agreements, but you will live by them every day, because they decide who fixes what."
+        },
+        {
+          "heading": "Renewals and cost sharing",
+          "body": "**Renewals** are where months of site experience turn into a yes or no. The key dates are the expiration date and the **notice window**, the deadline by which a party must say it will renew, renegotiate or terminate. Missing a notice window can force a rushed negotiation or an unwanted renewal on old terms.\n\n**Cost sharing** is how the operator and host split the cost of improvements that benefit both. Common patterns:\n\n- **Split capital cost:** each side pays a share of a canopy, lighting upgrade or seating area.\n- **In-kind:** the host provides restroom access or parking validation, the operator pays for signage or lighting.\n- **Responsibility swap:** the operator takes over lighting maintenance for the stall area, the host keeps snow removal.\n\n*Fictional example:* A travel center host wants shade for drivers and is open to splitting a $30,000 canopy. A 50/50 split costs each side $15,000. If the canopy lifts the site's rating and reduces heat complaints, the host gains happier customers and you gain a stronger case at renewal."
+        },
+        {
+          "heading": "Being the host's best partner",
+          "body": "Practical habits that make hosts want to renew:\n\n- **One named contact.** The host should know exactly who to call, and you should answer quickly.\n- **No surprises.** Tell the host before a vendor shows up, before construction, and before you change signage or app hours.\n- **Fix your own issues fast.** Your speed on operator-owned assets is your credibility when you ask the host to fix theirs.\n- **Share data they care about.** Session counts, peak times and driver feedback about their amenities help them see value.\n- **Ask what they need.** Parking validation trouble, a renovation plan, a new manager. Early knowledge avoids conflict later."
+        }
+      ],
+      "experienceMap": "At Samuels & Associates you worked inside a commercial real estate developer, the kind of company that *is* a site host. You saw from the owner's side what building teams care about: tenant experience, vendor reliability, liability and not being surprised. You also drafted and executed 150+ vendor agreements, so you can read a contract for term, notice windows, responsibilities and insurance.\n\nAt Sun Life you own renewals for a 30+ account portfolio with about $18M in annualized premium and keep 15+ broker partners engaged. Holding a client through a renewal while the relationship has friction is the core host retention skill.\n\n**Gap:** you have not negotiated a real estate license or lease. Say so, and position yourself as someone who reads agreements carefully, tracks obligations and dates, and partners with legal and real estate teams on terms.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "Which statement best describes the general difference between a license and a lease?",
+          "options": [
+            "A license always lasts longer than a lease",
+            "A license is generally permission to use space for a purpose, while a lease generally grants a possessory interest for a term",
+            "A lease never includes renewal options",
+            "There is no practical difference"
+          ],
+          "answer": 1,
+          "explanation": "In general terms, a license grants permission to use and is often easier to end, while a lease grants a possessory interest with stronger rights and obligations. Specific terms depend on the agreement and jurisdiction."
+        },
+        {
+          "type": "order",
+          "prompt": "Order the steps to prepare for a host agreement that expires in 12 months.",
+          "items": [
+            "Confirm the expiration date and the notice window in the agreement",
+            "Review site performance, tickets and host-owned issues",
+            "Meet the host to learn their goals and pain points",
+            "Propose improvements or cost-sharing options",
+            "Hand off agreed terms to legal or real estate to document the renewal"
+          ],
+          "explanation": "Know your deadlines, know your data, listen to the host, then propose, then document. Proposing before listening often misses what the host actually wants."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: A hotel host says, 'Your drivers keep coming to my front desk angry about the garage gate. I'm not sure this is worth it.' The app lists the site as 24/7, but the garage locks at 11 pm.",
+          "options": [
+            "Tell the host the gate is their responsibility",
+            "Apologize, correct the app hours right away, then work with the host on a longer-term access solution and check in after two weeks",
+            "Offer the host a discount on charging",
+            "Wait until renewal to address it"
+          ],
+          "answer": 1,
+          "explanation": "The wrong app hours are the operator's error and are pushing angry drivers onto the host's staff. Fix what you own immediately, then solve access together and follow up. That rebuilds trust before renewal."
+        }
+      ],
+      "interviewNote": "The hiring team values keeping hosts in the portfolio long term, so expect \"How would you manage a host relationship?\" or \"What does a host want?\" A strong line: \"Hosts want foot traffic and amenity value without hassle. My job is to make the site easy to host: one named contact, no surprises, fast fixes on what we own, and data that shows them the value. At Samuels I saw that from the owner's side, managing the vendors behind a 20+ property portfolio.\""
+    },
+    {
+      "id": "m2-l2",
+      "title": "Long-term host partnerships and retention",
+      "minutes": 9,
+      "competencies": [
+        "hostRelations",
+        "stakeholderComms"
+      ],
+      "summary": "A renewal playbook that starts 12 months out, the early-warning signals of a host at risk, and the cadence that keeps hosts in the portfolio.",
+      "sections": [
+        {
+          "heading": "Retention is built every month, not at renewal",
+          "body": "By the time a renewal meeting happens, the host has already made most of the decision. They remember whether their front desk got complaints, whether your vendors were reliable, and whether you showed up when it mattered.\n\nA simple relationship cadence for a submarket portfolio:\n\n- **Monthly:** a short update for active or at-risk hosts: open issues, what was fixed, anything coming up.\n- **Quarterly:** a check-in call or visit with key hosts: session trends, driver feedback on their amenities, plans on both sides.\n- **Annually:** a site review with the host, ideally on site, covering condition, upgrades and the year ahead.\n- **Event-driven:** before any vendor work, construction, app change or policy change that affects them.\n\nKeep a **host health score** for each site, combining relationship and site signals, so you can see who needs attention before it becomes a crisis."
+        },
+        {
+          "heading": "Early-warning signals",
+          "body": "Watch for signals that a host is drifting toward non-renewal:\n\n- **Slow or no responses** to emails and calls, or a contact who has left with no replacement.\n- **Rising host-sourced complaints:** front desk issues, damage to their lot, parking disputes.\n- **Unresolved host asks:** they asked for more stalls, parking validation help or shade, and nothing happened.\n- **Repeat issues on shared assets** like lighting or gates that bounce between owners.\n- **Changes at the property:** new ownership, new management company, renovation or redevelopment plans.\n- **Falling site performance:** lower ratings, more tickets per 1,000 sessions.\n- **A competitor nearby** or another charging site close by that makes this one less important to you or to them.\n\n*Fictional example:* A fictional retail host has a 3.0 rating, has not replied to two emails, and has a new property manager. The agreement expires in 5 months. Three signals plus a short runway means this site moves to the top of your list this week, not next quarter."
+        },
+        {
+          "heading": "The renewal calendar: starting 12 months out",
+          "body": "Put every host agreement on a calendar and work backwards from the expiration and notice dates.\n\n1. **12 months out:** confirm dates, notice window and renewal options. Pull a site performance summary. Assign a host health score.\n2. **9 to 10 months out:** meet the host. Ask what is working, what is not, and what they want next. Start a list of issues to fix and asks to price.\n3. **6 to 8 months out:** fix the outstanding issues you own. Price upgrades and cost-sharing options. Align internally on what you can offer.\n4. **4 to 6 months out:** present a proposal: improvements, cost sharing, term. Negotiate.\n5. **Before the notice deadline:** finalize terms and hand off to legal or real estate to document. Confirm in writing.\n6. **After renewal:** deliver what you promised, on time, and report back.\n\nIf a site is already inside the 6-month window when you inherit it, compress the steps but keep the order: dates, listen, fix, propose, document."
+        },
+        {
+          "heading": "Prioritizing a portfolio with limited time and money",
+          "body": "You will never have enough site visits or budget to treat every host the same. Rank them:\n\n- **Value at risk:** how much the site matters, for example monthly sessions x average revenue per session.\n- **Risk of loss:** health score and early-warning signals.\n- **Time to deadline:** months until notice or expiration.\n- **Cost to fix:** what it would take to change the host's mind.\n\n*Fictional example:* Fictional site A has 14,800 monthly sessions, a 7-month runway and a host open to splitting a canopy. Fictional site B has 1,600 monthly sessions, an unresponsive host, 5 months left and another charging site 3 miles away. Site A gets the visit and the cost-sharing offer first. Site B gets a call and a clear-eyed discussion internally about whether to renew at all. Retention is the goal, but not at any price."
+        }
+      ],
+      "experienceMap": "This is your strongest story for the insider's \"keeping hosts in the portfolio\" point. At Sun Life you own renewals for a 30+ account group insurance portfolio, about $18M in annualized premium across Houston, Austin and San Antonio, and you keep 15+ broker partners engaged. Your census and claims trend analysis is how you spot at-risk accounts early, the same as a host health score.\n\nAt Samuels & Associates you built a contract and renewal tracker for vendor agreements, which is exactly a renewal calendar.\n\n**Gap:** your renewals have been for insurance and vendor contracts, not physical sites you own over years. Bridge it by framing your Sun Life process (early review, listen, fix, propose, document) and showing how it maps step by step onto a 12-month host renewal calendar.",
+      "check": [
+        {
+          "type": "order",
+          "prompt": "Order the renewal calendar steps, starting 12 months out.",
+          "items": [
+            "Confirm dates and notice window, pull a performance summary",
+            "Meet the host to learn what is working and what they want",
+            "Fix outstanding issues you own and price upgrade options",
+            "Present and negotiate a proposal",
+            "Document the agreed terms before the notice deadline"
+          ],
+          "explanation": "Dates and data first, then listening, then fixing and pricing, then proposing, then documenting. Delivering on promises after renewal keeps the cycle going."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which is the strongest early-warning signal that a host may not renew?",
+          "options": [
+            "Sessions up 10% year over year",
+            "The host's facilities manager left, the replacement hasn't responded to two emails, and the host's earlier request for parking validation help is still open",
+            "A single ticket about a full trash can",
+            "The host asked for a copy of the agreement"
+          ],
+          "answer": 1,
+          "explanation": "A lost contact, silence and an unresolved ask together are classic signals of a drifting relationship. One cleanliness ticket is routine, and rising sessions are a good sign."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: You have room for one site visit this week. Site A: 11,500 monthly sessions, rating 4.5, happy host, expires in 11 months. Site B: 9,000 monthly sessions, rating 3.4, host frustrated about after-hours restroom access, expires in 4 months. Where do you go?",
+          "options": [
+            "Site A, to reward a good host",
+            "Site B, because it combines high value, a low rating, a specific host pain point and a short runway",
+            "Neither; send an email to both",
+            "Whichever is closer"
+          ],
+          "answer": 1,
+          "explanation": "Site B has high value at risk, clear signals and only 4 months left. Site A is healthy with 11 months of runway, so a call keeps it warm while you visit Site B."
+        }
+      ],
+      "interviewNote": "Expect \"Tell me about a time you retained a client who was at risk\" and \"How would you manage renewals across a portfolio?\" A strong line: \"I'd run a 12-month renewal calendar for every host: dates and data first, then a listening meeting, then fix what we own, then propose. At Sun Life I manage renewals for 30+ accounts worth about $18M, and the lesson is the same: the renewal is decided in the months before the meeting.\""
+    },
+    {
+      "id": "m2-l3",
+      "title": "The vendor lifecycle: from scope of work to renew or replace",
+      "minutes": 10,
+      "competencies": [
+        "vendorMgmt",
+        "financials"
+      ],
+      "summary": "How to scope work, run an RFP, compare bids, select and contract a vendor, set SLAs, track performance and decide whether to renew or replace.",
+      "sections": [
+        {
+          "heading": "Scope of work and RFP",
+          "body": "Every good vendor relationship starts with a clear **scope of work (SOW)**: what you need done, where, how often, to what standard and how fast.\n\nA practical SOW for site services includes:\n\n- **Sites and assets covered** (addresses, stall counts, light fixtures, signs, bollards).\n- **Services:** scheduled work (monthly cleaning, quarterly lighting checks) and on-call work (damage repair).\n- **Standards:** what \"done\" means, for example all fixtures working, photos before and after.\n- **Response and completion times:** e.g. respond to urgent calls within 4 hours, complete within 24 hours (fictional targets for practice).\n- **Reporting:** what the vendor sends, how and how often.\n- **Requirements:** insurance, licenses, safety practices, background checks if needed.\n\nA **request for proposal (RFP)** packages the SOW with instructions: how to price (unit rates, monthly fee, per-visit), what to submit (references, insurance certificate, staffing plan), the deadline and how bids will be scored. Send it to several qualified vendors, typically three or more, so you have real choice."
+        },
+        {
+          "heading": "Comparing bids and selecting",
+          "body": "Price is one factor, not the only one. Use a **weighted scoring matrix**:\n\n- Choose criteria and weights before you open the bids, for example price 35%, response-time SLA 25%, references 15%, insurance and compliance 10%, capacity and coverage 15%.\n- Score each bid 1 to 5 on each criterion, multiply by the weight, and sum.\n\n*Fictional example:* Vendor A is cheapest (price 5) but has thin coverage and slow response (SLA 2, capacity 2). Vendor B costs more (price 3) but commits to 4-hour response (SLA 5, capacity 4). With the weights above and equal scores on references and insurance, B comes out ahead on those three criteria (3x0.35 + 5x0.25 + 4x0.15 = 2.90 vs 5x0.35 + 2x0.25 + 2x0.15 = 2.55), because response time drives your own SLA to customers.\n\nBefore selecting, **level the bids**: make sure each vendor priced the same scope. A low bid that left out after-hours calls or materials is not really cheaper. Check references, confirm insurance, and ask clarifying questions in writing so every bidder gets the same answers."
+        },
+        {
+          "heading": "Contract and SLA",
+          "body": "Once selected, the vendor agreement turns the SOW into obligations. Key pieces:\n\n- **Scope and pricing:** rates, what is included, how change orders are approved.\n- **Service levels (SLA):** response and completion times by severity, plus how they are measured.\n- **Remedies:** what happens if SLAs are missed, such as a corrective plan, credits or termination rights.\n- **Insurance and indemnity:** coverage types and limits, additional insured requirements, certificate on file (see m2-l7).\n- **Term, renewal and termination:** length, renewal options, notice for termination.\n- **Invoicing:** required backup (PO number, work order, photos), payment terms.\n\nA vendor with **no SLA** is a common root cause of slow resolution: there is nothing to hold them to and nothing to measure."
+        },
+        {
+          "heading": "Performance tracking and renew or replace",
+          "body": "Track a few things for each vendor, every month:\n\n- **SLA attainment:** jobs completed within target / total jobs.\n- **Quality:** repeat issues on jobs they completed, photo verification rate.\n- **Cost:** spend vs plan, invoice accuracy, change orders.\n- **Responsiveness and communication.**\n\nHold a short **quarterly business review** with key vendors: share the numbers, agree on fixes.\n\nAt renewal, you have three options:\n\n1. **Renew** when performance is solid and pricing is fair.\n2. **Renegotiate** when the vendor is capable but terms need to change, for example adding an SLA, adjusting rates or adding a corrective action plan with check-in dates.\n3. **Replace** when performance has not improved despite clear feedback, or when the market offers a much better option. Plan the transition so sites are not left uncovered.\n\nThe full lifecycle in one line: **SOW, RFP, bid comparison, selection, contract, SLA, performance tracking, renew or replace.**"
+        }
+      ],
+      "experienceMap": "This lesson is your home turf. At Samuels & Associates you ran **annual RFPs and renewals for building-service vendors across a 20+ property portfolio**, covering fire safety inspections and equipment replacement, HVAC, maintenance and cleaning. You drafted and executed 150+ vendor agreements and built the contract and renewal tracker that kept dates and obligations visible. You also reviewed 120+ legal invoices in TimeSolv, which is the same discipline as checking vendor invoices against agreed rates.\n\n**Gap:** you were an intern supporting the process, and you have not owned the budget or issued purchase orders yourself. Be precise about your role (\"I ran the RFP process and drafted the agreements; decisions were made with the property team\") and show you know where budget ownership and POs fit in.",
+      "check": [
+        {
+          "type": "order",
+          "prompt": "Put the vendor lifecycle in order.",
+          "items": [
+            "Write the scope of work",
+            "Issue the RFP",
+            "Compare and level bids",
+            "Select and sign the contract with SLAs",
+            "Track performance and decide to renew or replace"
+          ],
+          "explanation": "Scope first, then solicit bids, compare like for like, select and contract with measurable SLAs, then track and decide at renewal."
+        },
+        {
+          "type": "mc",
+          "prompt": "Why should you set scoring weights before opening the bids?",
+          "options": [
+            "It is legally required in every case",
+            "It keeps the evaluation objective and avoids tilting the criteria toward a vendor you already like",
+            "It makes the lowest price win",
+            "Vendors need to see the weights first"
+          ],
+          "answer": 1,
+          "explanation": "Fixing weights in advance makes the decision defensible and prevents bias. Many organizations share evaluation criteria in the RFP, but the main point is objectivity."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: Your damage-repair vendor has no SLA in its contract. Their average completion time is 9 days and two hosts have complained. Renewal is in 60 days, and there are other vendors in the market.",
+          "options": [
+            "Renew as is; changing vendors is disruptive",
+            "Tell the vendor about the issues, propose renewal only with a response and completion SLA and a corrective plan, and in parallel get at least two alternate quotes",
+            "Terminate immediately without notice",
+            "Ask the hosts to handle damage repairs"
+          ],
+          "answer": 1,
+          "explanation": "Give the vendor a fair chance with clear, measurable terms, while building a real alternative. That protects your sites either way and turns 'no SLA' into a tracked commitment."
+        }
+      ],
+      "interviewNote": "Vendor management is in the posting and is one of your best stories. Expect \"Walk me through how you'd select a vendor\" or the RFP Lab-style case. A strong line: \"At Samuels I ran annual RFPs and renewals for building-service vendors across 20+ properties. I start with a tight scope of work, score bids on a weighted matrix that includes response-time SLA, not just price, and I write the SLA and remedies into the contract so performance is measurable at renewal.\""
+    },
+    {
+      "id": "m2-l4",
+      "title": "Preventive vs reactive maintenance and building services",
+      "minutes": 9,
+      "competencies": [
+        "propertyMgmt",
+        "dataAnalysis",
+        "vendorMgmt"
+      ],
+      "summary": "When to fix things on a schedule rather than when they break, how to set inspection schedules, and the building-service categories that matter on a charging site.",
+      "sections": [
+        {
+          "heading": "Preventive vs reactive",
+          "body": "**Reactive maintenance** means fixing things after they fail: a driver reports a dark light, you dispatch a vendor. **Preventive maintenance (PM)** means inspecting and servicing on a schedule so things fail less often.\n\nReactive work is unavoidable (cars hit bollards), but a portfolio that runs mostly reactive pays for it in three ways:\n\n- **Customer impact:** the issue exists until someone complains, then until it is fixed.\n- **Cost:** emergency calls, after-hours rates and repeat trips often cost more than planned work [verify for your vendor rates].\n- **Ticket load:** every failure becomes a ticket you have to triage and track.\n\nA useful middle ground is **condition-based** or **predictive** work: replacing parts when data shows they are about to fail, for example replacing all fixtures of an aging type after a cluster of failures."
+        },
+        {
+          "heading": "Building-service categories on a charging site",
+          "body": "Charging sites usually have fewer building systems than an office tower, but the same categories show up, either directly or through the host:\n\n- **Fire safety:** fire extinguishers where required, clear access for fire apparatus, emergency signage. Charging equipment is electrical, so local fire code and the authority having jurisdiction may set requirements [verify locally]. Extinguisher inspections are commonly monthly visual checks with annual professional maintenance under NFPA 10 [verify].\n- **Lighting:** pole and canopy lights, photocells and timers, path lighting. Lighting is one of the most common and most fixable sources of complaints.\n- **HVAC (where relevant):** lounges, restrooms or enclosed amenity buildings. Most open-lot sites have none.\n- **Cleaning and trash:** litter pickup, trash can service, restroom cleaning where the operator is responsible.\n- **Landscaping:** trimming that keeps signs and lights unobstructed and sightlines clear.\n- **Snow and ice:** plowing, de-icing and clearing around posts; contracts often define a trigger depth and response time [verify typical terms].\n- **Security:** cameras, patrols, lighting as a deterrent, response to vandalism.\n- **Pavement and striping:** repainting lines, fixing potholes, wheel stops."
+        },
+        {
+          "heading": "Setting inspection schedules",
+          "body": "Match frequency to risk and how fast an asset degrades. A practice schedule (fictional, for illustration):\n\n- **Weekly or per visit:** cleanliness, trash, obvious damage, blocked stalls (often done by a cleaning vendor or the host).\n- **Monthly:** all lights at night or via photo, signage condition, extinguisher visual check where applicable [verify].\n- **Quarterly:** bollards and curbs, striping, canopy condition, landscaping sightlines.\n- **Seasonally:** snow readiness before winter, heat readiness (shade, water) before summer.\n- **Annually:** full site condition review with the host, professional fire safety inspections where required.\n\nWrite each inspection as a short **checklist** with pass/fail items and a photo requirement, so results are comparable across vendors and visits."
+        },
+        {
+          "heading": "Using data to choose PM campaigns",
+          "body": "Your ticket data tells you where preventive work will pay off.\n\n1. Group tickets by category and site over 90 days or more.\n2. Find **repeat** and **clustered** issues: same asset failing repeatedly, or the same failure across sites with similar equipment or age.\n3. Estimate the cost of doing nothing (tickets x average cost per ticket, plus customer impact) vs the campaign cost.\n4. Run the campaign, then measure tickets per 1,000 sessions before and after.\n\n*Fictional example:* Two older sites generate 30 lighting tickets a quarter at about $250 per call, or $7,500 a quarter. An LED retrofit costs $6,000 per site ($12,000) and cuts about 80% of lighting calls, saving roughly $6,000 a quarter. Payback is about two quarters, before counting the better night-time experience."
+        },
+        {
+          "heading": "Making preventive work stick with vendors",
+          "body": "A PM schedule only works if it is written into contracts and checked.\n\n- **Put it in the SOW:** list each recurring task, frequency, checklist and photo requirement, so it is priced and expected rather than an extra.\n- **Schedule it:** set recurring work orders with due dates, so a missed inspection is visible as overdue, not forgotten.\n- **Verify it:** spot-check completed inspections on your own visits and compare the vendor's report with what you see.\n- **Feed it back:** when a reactive ticket hits an asset that just passed an inspection, ask whether the checklist or the inspection quality needs to change.\n\nOver time, the goal is a shift in the mix: fewer emergency calls, more planned work, and a ticket queue that holds mostly true surprises."
+        }
+      ],
+      "experienceMap": "At Samuels & Associates you managed vendors across exactly these categories for a 20+ property portfolio: **fire safety inspections and equipment replacement, HVAC, maintenance and cleaning**. You saw how inspection schedules, renewals and equipment replacement cycles keep buildings compliant and running, and you joined property management on site visits where condition issues were spotted.\n\nAt Sun Life your claims trend analysis is the same logic as finding repeat failures in ticket data and sizing a campaign.\n\n**Gap:** you have not designed a PM program yourself or worked with outdoor site lighting, snow or charging-adjacent electrical. Bridge it by building one PM checklist and schedule for a fictional site and walking through the payback math above in your own words.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "Fictional: Lighting calls cost $250 each and a site has 15 per quarter. An LED retrofit costs $6,000 and removes about 80% of those calls. What is the approximate payback?",
+          "options": [
+            "About 1 quarter",
+            "About 2 quarters",
+            "About 4 quarters",
+            "About 8 quarters"
+          ],
+          "answer": 1,
+          "explanation": "Current cost = 15 x $250 = $3,750 per quarter. Savings = 80% x $3,750 = $3,000 per quarter. Payback = $6,000 / $3,000 = 2 quarters."
+        },
+        {
+          "type": "order",
+          "prompt": "Order the steps for building a preventive maintenance campaign from data.",
+          "items": [
+            "Group tickets by site and category over a meaningful period",
+            "Identify repeat and clustered failures",
+            "Compare the cost of doing nothing with the campaign cost",
+            "Run the campaign",
+            "Measure tickets per 1,000 sessions before and after"
+          ],
+          "explanation": "Find the pattern, size it, act, then prove the result with a normalized before-and-after comparison."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: It is October. Two sites in your market had long snow-clearing delays last winter, and drivers posted photos of plowed snow piled into charging stalls.",
+          "options": [
+            "Wait for the first storm and respond quickly",
+            "Before winter, review who owns snow removal at each site, confirm contracts include stall areas, trigger depth and response time, and agree where snow will be piled",
+            "Close the sites for the winter",
+            "Ask drivers to report snow issues earlier"
+          ],
+          "answer": 1,
+          "explanation": "Snow is a classic seasonal preventive item. Fix ownership and contract terms before the season, including where plows pile snow, which is often what blocks stalls."
+        }
+      ],
+      "interviewNote": "Expect \"How would you reduce recurring issues in a market?\" A strong line: \"I'd separate what has to be reactive from what can be scheduled, then use ticket data to find repeat failures, like old lighting at a few sites, and size a preventive campaign with a payback number. At Samuels I managed fire safety, HVAC, maintenance and cleaning vendors across 20+ properties, so inspection schedules and replacement cycles are familiar to me.\""
+    },
+    {
+      "id": "m2-l5",
+      "title": "Amenity strategy: what drivers value and how to plan upgrades",
+      "minutes": 8,
+      "competencies": [
+        "propertyMgmt",
+        "customerExperience",
+        "hostRelations"
+      ],
+      "summary": "Which amenities matter most to drivers, how to evaluate a host's amenities, and how to prioritize upgrades with limited budget.",
+      "sections": [
+        {
+          "heading": "What drivers value at a charging stop",
+          "body": "Public surveys and driver reviews consistently point to a short list of what makes a fast-charging stop good [verify against a current survey before quoting specifics]:\n\n- **Restrooms** that are open and clean during the hours the site is open.\n- **Safety:** good lighting, visibility, activity nearby.\n- **Food and drink:** coffee, snacks, a quick meal.\n- **Comfort:** shade or shelter, seating, somewhere to wait out of the weather.\n- **Reliability and simplicity:** working chargers, easy to find, easy to get in and out.\n- **Extras:** Wi-Fi, pet areas, play areas, lounges.\n\nThe insider note for this role is that the team is moving toward sites with **many more amenities**: lounges, restrooms, food, shade and security. That shifts the job from fixing problems toward managing a small, customer-facing property."
+        },
+        {
+          "heading": "Evaluating a host's amenities",
+          "body": "Score each site on a simple amenity scorecard during visits:\n\n- **Availability:** Does the amenity exist? Is it open during the site's listed hours, including nights and weekends?\n- **Distance and path:** How far from the stalls? Is the path lit, accessible and obvious?\n- **Quality:** Clean, stocked, safe, comfortable?\n- **Control:** Is it host-owned, operator-owned or shared? What does the agreement say?\n- **Fit:** Does it match how long drivers stay and who visits (road trippers vs locals)?\n\n*Fictional example:* A fictional hotel site scores well on food and restrooms during the day, but the lobby restroom locks at 10 pm while charging runs 24/7. Night visitors rate the site lower. The gap is **hours**, not the amenity itself, and the fix might be a no-cost restroom access agreement with the host."
+        },
+        {
+          "heading": "Planning upgrades with a limited budget",
+          "body": "Build a short list of upgrade options, then rank them:\n\n- **Customer impact:** how many sessions it touches and which complaint it addresses.\n- **Cost:** capital plus ongoing costs (a canopy needs inspection; parking validation is an annual cost).\n- **Host value:** does it help the host and strengthen the renewal?\n- **Cost-sharing potential:** is the host willing to split it?\n- **Speed and feasibility:** permits, construction, host approval.\n\n*Fictional example:* With a $50,000 budget across several sites, a $0 restroom access agreement at a high-traffic hotel and an $8,000 LED upgrade at a dark outlet lot may deliver more impact than one $30,000 canopy. But if a travel center host will split the canopy 50/50, your share drops to $15,000 and the canopy may climb the list.\n\nSimple ratios help: **cost per affected session** (cost / monthly sessions) and, when possible, expected change in rating or tickets. Cheap, high-impact fixes go first; large capital items need a stronger case and often a cost share."
+        },
+        {
+          "heading": "Making amenities last",
+          "body": "An amenity is only as good as its upkeep. When you add one, add its maintenance at the same time:\n\n- Who cleans, inspects and repairs it, and how often?\n- What does it cost per year?\n- Is it in a vendor SOW or the host agreement?\n- How will you know it has failed (ticket category, inspection checklist item)?\n\nSeating that is never cleaned or shade structures that are not inspected become new sources of complaints."
+        },
+        {
+          "heading": "Fictional example: ranking three upgrade options",
+          "body": "*Fictional example:* You have $20,000 for one quarter and three requests.\n\n- **Site 1, outlet lot (5,200 monthly sessions):** dark lot, many night complaints. LED upgrade $8,000. Cost per monthly session about $1.54. Directly addresses safety.\n- **Site 2, restaurant (3,100 monthly sessions):** host wants seating. $6,000. About $1.94 per monthly session. Nice to have; few complaints mention it.\n- **Site 3, retail (1,600 monthly sessions):** host asks for new signage. $3,000. About $1.88 per monthly session, and tickets show drivers cannot find the stalls.\n\nA reasonable plan: fund lighting at Site 1 (safety, highest traffic) and signage at Site 3 (cheap, fixes a real arrival problem), total $11,000. Hold seating at Site 2 and offer it as part of the restaurant's renewal conversation, possibly with cost sharing. The point is not the exact numbers but the habit: tie every dollar to traffic, a specific complaint and the host relationship."
+        }
+      ],
+      "experienceMap": "At Samuels & Associates you worked for a developer whose properties competed on tenant and visitor experience, and your vendor work (cleaning, maintenance, HVAC) was what kept amenities usable day to day. You saw how a building's service contracts decide whether an amenity is actually good.\n\nAt Sun Life you design and price benefit packages for client groups, deciding which features matter most to the people using them within a budget. That is amenity strategy in a different setting.\n\n**Gap:** you have not planned a capital amenity upgrade or managed construction. Bridge it by practicing the ranking logic here with the Houston renewal case and by being clear that you would partner with deployment and construction teams on build-outs.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "A hotel site has 24/7 charging, but the lobby restroom locks at 10 pm. Which upgrade is most likely to fix the night-time rating at the lowest cost?",
+          "options": [
+            "A $30,000 shade canopy",
+            "A restroom access agreement with the host for after-hours use",
+            "New seating",
+            "More stalls"
+          ],
+          "answer": 1,
+          "explanation": "The problem is after-hours access to an existing amenity. An access agreement (perhaps with a door code or night staff process) targets it directly, often at little or no capital cost."
+        },
+        {
+          "type": "order",
+          "prompt": "Order the steps for planning amenity upgrades across a portfolio.",
+          "items": [
+            "Score each site's amenities on availability, path, quality and control",
+            "Link gaps to driver feedback and ticket data",
+            "List upgrade options with full costs, including upkeep",
+            "Rank by impact per dollar, host value and cost-sharing potential",
+            "Agree with hosts and schedule the work"
+          ],
+          "explanation": "Assess, connect to evidence, cost the options, rank, then agree and schedule. Including upkeep in the cost prevents new amenities from becoming new complaints."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: A high-traffic travel center in Texas has no shade, and summer tickets mention heat. The host says they are open to splitting a $30,000 canopy. Your budget is tight.",
+          "options": [
+            "Decline because $30,000 is too expensive",
+            "Explore the 50/50 split, confirm who maintains the canopy, and compare your $15,000 share's impact with other options before committing",
+            "Pay the full amount to impress the host",
+            "Buy seating instead without asking the host"
+          ],
+          "answer": 1,
+          "explanation": "Cost sharing halves your cost and builds the partnership. Still compare it with other uses of the budget and settle maintenance responsibility before signing."
+        }
+      ],
+      "interviewNote": "Since the team is moving toward amenity-rich sites, expect \"Which amenities matter most and how would you prioritize upgrades?\" A strong line: \"I'd start with restrooms, lighting and safety, then food and shade, and I'd check hours as much as existence, because an amenity that closes at 10 pm doesn't exist for a night driver. I'd rank upgrades by impact per dollar, host value and cost-sharing potential, and I'd never add an amenity without adding its upkeep.\""
+    },
+    {
+      "id": "m2-l6",
+      "title": "Site visits: inspect, document, act",
+      "minutes": 9,
+      "competencies": [
+        "propertyMgmt",
+        "siteIssues",
+        "stakeholderComms"
+      ],
+      "summary": "How to plan a site visit, what to check, how to document findings with photos, location and severity, and how to turn findings into owned, dated actions.",
+      "sections": [
+        {
+          "heading": "Before the visit",
+          "body": "A good site visit starts at your desk.\n\n- **Review the site profile:** assets, owners, vendors, host contact, agreement highlights.\n- **Pull open tickets and recent trends:** what are drivers and the host complaining about?\n- **Check the app listing:** hours, pin, arrival instructions, amenities. You will verify each on site.\n- **Tell the host** you are coming and ask if there is anything they want to show you.\n- **Plan timing:** if the complaints are about night lighting or after-hours access, visit at night or schedule a second check.\n- **Bring:** a checklist, a phone with location services for photos, and appropriate safety gear for a parking lot (high-visibility vest) [verify company requirements]."
+        },
+        {
+          "heading": "What to check: walk the driver's path",
+          "body": "Walk the site the way a driver experiences it, from the street to the stall to the amenities and back out.\n\n- **Approach and wayfinding:** visible signs from the street, correct entrance, arrival instructions that match reality.\n- **Access:** gates, garage entry and exit, posted hours vs app hours, height clearance signs.\n- **Stalls:** striping, stall numbers, wheel stops, EV-only signs, blocked stalls, cable reach issues.\n- **Protection and damage:** bollards, curbs, canopies, cabinet enclosures (look, do not open).\n- **Lighting:** all fixtures working (night check), dark spots on the path to amenities.\n- **Cleanliness:** trash, debris, graffiti, overflowing bins.\n- **Amenities:** restrooms, seating, shade, food; open hours and condition.\n- **Safety and accessibility:** trip hazards, accessible stall and route condition, emergency signage.\n\nLeave charging hardware faults to the energy service team; note and report them, but do not troubleshoot equipment."
+        },
+        {
+          "heading": "How to document findings",
+          "body": "A finding is only useful if someone else can act on it without visiting. For each one, capture:\n\n- **What:** short description (\"pole light 3 out, north row\").\n- **Where:** stall number, landmark, and a geotagged photo or marked site map.\n- **Photos:** one wide shot for context, one close-up for detail. Add a reference for scale where useful.\n- **Severity:** safety, access, capacity, experience or cosmetic (see m1-l2).\n- **Owner:** operator, host, vendor or internal team, based on the agreement.\n- **Recommended action.**\n\n*Fictional example:* \"Bollard at stall 6 bent about 20 degrees toward the walkway, anchor exposed. Severity: safety. Owner: operator (protection vendor). Action: cone off today, vendor to replace within 48 hours. Photos 14 to 15.\""
+        },
+        {
+          "heading": "Turning findings into actions",
+          "body": "The visit is not done when you leave the parking lot. It is done when every finding has an **owner, an action and a due date**, and you have checked that the work happened.\n\n1. **Same day:** send a short visit summary. Safety items get immediate action (cone off, call the vendor, alert the host).\n2. **Within 1 to 2 days:** open tickets or work orders for each finding, with photos, owner and due date.\n3. **Share with the host:** a short, friendly list of items on their side, with photos, plus what you are fixing on yours.\n4. **Correct data:** fix any listing, hours or arrival instruction mismatches through the right internal channel.\n5. **Follow up:** confirm completion with after photos, then close. Track repeat findings across visits.\n\nA simple test: if your manager opened the visit report a week later, could they see what was found, who owns each item, when it is due and what is already done?"
+        },
+        {
+          "heading": "Common site visit mistakes",
+          "body": "- **Visiting only in daylight** when the complaints are about night lighting or after-hours access.\n- **Photos without context:** a close-up of a broken fixture with no wide shot leaves the vendor guessing which pole.\n- **Skipping the host:** walking the site without saying hello misses the best source of information and looks like an inspection of them rather than a partnership.\n- **No severity:** a 30-item list with no priorities means the urgent item waits behind the cosmetic ones.\n- **No follow-up date:** findings without due dates quietly turn into next quarter's repeat tickets.\n- **Checking only your own assets:** drivers do not care who owns the dark light, so note host-owned issues too and raise them tactfully."
+        }
+      ],
+      "experienceMap": "At Samuels & Associates you **joined the property management team on site visits** across a 20+ property commercial portfolio, so you have seen how experienced property managers walk a building, spot issues and follow up with vendors. Your contract and renewal tracker shows you already turn information into owned, dated items.\n\nAt Sun Life your SLA improvement (72 hours to 24-48 hours) came from treating follow-through as a process, which is exactly what turns a visit report into closed actions.\n\n**Gap:** you joined visits rather than leading them, and not at charging sites. Bridge it by doing two or three self-guided visits to public charging sites in Austin with this checklist, writing a real visit report for each, and bringing one as an example to the interview.",
+      "check": [
+        {
+          "type": "order",
+          "prompt": "Order the site visit workflow.",
+          "items": [
+            "Review the site profile, open tickets and app listing",
+            "Walk the driver's path with a checklist",
+            "Document each finding with photos, location and severity",
+            "Assign owners, actions and due dates",
+            "Confirm completion with after photos and close"
+          ],
+          "explanation": "Prepare, inspect, document, assign, verify. Skipping the last step is how findings turn into repeat tickets."
+        },
+        {
+          "type": "mc",
+          "prompt": "Which documented finding is most actionable?",
+          "options": [
+            "Lighting is bad",
+            "Some signs need work",
+            "Pole light 3, north row, out at 9 pm; wide and close-up photos 7 to 8; severity: safety; owner: host facilities; due in 5 days",
+            "Site looks tired overall"
+          ],
+          "answer": 2,
+          "explanation": "It says what, where, how bad, who owns it, by when, and has photo evidence. Someone who never visited could act on it."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: During a daytime visit, the app lists the site as 24/7, but a sign on the garage door says 'Gate closes 11 pm'. You also find an overflowing trash can and a faded EV-only sign.",
+          "options": [
+            "Photograph everything and include it in your quarterly report",
+            "Treat the hours mismatch as the top priority: photograph the sign, confirm hours with the host the same day, escalate a listing correction, then log the trash and sign items with owners and due dates",
+            "Fix the trash can yourself and move on",
+            "Ask the garage to remove the sign"
+          ],
+          "answer": 1,
+          "explanation": "The hours mismatch can trap or turn away drivers at night, so it is the access issue that outranks cleanliness and cosmetic items. Evidence, host confirmation and a data fix come first; the rest get owners and dates."
+        }
+      ],
+      "interviewNote": "The insider says the team wants someone with a history of site visits, so be ready for \"Walk me through how you'd run a site visit\" and possibly a practical exercise. A strong line: \"I prepare from tickets and the app listing, walk the driver's path with a checklist, document every finding with a wide and close-up photo, location and severity, and I don't consider the visit done until every item has an owner, a due date and an after photo. At Samuels I joined our property management team on site visits across a 20+ property portfolio.\""
+    },
+    {
+      "id": "m2-l7",
+      "title": "Risk and compliance basics",
+      "minutes": 9,
+      "competencies": [
+        "propertyMgmt",
+        "vendorMgmt"
+      ],
+      "summary": "Safety walkthroughs, general accessibility considerations, certificates of insurance and incident documentation, kept at a practical, general level.",
+      "sections": [
+        {
+          "heading": "Safety walkthroughs",
+          "body": "A safety walkthrough is a focused look for hazards to drivers, host staff and vendors. It can be part of every site visit or a separate periodic check.\n\nCommon items on a charging site:\n\n- **Trip and fall hazards:** cracked pavement, raised curbs, loose wheel stops, cables left on the ground, ice.\n- **Vehicle impact:** damaged or missing bollards, unprotected cabinets or posts.\n- **Lighting:** dark areas on stalls and walkways.\n- **Electrical (observe only):** damaged enclosures, exposed wiring, open cabinet doors. Do not touch; isolate the area and report to the energy service team immediately.\n- **Fire and emergency:** clear access for emergency vehicles, extinguishers present and inspected where required [verify local requirements], emergency contact signage.\n- **Vendor work zones:** cones, barriers and signage while crews work.\n\nThe rule of thumb: **make it safe first, then document, then fix.** Coning off a stall is fast; the permanent repair can follow."
+        },
+        {
+          "heading": "Accessibility basics (general)",
+          "body": "Accessibility is a legal and customer experience topic. In the U.S., the Americans with Disabilities Act (ADA) and the 2010 ADA Standards for Accessible Design shape requirements for public facilities, and the U.S. Access Board has published technical guidance on accessible EV charging stations [verify current guidance]. State and local codes can add requirements [verify per site]. Keep the details with your legal, design and deployment teams; your job is to keep what exists in good condition and flag problems.\n\nThings to watch on visits, in general terms:\n\n- An **accessible stall** where provided: wider access aisle, markings and signage in good condition, not blocked.\n- An **accessible route** from the stall to amenities: no broken curb ramps, obstructions or steep damaged sections.\n- **Reachable equipment:** connector and screen not blocked by debris, snow or added objects [verify reach-range specifics].\n- **Amenities:** accessible restroom and entrance condition at the host's building.\n\nDo not alter striping, signs or layouts around accessible spaces without checking with the responsible team first."
+        },
+        {
+          "heading": "Certificates of insurance",
+          "body": "A **certificate of insurance (COI)** is a document from a vendor's insurer or broker summarizing the coverage they carry. In the U.S. it is often issued on a standard ACORD form [verify form use per company]. Before a vendor works on site, you should have a current COI on file that matches the contract.\n\nWhat to check, generally:\n\n- **Coverage types** the contract requires, commonly general liability, auto liability, workers' compensation and sometimes umbrella coverage [verify per contract].\n- **Limits** at or above the contract requirements.\n- **Dates:** policy not expired and not expiring mid-job. Track expiry dates like renewals.\n- **Additional insured** wording if the contract requires your company (and sometimes the host) to be named.\n- **Named insured** matches the vendor you contracted with.\n\nA COI is a summary, not the policy. Your company's risk or legal team decides requirements; your role is to make sure no vendor works without a valid one."
+        },
+        {
+          "heading": "Incident documentation",
+          "body": "An **incident** is anything that caused or could have caused injury or property damage: a driver trips on a curb, a car hits a post, a vendor's equipment damages the host's lot, a confrontation on site.\n\nGood incident documentation is fast, factual and complete:\n\n- **When and where:** date, time, site, stall or location.\n- **What happened:** factual description, no speculation or blame.\n- **Who was involved:** people, vehicles, vendors, witnesses, with contact details where appropriate.\n- **Evidence:** photos, video requests (camera footage can be overwritten quickly), police report number if any.\n- **Immediate actions:** area made safe, emergency services called, host notified.\n- **Follow-up:** repairs, root cause, notifications to risk or legal per company process.\n\n*Fictional example:* A driver reports tripping over a loose wheel stop at stall 2 at 8:40 pm. You log the report, ask for photos, notify the host and your risk team per process, have the vendor remove or re-anchor wheel stops that day, and check other stalls for the same issue."
+        }
+      ],
+      "experienceMap": "At Samuels & Associates you managed **fire safety inspections and equipment replacement** vendors and drafted and executed 150+ vendor agreements, which means you dealt with insurance requirements and contract obligations, and you tracked renewals so coverage and contracts did not lapse. At Sun Life you work in insurance every day, so you understand coverage types, limits, effective dates and why a certificate is a summary rather than the policy itself.\n\n**Gap:** you are not an accessibility expert or a safety professional, and you should not pretend to be. Position yourself as someone who spots and documents issues precisely, keeps vendor COIs current, and routes accessibility and safety questions to the right experts quickly.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "A vendor arrives to repair bollards, and their certificate of insurance on file expired last week. What should happen?",
+          "options": [
+            "Let them work since the job is small",
+            "Pause the work until a current COI meeting contract requirements is received, and reschedule if needed",
+            "Ask the host to cover any risk",
+            "Accept the vendor's verbal assurance"
+          ],
+          "answer": 1,
+          "explanation": "No vendor should work without valid, current coverage on file. Tracking COI expiry dates like renewals prevents this from happening on the day of the job."
+        },
+        {
+          "type": "order",
+          "prompt": "Order the response to a reported on-site incident.",
+          "items": [
+            "Make the area safe and call emergency services if needed",
+            "Record the facts: when, where, what, who",
+            "Gather evidence: photos, witness details, request camera footage",
+            "Notify the host and the risk or legal team per process",
+            "Repair the cause and check for the same issue elsewhere"
+          ],
+          "explanation": "Safety first, then facts and evidence while they are fresh (footage can be overwritten), then notifications, then the fix and a check for the same hazard at other stalls or sites."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: On a site visit, you see that a host's recent repaving covered the access aisle markings next to the accessible charging stall, and a planter now sits on the route to the restroom.",
+          "options": [
+            "Repaint the aisle yourself based on memory",
+            "Ignore it because it is the host's repaving",
+            "Photograph and document the issue, notify the host, and route it to the internal team responsible for accessibility to confirm the correct fix before work is done",
+            "Remove the planter and leave"
+          ],
+          "answer": 2,
+          "explanation": "Accessibility issues need the right fix, not a guess. Document precisely, involve the host who made the change, and route it to the responsible experts so restoration meets applicable standards."
+        }
+      ],
+      "interviewNote": "Compliance rarely gets its own interview round, but it shows up in scenario questions (\"A car hit a post, what do you do?\") and in vendor questions. A strong line: \"My order is make it safe, document the facts and evidence, notify the right people, then fix and check for the same issue elsewhere. With vendors I treat certificates of insurance like renewals: tracked, current, and no work without one. I work in insurance at Sun Life, so I read coverage carefully.\""
+    }
+  ]
+}

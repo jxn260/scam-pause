@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #f0fdfa;
+  --color-brand-100: #ccfbf1;
+  --color-brand-500: #14b8a6;
+  --color-brand-600: #0d9488;
+  --color-brand-700: #0f766e;
+  --color-brand-900: #134e4a;
+}
+
+html { -webkit-text-size-adjust: 100%; }
+body { font-family: ui-sans-serif, system-ui, -apple-system, "SF Pro Text", sans-serif; color: #0f172a; overscroll-behavior-y: none; }
+button, a, select, input, textarea { -webkit-tap-highlight-color: transparent; }
+input, select, textarea { font-size: 16px; } /* stop iOS zoom on focus */
+.safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
+.safe-top { padding-top: env(safe-area-inset-top); }
+.prose-lite p { margin: 0 0 0.75rem; line-height: 1.6; }
+.prose-lite ul, .prose-lite ol { margin: 0 0 0.75rem 1.25rem; line-height: 1.55; }
+.prose-lite ul { list-style: disc; }
+.prose-lite ol { list-style: decimal; }
+.prose-lite li { margin-bottom: 0.3rem; }

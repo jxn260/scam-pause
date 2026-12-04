@@ -1,0 +1,338 @@
+[
+  {
+    "day": 1,
+    "theme": "Host relationships first",
+    "tasks": [
+      {
+        "kind": "lesson",
+        "ref": "m2-l1",
+        "label": "Module 2, lesson 1: Property management",
+        "minutes": 8
+      },
+      {
+        "kind": "lesson",
+        "ref": "m1-l1",
+        "label": "Module 1, lesson 1: Charging site basics",
+        "minutes": 8
+      },
+      {
+        "kind": "flashcards",
+        "ref": "flashcards",
+        "label": "Flashcard review",
+        "minutes": 5
+      },
+      {
+        "kind": "interview",
+        "ref": "stories",
+        "label": "Read your 7 draft STAR stories",
+        "minutes": 5
+      }
+    ]
+  },
+  {
+    "day": 2,
+    "theme": "Owning a host portfolio",
+    "tasks": [
+      {
+        "kind": "lesson",
+        "ref": "m2-l2",
+        "label": "Module 2, lesson 2: Property management",
+        "minutes": 8
+      },
+      {
+        "kind": "sim",
+        "ref": "portfolio",
+        "label": "Host Portfolio Manager: play 4 months",
+        "minutes": 12
+      },
+      {
+        "kind": "flashcards",
+        "ref": "flashcards",
+        "label": "Flashcard review",
+        "minutes": 5
+      }
+    ]
+  },
+  {
+    "day": 3,
+    "theme": "Vendors and maintenance",
+    "tasks": [
+      {
+        "kind": "lesson",
+        "ref": "m2-l3",
+        "label": "Module 2, lesson 3: Property management",
+        "minutes": 8
+      },
+      {
+        "kind": "lesson",
+        "ref": "m2-l4",
+        "label": "Module 2, lesson 4: Property management",
+        "minutes": 8
+      },
+      {
+        "kind": "interview",
+        "ref": "questions",
+        "label": "Property questions: answer 2 out loud",
+        "minutes": 6
+      },
+      {
+        "kind": "spanish",
+        "ref": "spanish",
+        "label": "Spanish: phrases and a role-play",
+        "minutes": 5
+      }
+    ]
+  },
+  {
+    "day": 4,
+    "theme": "Site visits",
+    "tasks": [
+      {
+        "kind": "lesson",
+        "ref": "m2-l5",
+        "label": "Module 2, lesson 5: Property management",
+        "minutes": 8
+      },
+      {
+        "kind": "sim",
+        "ref": "sitevisit",
+        "label": "Site Visit Simulator",
+        "minutes": 10
+      },
+      {
+        "kind": "lesson",
+        "ref": "m1-l2",
+        "label": "Module 1, lesson 2: Non-charging issues",
+        "minutes": 7
+      }
+    ]
+  },
+  {
+    "day": 5,
+    "theme": "Mock case 1: Austin",
+    "tasks": [
+      {
+        "kind": "case",
+        "ref": "austin",
+        "label": "Full mock case: Austin non-charging issues (about 30 min; split into prep today and present tomorrow if needed)",
+        "minutes": 30
+      }
+    ]
+  },
+  {
+    "day": 6,
+    "theme": "Amenities and long-term retention",
+    "tasks": [
+      {
+        "kind": "lesson",
+        "ref": "m2-l6",
+        "label": "Module 2, lesson 6: Property management",
+        "minutes": 8
+      },
+      {
+        "kind": "lesson",
+        "ref": "m2-l7",
+        "label": "Module 2, lesson 7: Property management",
+        "minutes": 8
+      },
+      {
+        "kind": "sim",
+        "ref": "portfolio",
+        "label": "Host Portfolio Manager: full 12-month run",
+        "minutes": 10
+      }
+    ]
+  },
+  {
+    "day": 7,
+    "theme": "Metrics and the ticket queue",
+    "tasks": [
+      {
+        "kind": "lesson",
+        "ref": "m1-l3",
+        "label": "Module 1, lesson 3: Site metrics",
+        "minutes": 7
+      },
+      {
+        "kind": "lesson",
+        "ref": "m1-l4",
+        "label": "Module 1, lesson 4: Customer journey",
+        "minutes": 7
+      },
+      {
+        "kind": "sim",
+        "ref": "tickets",
+        "label": "Ticket Queue Simulator",
+        "minutes": 10
+      },
+      {
+        "kind": "spanish",
+        "ref": "spanish",
+        "label": "Spanish: phrases and a role-play",
+        "minutes": 5
+      }
+    ]
+  },
+  {
+    "day": 8,
+    "theme": "Triage, SLAs and vendor selection",
+    "tasks": [
+      {
+        "kind": "lesson",
+        "ref": "m3-l1",
+        "label": "Module 3, lesson 1: Operations and data",
+        "minutes": 8
+      },
+      {
+        "kind": "lesson",
+        "ref": "m3-l2",
+        "label": "Module 3, lesson 2: Operations and data",
+        "minutes": 8
+      },
+      {
+        "kind": "sim",
+        "ref": "rfp",
+        "label": "RFP and Vendor Selection Lab",
+        "minutes": 10
+      }
+    ]
+  },
+  {
+    "day": 9,
+    "theme": "Budgets and invoices",
+    "tasks": [
+      {
+        "kind": "lesson",
+        "ref": "m4-l1",
+        "label": "Module 4, lesson 1: Money",
+        "minutes": 8
+      },
+      {
+        "kind": "lesson",
+        "ref": "m4-l2",
+        "label": "Module 4, lesson 2: Money",
+        "minutes": 8
+      },
+      {
+        "kind": "sim",
+        "ref": "budget",
+        "label": "Budget and Invoice Audit Game",
+        "minutes": 10
+      }
+    ]
+  },
+  {
+    "day": 10,
+    "theme": "Mock case 2: Houston renewals",
+    "tasks": [
+      {
+        "kind": "case",
+        "ref": "houston",
+        "label": "Full mock case: Houston host renewals (about 30 min; split into prep today and present tomorrow if needed)",
+        "minutes": 30
+      }
+    ]
+  },
+  {
+    "day": 11,
+    "theme": "Data hygiene and PM campaigns",
+    "tasks": [
+      {
+        "kind": "lesson",
+        "ref": "m3-l3",
+        "label": "Module 3, lesson 3: Operations and data",
+        "minutes": 7
+      },
+      {
+        "kind": "lesson",
+        "ref": "m3-l4",
+        "label": "Module 3, lesson 4: Operations and data",
+        "minutes": 7
+      },
+      {
+        "kind": "lesson",
+        "ref": "m4-l3",
+        "label": "Module 4, lesson 3: Money",
+        "minutes": 7
+      },
+      {
+        "kind": "flashcards",
+        "ref": "flashcards",
+        "label": "Flashcard review",
+        "minutes": 5
+      }
+    ]
+  },
+  {
+    "day": 12,
+    "theme": "Stakeholders and hosts again",
+    "tasks": [
+      {
+        "kind": "lesson",
+        "ref": "m5-l1",
+        "label": "Module 5, lesson 1: Stakeholders",
+        "minutes": 7
+      },
+      {
+        "kind": "lesson",
+        "ref": "m5-l2",
+        "label": "Module 5, lesson 2: Stakeholders",
+        "minutes": 7
+      },
+      {
+        "kind": "sim",
+        "ref": "portfolio",
+        "label": "Host Portfolio Manager: beat your retention score",
+        "minutes": 10
+      },
+      {
+        "kind": "spanish",
+        "ref": "spanish",
+        "label": "Spanish: phrases and a role-play",
+        "minutes": 5
+      }
+    ]
+  },
+  {
+    "day": 13,
+    "theme": "Communication and interview polish",
+    "tasks": [
+      {
+        "kind": "lesson",
+        "ref": "m5-l3",
+        "label": "Module 5, lesson 3: Stakeholders",
+        "minutes": 7
+      },
+      {
+        "kind": "lesson",
+        "ref": "m5-l4",
+        "label": "Module 5, lesson 4: Stakeholders",
+        "minutes": 7
+      },
+      {
+        "kind": "interview",
+        "ref": "questions",
+        "label": "Interview drill: 3 timed questions with self-rating",
+        "minutes": 8
+      },
+      {
+        "kind": "interview",
+        "ref": "stories",
+        "label": "Fill any competency with no story",
+        "minutes": 5
+      }
+    ]
+  },
+  {
+    "day": 14,
+    "theme": "Mock case 3: generated",
+    "tasks": [
+      {
+        "kind": "case",
+        "ref": "generated",
+        "label": "Full mock case: a new generated case (about 30 min; split into prep today and present tomorrow if needed)",
+        "minutes": 30
+      }
+    ]
+  }
+]

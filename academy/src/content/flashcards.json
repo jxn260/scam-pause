@@ -1,0 +1,583 @@
+[
+  {
+    "id": "f001",
+    "front": "Stall",
+    "back": "One parking space where a vehicle charges. Site size is usually described by stall count.",
+    "competency": "chargingFundamentals",
+    "tag": "term"
+  },
+  {
+    "id": "f002",
+    "front": "Post (charger / dispenser)",
+    "back": "The charging unit at the stall, with the cable and connector the driver plugs in. Sites have stalls, posts and power cabinets.",
+    "competency": "chargingFundamentals",
+    "tag": "term"
+  },
+  {
+    "id": "f003",
+    "front": "Power cabinet",
+    "back": "Equipment that converts utility power and feeds the posts. Often shared across several posts. Not a non-charging asset; route issues to the charging service team.",
+    "competency": "chargingFundamentals",
+    "tag": "term"
+  },
+  {
+    "id": "f004",
+    "front": "Utility service / transformer",
+    "back": "The utility connection that powers the site, often through a dedicated transformer. Owned and maintained per utility and site arrangements [verify per site].",
+    "competency": "chargingFundamentals",
+    "tag": "term"
+  },
+  {
+    "id": "f005",
+    "front": "NACS / SAE J3400",
+    "back": "North American Charging Standard, Tesla's connector design, standardized by SAE as J3400. Many automakers announced adoption for North America.",
+    "competency": "chargingFundamentals",
+    "tag": "term"
+  },
+  {
+    "id": "f006",
+    "front": "DCFC",
+    "back": "DC fast charging: converts power off-vehicle and delivers DC directly to the battery. Superchargers are DC fast chargers.",
+    "competency": "chargingFundamentals",
+    "tag": "term"
+  },
+  {
+    "id": "f007",
+    "front": "Level 2",
+    "back": "AC charging, typically 208-240V, slower than DCFC. Common at hotels, workplaces and homes (e.g. destination charging).",
+    "competency": "chargingFundamentals",
+    "tag": "term"
+  },
+  {
+    "id": "f008",
+    "front": "Non-charging issue",
+    "back": "A site problem not caused by the charging equipment: lighting, access/gates, signage, amenities, cleanliness, damage, ICE-ing, wrong app info. This role owns them.",
+    "competency": "siteIssues",
+    "tag": "term"
+  },
+  {
+    "id": "f009",
+    "front": "ICE-ing",
+    "back": "When a non-EV (internal combustion engine) vehicle parks in a charging stall and blocks it.",
+    "competency": "siteIssues",
+    "tag": "term"
+  },
+  {
+    "id": "f010",
+    "front": "Bollard",
+    "back": "A short sturdy post that protects charging equipment and people from vehicle impact. A damaged bollard is a safety ticket.",
+    "competency": "propertyMgmt",
+    "tag": "term"
+  },
+  {
+    "id": "f011",
+    "front": "Wheel stop",
+    "back": "A low block at the front of a stall that stops a vehicle from rolling too far into equipment or a walkway.",
+    "competency": "propertyMgmt",
+    "tag": "term"
+  },
+  {
+    "id": "f012",
+    "front": "Photocell",
+    "back": "A light sensor that switches exterior lights on at dusk and off at dawn. A failed or blocked photocell is a common cause of a dark lot.",
+    "competency": "propertyMgmt",
+    "tag": "term"
+  },
+  {
+    "id": "f013",
+    "front": "ADA access aisle",
+    "back": "The striped space next to an accessible parking stall that leaves room for a wheelchair or lift. Must stay clear. Exact EV charging accessibility requirements vary [verify].",
+    "competency": "propertyMgmt",
+    "tag": "term"
+  },
+  {
+    "id": "f014",
+    "front": "Wayfinding",
+    "back": "Signs and cues that guide a driver from the street to the stalls, and to amenities like restrooms. Poor wayfinding drives 'can't find the site' tickets.",
+    "competency": "customerExperience",
+    "tag": "term"
+  },
+  {
+    "id": "f015",
+    "front": "Arrival experience",
+    "back": "What a driver sees from arriving at the property to plugging in: entrance, gate, signs, lighting, stall condition, access instructions.",
+    "competency": "customerExperience",
+    "tag": "term"
+  },
+  {
+    "id": "f016",
+    "front": "Site-opening validation",
+    "back": "A checklist confirming that a new site matches its app listing (location, hours, access, amenities) and is ready for drivers before and after go-live.",
+    "competency": "customerExperience",
+    "tag": "term"
+  },
+  {
+    "id": "f017",
+    "front": "Trip Planner flag",
+    "back": "A report that routing or site information shown to drivers is wrong or causes poor trips (e.g. wrong hours, closed site). Escalate with evidence through the team's process [verify process].",
+    "competency": "customerExperience",
+    "tag": "term"
+  },
+  {
+    "id": "f018",
+    "front": "Bug escalation (good one)",
+    "back": "Site, what the app shows, what's true, evidence (photo, host confirmation), customer impact, how to reproduce, and urgency.",
+    "competency": "customerExperience",
+    "tag": "term"
+  },
+  {
+    "id": "f019",
+    "front": "Site host",
+    "back": "The property owner or business that hosts the charging site (hotel, grocery, retail, travel center) under an agreement.",
+    "competency": "hostRelations",
+    "tag": "term"
+  },
+  {
+    "id": "f020",
+    "front": "License agreement vs lease",
+    "back": "Generally: a lease grants an interest in the property (often exclusive possession for a term); a license grants permission to use space for a purpose, usually simpler to end. Host agreement structures vary [verify].",
+    "competency": "hostRelations",
+    "tag": "term"
+  },
+  {
+    "id": "f021",
+    "front": "Renewal",
+    "back": "Extending a host or vendor agreement at or before expiry. For hosts, start months ahead with site data and the host's priorities.",
+    "competency": "hostRelations",
+    "tag": "term"
+  },
+  {
+    "id": "f022",
+    "front": "Cost sharing",
+    "back": "Host and operator split the cost of an improvement (e.g. a canopy). Best tied to a renewal or longer term to protect the investment.",
+    "competency": "hostRelations",
+    "tag": "term"
+  },
+  {
+    "id": "f023",
+    "front": "CAM charges",
+    "back": "Common area maintenance: costs for shared areas (lot lighting, cleaning, landscaping, snow) passed to tenants, typically pro rata in commercial leases.",
+    "competency": "propertyMgmt",
+    "tag": "term"
+  },
+  {
+    "id": "f024",
+    "front": "Preventive maintenance (PM)",
+    "back": "Scheduled inspection and service to prevent failures, vs reactive maintenance after something breaks.",
+    "competency": "propertyMgmt",
+    "tag": "term"
+  },
+  {
+    "id": "f025",
+    "front": "Reactive maintenance",
+    "back": "Fixing an asset after it fails or after a ticket. Usually more expensive and worse for customers than planned PM.",
+    "competency": "propertyMgmt",
+    "tag": "term"
+  },
+  {
+    "id": "f026",
+    "front": "COI",
+    "back": "Certificate of insurance: proof from a vendor's insurer of coverage types (e.g. general liability, workers' comp, auto), limits and expiry. Collect before work; track expiry.",
+    "competency": "vendorMgmt",
+    "tag": "term"
+  },
+  {
+    "id": "f027",
+    "front": "Additional insured",
+    "back": "A party (e.g. the company or host) added to the vendor's liability policy so it is covered for claims arising from the vendor's work. Requirements set by contract [verify].",
+    "competency": "vendorMgmt",
+    "tag": "term"
+  },
+  {
+    "id": "f028",
+    "front": "SOW",
+    "back": "Scope of work: what the vendor will do, where, how often, to what standard, with SLAs, proof of work and reporting. Vague SOWs cause change orders.",
+    "competency": "vendorMgmt",
+    "tag": "term"
+  },
+  {
+    "id": "f029",
+    "front": "RFP",
+    "back": "Request for proposal: a structured request for vendor bids against a defined scope, with a deadline and standard pricing format.",
+    "competency": "vendorMgmt",
+    "tag": "term"
+  },
+  {
+    "id": "f030",
+    "front": "SLA",
+    "back": "Service level agreement: a committed standard, e.g. respond within 4 hours and resolve within 48 hours. Applies to vendors and to internal CX targets.",
+    "competency": "vendorMgmt",
+    "tag": "term"
+  },
+  {
+    "id": "f031",
+    "front": "Change order",
+    "back": "A documented, approved change to the agreed scope or price. Extra work without one is a red flag on an invoice.",
+    "competency": "vendorMgmt",
+    "tag": "term"
+  },
+  {
+    "id": "f032",
+    "front": "Proof of work",
+    "back": "Evidence that a job was done: before/after photos, completion report, sign-off. The 'receipt' leg of a three-way match for services.",
+    "competency": "vendorMgmt",
+    "tag": "term"
+  },
+  {
+    "id": "f033",
+    "front": "PO (purchase order)",
+    "back": "An approved commitment to buy specific goods or services at an agreed price. Issued before work; invoices are matched to it.",
+    "competency": "financials",
+    "tag": "term"
+  },
+  {
+    "id": "f034",
+    "front": "Blanket PO",
+    "back": "A single PO covering repeated purchases from one vendor over a period up to a set amount, e.g. routine repairs for a quarter.",
+    "competency": "financials",
+    "tag": "term"
+  },
+  {
+    "id": "f035",
+    "front": "Three-way match",
+    "back": "Before paying, match the PO, the receiving record or proof of work, and the invoice on quantity, rate and total.",
+    "competency": "financials",
+    "tag": "term"
+  },
+  {
+    "id": "f036",
+    "front": "Common invoice errors",
+    "back": "Duplicate charges, wrong rates, work not done, extra hours or materials, out-of-scope items, missing PO.",
+    "competency": "financials",
+    "tag": "term"
+  },
+  {
+    "id": "f037",
+    "front": "Accrual",
+    "back": "Recording an expense in the period the work happened, even if the invoice hasn't arrived yet, so budget vs actual is accurate.",
+    "competency": "financials",
+    "tag": "term"
+  },
+  {
+    "id": "f038",
+    "front": "CapEx vs OpEx",
+    "back": "CapEx: spending on long-lived assets (e.g. LED retrofit, canopy), capitalized and depreciated. OpEx: ongoing costs (repairs, cleaning) expensed in the period. Thresholds are company policy [verify].",
+    "competency": "financials",
+    "tag": "term"
+  },
+  {
+    "id": "f039",
+    "front": "Budget exception request",
+    "back": "Ask for spend above budget with: the problem, cost, payback or risk avoided, alternatives considered, and what happens if not approved.",
+    "competency": "financials",
+    "tag": "term"
+  },
+  {
+    "id": "f040",
+    "front": "MTTR",
+    "back": "Mean time to resolution (or repair): average time from ticket open to resolved. Watch the median and the oldest tickets too.",
+    "competency": "siteIssues",
+    "tag": "metric"
+  },
+  {
+    "id": "f041",
+    "front": "First-time fix rate",
+    "back": "Share of tickets resolved on the first vendor visit. Low rate means poor diagnosis, wrong parts, or vague scopes.",
+    "competency": "siteIssues",
+    "tag": "metric"
+  },
+  {
+    "id": "f042",
+    "front": "Repeat ticket rate",
+    "back": "Share of tickets that reopen or recur for the same issue at the same site within a window (e.g. 30 days). Signals root cause not fixed.",
+    "competency": "dataAnalysis",
+    "tag": "metric"
+  },
+  {
+    "id": "f043",
+    "front": "Ticket severity (triage)",
+    "back": "Safety and access first, then anything blocking charging or arrival, then experience issues, then cosmetic.",
+    "competency": "siteIssues",
+    "tag": "term"
+  },
+  {
+    "id": "f044",
+    "front": "Pareto analysis",
+    "back": "Sort issue counts from largest to smallest with cumulative %; a few causes usually drive most volume (the 80/20 pattern). Fix those first.",
+    "competency": "dataAnalysis",
+    "tag": "term"
+  },
+  {
+    "id": "f045",
+    "front": "5 whys",
+    "back": "Ask 'why?' repeatedly (about five times) until you reach a fixable process cause, not just a symptom.",
+    "competency": "dataAnalysis",
+    "tag": "term"
+  },
+  {
+    "id": "f046",
+    "front": "Fishbone (Ishikawa) diagram",
+    "back": "Sorts possible causes of a problem into categories (people, process, equipment, information, environment, vendor) to test against data.",
+    "competency": "dataAnalysis",
+    "tag": "term"
+  },
+  {
+    "id": "f047",
+    "front": "RACI",
+    "back": "Responsible (does it), Accountable (owns the outcome), Consulted, Informed. Clears up who owns a recurring issue.",
+    "competency": "stakeholderComms",
+    "tag": "term"
+  },
+  {
+    "id": "f048",
+    "front": "PM campaign",
+    "back": "A planned batch of preventive work across many sites (e.g. relamping or re-striping), sized from ticket patterns and measured before and after.",
+    "competency": "dataAnalysis",
+    "tag": "term"
+  },
+  {
+    "id": "f049",
+    "front": "Utilization",
+    "back": "Formula: time stalls are in use / total available stall time (or sessions per stall per day). High utilization means congestion risk.",
+    "competency": "chargingFundamentals",
+    "tag": "formula"
+  },
+  {
+    "id": "f050",
+    "front": "Congestion / wait time",
+    "back": "How often drivers wait for an open stall and how long. Driven by utilization peaks, not averages.",
+    "competency": "chargingFundamentals",
+    "tag": "metric"
+  },
+  {
+    "id": "f051",
+    "front": "Uptime vs experience issue",
+    "back": "Uptime measures whether chargers work. A site can have 100% uptime and still fail drivers on lighting, access or cleanliness.",
+    "competency": "chargingFundamentals",
+    "tag": "term"
+  },
+  {
+    "id": "f052",
+    "front": "SLA rate",
+    "back": "Formula: tickets resolved within SLA / total tickets. Example: 75 / 127 = about 59%.",
+    "competency": "siteIssues",
+    "tag": "formula"
+  },
+  {
+    "id": "f053",
+    "front": "Time to resolution",
+    "back": "Formula: resolved timestamp minus opened timestamp. Report average, median and % within SLA.",
+    "competency": "siteIssues",
+    "tag": "formula"
+  },
+  {
+    "id": "f054",
+    "front": "Tickets needed to hit SLA target",
+    "back": "Formula: target % x total tickets. 90% of 127 = 114.3, so 115 within SLA.",
+    "competency": "siteIssues",
+    "tag": "formula"
+  },
+  {
+    "id": "f055",
+    "front": "Repeat ticket rate (formula)",
+    "back": "Formula: repeat tickets / total tickets in the period.",
+    "competency": "dataAnalysis",
+    "tag": "formula"
+  },
+  {
+    "id": "f056",
+    "front": "Cost per ticket",
+    "back": "Formula: total resolution spend / tickets resolved. Compare by category and vendor.",
+    "competency": "financials",
+    "tag": "formula"
+  },
+  {
+    "id": "f057",
+    "front": "Payback period",
+    "back": "Formula: upfront cost / annual savings. Example: $6,000 LED retrofit saving $4,800 a year = 1.25 years (practice numbers).",
+    "competency": "financials",
+    "tag": "formula"
+  },
+  {
+    "id": "f058",
+    "front": "Annual savings from a fix",
+    "back": "Formula: tickets avoided per year x cost per ticket. 12 tickets x 80% cut x $500 = $4,800 (practice numbers).",
+    "competency": "financials",
+    "tag": "formula"
+  },
+  {
+    "id": "f059",
+    "front": "Value at risk (site)",
+    "back": "Formula: monthly sessions x revenue per session x months at risk. 9,000 x $14 = $126,000 per month (practice data).",
+    "competency": "hostRelations",
+    "tag": "formula"
+  },
+  {
+    "id": "f060",
+    "front": "Weighted bid score",
+    "back": "Formula: sum of (criterion score x weight). Set weights before opening bids (e.g. price 35%, SLA 25%, capacity 15%, references 15%, insurance 10%).",
+    "competency": "vendorMgmt",
+    "tag": "formula"
+  },
+  {
+    "id": "f061",
+    "front": "Renewal rate",
+    "back": "Formula: agreements renewed / agreements up for renewal in the period. Track for hosts and vendors.",
+    "competency": "hostRelations",
+    "tag": "formula"
+  },
+  {
+    "id": "f062",
+    "front": "Budget variance",
+    "back": "Formula: actual spend - budget (and as %). $40,260 - $40,000 = $260 over, 0.65% (practice data).",
+    "competency": "financials",
+    "tag": "formula"
+  },
+  {
+    "id": "f063",
+    "front": "Utilization (sessions basis)",
+    "back": "Formula: monthly sessions / (stalls x days). 9,000 / (12 x 30) = 25 sessions per stall per day (practice data).",
+    "competency": "chargingFundamentals",
+    "tag": "formula"
+  },
+  {
+    "id": "f064",
+    "front": "Before/after campaign impact",
+    "back": "Formula: (ticket rate before - ticket rate after) / ticket rate before. Compare against similar sites without the fix.",
+    "competency": "dataAnalysis",
+    "tag": "formula"
+  },
+  {
+    "id": "f065",
+    "front": "Customer journey stages",
+    "back": "Trip planning, navigation, arrival, charging, amenities while waiting, departure. Each can break on non-charging issues.",
+    "competency": "customerExperience",
+    "tag": "term"
+  },
+  {
+    "id": "f066",
+    "front": "Host health signals",
+    "back": "Host mood, open issues, rating, sessions trend, responsiveness, asks outstanding, months to expiry.",
+    "competency": "hostRelations",
+    "tag": "term"
+  },
+  {
+    "id": "f067",
+    "front": "Site visit checklist (core)",
+    "back": "Arrival and signage, posted hours vs app, lighting (check after dark), safety (bollards, trip hazards), ADA access, amenities, cleanliness, host check-in.",
+    "competency": "propertyMgmt",
+    "tag": "term"
+  },
+  {
+    "id": "f068",
+    "front": "Incident documentation",
+    "back": "Photos, date/time, location, what happened, who was involved, footage or reports requested, actions taken, follow-up owner.",
+    "competency": "propertyMgmt",
+    "tag": "term"
+  },
+  {
+    "id": "f069",
+    "front": "Restroom access agreement",
+    "back": "An arrangement with a host for drivers to use restrooms (hours, location, access method). Often low cost, high driver impact.",
+    "competency": "hostRelations",
+    "tag": "term"
+  },
+  {
+    "id": "f070",
+    "front": "Lighting is out in the parking lot",
+    "back": "Las luces del estacionamiento están apagadas / no funcionan.",
+    "competency": "spanish",
+    "tag": "spanish"
+  },
+  {
+    "id": "f071",
+    "front": "Bollard (damaged bollard)",
+    "back": "Bolardo (bolardo dañado). Also heard: poste de protección.",
+    "competency": "spanish",
+    "tag": "spanish"
+  },
+  {
+    "id": "f072",
+    "front": "Please take photos before and after",
+    "back": "Por favor, tomen fotos antes y después del trabajo.",
+    "competency": "spanish",
+    "tag": "spanish"
+  },
+  {
+    "id": "f073",
+    "front": "Purchase order / invoice",
+    "back": "Orden de compra / factura.",
+    "competency": "spanish",
+    "tag": "spanish"
+  },
+  {
+    "id": "f074",
+    "front": "Scope of work",
+    "back": "Alcance del trabajo.",
+    "competency": "spanish",
+    "tag": "spanish"
+  },
+  {
+    "id": "f075",
+    "front": "What time can you arrive?",
+    "back": "¿A qué hora pueden llegar?",
+    "competency": "spanish",
+    "tag": "spanish"
+  },
+  {
+    "id": "f076",
+    "front": "Call me right away if you see something dangerous",
+    "back": "Llámenme de inmediato si ven algo peligroso.",
+    "competency": "spanish",
+    "tag": "spanish"
+  },
+  {
+    "id": "f077",
+    "front": "Restroom / restrooms",
+    "back": "Baño / baños (formal: sanitarios, servicios).",
+    "competency": "spanish",
+    "tag": "spanish"
+  },
+  {
+    "id": "f078",
+    "front": "Gate / the gate locks at 11 pm",
+    "back": "Portón (or reja) / el portón se cierra a las once de la noche.",
+    "competency": "spanish",
+    "tag": "spanish"
+  },
+  {
+    "id": "f079",
+    "front": "Charging stall / charger",
+    "back": "Cajón (or espacio) de carga / cargador.",
+    "competency": "spanish",
+    "tag": "spanish"
+  },
+  {
+    "id": "f080",
+    "front": "Signage / the sign is broken",
+    "back": "Señalización / el letrero está roto.",
+    "competency": "spanish",
+    "tag": "spanish"
+  },
+  {
+    "id": "f081",
+    "front": "Can you repeat the plan to confirm?",
+    "back": "¿Me pueden repetir el plan para confirmar?",
+    "competency": "spanish",
+    "tag": "spanish"
+  },
+  {
+    "id": "f082",
+    "front": "Site host / property manager",
+    "back": "Anfitrión del sitio (or propietario) / administrador de la propiedad.",
+    "competency": "spanish",
+    "tag": "spanish"
+  },
+  {
+    "id": "f083",
+    "front": "Trash is overflowing",
+    "back": "La basura se está desbordando / los botes de basura están llenos.",
+    "competency": "spanish",
+    "tag": "spanish"
+  }
+]

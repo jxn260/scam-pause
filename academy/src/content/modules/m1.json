@@ -1,0 +1,281 @@
+{
+  "id": "m1",
+  "number": 1,
+  "title": "Foundations: EV charging sites",
+  "description": "How a fast-charging site works, what non-charging issues are and why they matter, the metrics that describe a site, and the driver's journey from planning to leaving.",
+  "lessons": [
+    {
+      "id": "m1-l1",
+      "title": "Anatomy of a fast-charging site",
+      "minutes": 8,
+      "competencies": [
+        "chargingFundamentals",
+        "propertyMgmt"
+      ],
+      "summary": "What physically sits on a DC fast-charging site, how power gets from the utility to the car, and how layout shapes the driver's experience.",
+      "sections": [
+        {
+          "heading": "The big picture: from the grid to the car",
+          "body": "A fast-charging site is a small piece of electrical infrastructure sitting inside someone else's property: a hotel lot, a grocery store parking field, a travel center. Power flows in one direction, and each step is a physical asset that can be inspected, damaged or blocked.\n\n1. **Utility service.** The local utility brings power to the site, usually at medium voltage, and a **transformer** (often a pad-mounted green box) steps it down to a usable voltage.\n2. **Switchgear and metering.** Breakers, disconnects and a utility meter sit between the transformer and the charging equipment. This is where the site is metered and where power can be safely shut off.\n3. **Power cabinets.** Supercharger sites typically have one or more power cabinets that convert AC grid power into DC power for the cars. A single cabinet usually feeds several posts [verify].\n4. **Posts (dispensers).** The posts are what the driver sees: the cable, the connector and sometimes a screen or indicator light. Each post serves a **stall**, the parking space the car occupies while charging.\n\n**Level 2 vs DC fast charging.** Level 2 chargers supply AC power (208/240 V in the U.S.) and the car's onboard charger converts it, so sessions take hours. DC fast chargers do the conversion in the cabinet and push DC straight to the battery, so a meaningful charge takes tens of minutes rather than hours. Superchargers are DC fast chargers, which is why the sites are built around short, high-turnover visits."
+        },
+        {
+          "heading": "Connectors and who can charge",
+          "body": "In North America, Tesla's connector was published as the North American Charging Standard (**NACS**) and has since been standardized by SAE as **J3400**. Many other automakers have announced moves to NACS, and Tesla has opened many Supercharger sites to non-Tesla EVs, in some cases via adapters or built-in adapters at the post [verify for any specific site].\n\nWhy this matters to a non-charging asset manager:\n\n- **More vehicle types means more variety in where the charge port is.** Some non-Tesla cars have ports on a different corner, so drivers may park awkwardly, straddle lines or block neighboring stalls. That is a layout and signage problem, not a hardware problem.\n- **Cable reach becomes a customer experience issue.** If cables are short relative to the stall geometry, drivers pull in at angles, and curbs, bollards and wheel stops start taking damage.\n- **New drivers need more guidance.** First-time visitors rely heavily on the app listing, posted instructions and on-site signs."
+        },
+        {
+          "heading": "Site layout: the parts the driver touches",
+          "body": "Beyond the electrical chain, a site is a set of physical spaces. These are the assets this role is most likely to own:\n\n- **Stalls and striping:** painted lines, stall numbers, EV-only markings, wheel stops.\n- **Protection:** bollards and curbs that keep cars from hitting posts and cabinets.\n- **Lighting:** pole lights, canopy lights, and lighting on the path to the host's building.\n- **Signage:** wayfinding from the street, entrance signs, stall signs, posted rules such as idle fees or EV-only parking.\n- **Access:** gates, garage entrances, height clearances, hours of access, and the route from the stall to restrooms or food.\n- **Amenities:** restrooms, seating, shade, trash cans, Wi-Fi, food and retail, usually owned or operated by the site host.\n- **Accessibility:** at least some sites are expected to provide an accessible stall and route; accessibility rules for EV charging are covered in Module 2 [verify applicable standards per site].\n\n**Pull-through vs back-in.** Many fast-charging sites use back-in stalls; some newer sites use pull-through stalls that fit vehicles towing trailers. Layout choices affect how easy it is to enter, park, plug in and leave."
+        },
+        {
+          "heading": "Who owns what on a typical site",
+          "body": "One of the first questions on any issue is *whose asset is it?* Ownership is usually split, and the split is set by the host agreement.\n\n- **Charging operator:** posts, cabinets, cables, often the dedicated electrical equipment, and charger-specific signage.\n- **Utility:** the service up to the meter, often including the transformer [verify per utility].\n- **Site host:** the parking lot surface, general lot lighting, landscaping, snow removal, restrooms and the building.\n- **Shared or negotiated:** lighting that serves the stalls, canopies, trash pickup near the stalls, security patrols.\n\n*Fictional example:* A driver reports \"the chargers are dark at night.\" If the dark fixture is a host-owned lot pole, the fix runs through the host's facilities team. If it is a light the operator installed over the stalls, the operator's vendor fixes it. Same complaint, two completely different paths, and getting it wrong at triage can add days to resolution.\n\nA practical habit: for every site in your submarket, keep a one-page **site profile** listing assets, owners, vendors, access instructions and host contacts. It turns triage from guesswork into a lookup."
+        }
+      ],
+      "experienceMap": "**Honest gap:** you have not worked hands-on with EV charging hardware, power cabinets or utility interconnection, and you should say so plainly rather than bluff.\n\n**What does transfer:** at Samuels & Associates you saw how a 20+ property portfolio splits responsibilities between owner, tenants and vendors, and you managed vendors for fire safety inspections and equipment replacement, HVAC, maintenance and cleaning. A charging site is another asset inside a host's property with the same ownership questions: who owns this, who maintains it, which contract covers it.\n\n**How to bridge it:** before interviews, visit two or three public fast-charging sites around Austin, photograph the layout (stalls, posts, cabinets, transformer, lighting, signage) and sketch who likely owns each piece. Bring that sketch into your answers.",
+      "check": [
+        {
+          "type": "order",
+          "prompt": "Put the power path in order, from the grid to the car.",
+          "items": [
+            "Utility service",
+            "Transformer",
+            "Switchgear and metering",
+            "Power cabinet",
+            "Post and connector"
+          ],
+          "explanation": "Power arrives from the utility, is stepped down by the transformer, passes through switchgear and the meter, is converted to DC in the power cabinet, and is delivered through the post's cable and connector."
+        },
+        {
+          "type": "mc",
+          "prompt": "What is the main technical difference between Level 2 and DC fast charging?",
+          "options": [
+            "Level 2 uses a different connector shape only",
+            "DC fast charging converts AC to DC in the charging equipment, while Level 2 relies on the car's onboard charger",
+            "Level 2 is only for commercial fleets",
+            "DC fast charging requires no utility connection"
+          ],
+          "answer": 1,
+          "explanation": "Level 2 supplies AC that the car converts with its onboard charger, which limits speed. DC fast chargers convert power off-board (in the cabinet) and deliver DC directly to the battery, enabling much faster sessions."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: three tickets in a week say drivers at a grocery-store site keep hitting the curb near stall 4 and that the cable 'barely reaches.' The posts are working. What is the best first step?",
+          "options": [
+            "Open a hardware fault ticket for stall 4's post",
+            "Check the site profile and photos to see stall geometry, cable reach, wheel stops and signage, then decide whether it is a layout, signage or protection fix",
+            "Ask the host to repaint the whole lot",
+            "Close the tickets because charging is working"
+          ],
+          "answer": 1,
+          "explanation": "Charging works, so this is a non-charging layout issue. Confirm the physical cause (angle of approach, wheel stop placement, port location on certain vehicles, missing guidance) before choosing an owner and a fix."
+        }
+      ],
+      "interviewNote": "You will not be grilled on electrical engineering, but interviewers will notice if you can describe a site clearly and separate charging hardware from the non-charging assets you would own. A strong line: \"I think of a site as two layers: the charging chain from utility to post, which energy service owns, and the physical experience around it, lighting, access, signage, amenities, which I'd own with the host and vendors. My first question on any ticket is whose asset it is.\""
+    },
+    {
+      "id": "m1-l2",
+      "title": "Non-charging issues: why they drive the experience",
+      "minutes": 8,
+      "competencies": [
+        "siteIssues",
+        "customerExperience"
+      ],
+      "summary": "The categories of non-charging issues, why they shape how drivers feel about a network, and how to think about their impact and ownership.",
+      "sections": [
+        {
+          "heading": "What counts as a non-charging issue",
+          "body": "A **non-charging issue** is anything that hurts the visit even though the charger itself delivers power. The car charges, yet the driver still leaves unhappy, posts a photo online, or avoids the site next time.\n\nThe common categories:\n\n- **Lighting:** dark stalls, failed pole lights, flickering fixtures, dark path to the restroom.\n- **Access and gates:** garage gates that lock earlier than posted hours, broken ticket machines, height limits not shown, construction blocking the entrance.\n- **Signage:** missing or faded wayfinding, no sign from the street, wrong posted hours, unclear EV-only rules.\n- **Amenities:** locked or dirty restrooms, no seating or shade, closed food options, no trash cans.\n- **Cleanliness:** litter, overflowing trash, debris in stalls, graffiti.\n- **Damage:** hit bollards, cracked curbs, damaged canopies, broken wheel stops, vandalism to non-charging fixtures.\n- **Blocked stalls (ICE-ing):** gas cars or non-charging vehicles parked in charging stalls, a long-standing problem for public charging. Fully charged EVs left in place create a similar block; Tesla publicly uses idle fees to discourage that [verify current policy].\n- **Digital information:** wrong hours, wrong amenity list or wrong location pin in the app. Covered in lesson m1-l4."
+        },
+        {
+          "heading": "Why these issues drive customer experience",
+          "body": "Charging is a means to an end. Drivers remember the whole visit: *Could I find it? Was it safe at night? Was there a restroom? Could I get out of the garage?*\n\n- **Safety perception is driven by non-charging assets.** A dark lot at 11 pm feels unsafe regardless of charger speed, and many drivers will simply not stop there.\n- **Time matters more on a road trip.** A blocked stall or a gate that will not open turns a 20-minute stop into a 45-minute detour.\n- **Issues are visible and shareable.** A photo of an overflowing trash can or a gas truck across four stalls spreads fast on social media and shapes perception of the whole network.\n- **They erode host trust too.** If the operator cannot get its own lighting fixed, the host notices, and that matters at renewal time (Module 2).\n\nNon-charging issues often have a long tail: individually small, collectively a large share of complaints. That makes them a good candidate for pattern analysis and preventive work, not just one-off fixes."
+        },
+        {
+          "heading": "Judging impact: severity and customer effect",
+          "body": "Not every issue is urgent. A simple way to rate a ticket:\n\n1. **Safety:** Is anyone at risk (exposed wiring, trip hazard, dark lot at night, hit bollard leaning into a walkway)? Safety jumps the queue.\n2. **Access:** Can drivers reach and use the stalls at all? A locked gate at a 24/7 listed site effectively takes the site down.\n3. **Capacity:** How many stalls are affected? Two blocked stalls out of eight is very different from one out of twenty.\n4. **Experience:** Discomfort, not blockage: a dirty restroom, faded paint, missing shade.\n5. **Cosmetic:** Graffiti on a non-public wall, minor scuffs.\n\n*Fictional example:* At a fictional 12-stall hotel site, two tickets arrive in an hour: \"restroom locked after 10 pm\" and \"garage gate closed at 11 pm, couldn't leave.\" The gate ticket wins. It traps drivers, effectively takes the whole site offline overnight, and probably means the app's hours are wrong too. The restroom is real but lower severity, and it is likely a host-agreement conversation rather than a same-night fix."
+        },
+        {
+          "heading": "Who fixes it: routing non-charging issues",
+          "body": "Non-charging issues almost always need someone other than you to do the work. Typical owners:\n\n- **Site host** for host-owned lighting, restrooms, gates, landscaping, snow and lot cleaning.\n- **Your vendors** for operator-owned assets: stall striping, bollards, signage, canopy lighting.\n- **Internal teams** for app listing data, digital hours and access instructions, and for anything that touches charging equipment.\n- **Parking enforcement or the host** for chronic blocked stalls, through signage, towing policy or host-side enforcement where the agreement allows.\n\nA clean resolution has three parts: the immediate fix, confirmation that it actually worked (a photo or a check-in), and a note on the root cause. Without the third part, the same ticket comes back next month."
+        }
+      ],
+      "experienceMap": "At Samuels & Associates you managed the vendors behind exactly these categories, fire safety, maintenance, cleaning and HVAC, across 20+ properties, and you joined property management on site visits where these issues get spotted. That is the same family of problems seen from the building owner's side.\n\nAt Sun Life you triage incoming broker requests by urgency and client impact across 30+ accounts, which is the same muscle as rating safety vs access vs experience.\n\n**Gap:** you have not handled issues that come in from public drivers or social media at high volume. Bridge it by practicing in the Ticket Queue Simulator and by reading public driver reviews of a few Austin charging sites and categorizing what you see.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "Which of these is a non-charging issue?",
+          "options": [
+            "A post shows a fault code and will not start a session",
+            "A power cabinet has tripped offline",
+            "A gas pickup truck is parked across two charging stalls",
+            "A cable connector is cracked and will not latch"
+          ],
+          "answer": 2,
+          "explanation": "Blocked stalls are a classic non-charging issue: the equipment works but drivers cannot use it. The other three are charging hardware faults that go to the energy service side."
+        },
+        {
+          "type": "order",
+          "prompt": "Order these issue types from highest to lowest priority using the safety-access-capacity-experience-cosmetic model.",
+          "items": [
+            "Bollard knocked over leaving exposed anchor bolts in the walkway",
+            "Garage gate locks drivers out of a site listed as 24/7",
+            "Three of ten stalls blocked by construction fencing",
+            "Restroom dirty and out of paper towels",
+            "Graffiti on the back of a trash enclosure"
+          ],
+          "explanation": "Safety first (trip hazard), then access (site effectively unusable), then capacity (some stalls lost), then experience (uncomfortable but usable), then cosmetic."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: A site has had five 'dark lot' tickets in six weeks. Each time, the host's electrician replaced a bulb and the ticket was closed. What should you do now?",
+          "options": [
+            "Keep closing tickets as bulbs are replaced; the SLA is being met",
+            "Treat it as a repeat issue: check fixture age and type, ask the host about a lighting survey or upgrade, and track repeat tickets for this site",
+            "Ask drivers to avoid the site at night",
+            "Remove the site from the app"
+          ],
+          "answer": 1,
+          "explanation": "Five tickets on the same asset is a repeat pattern. Meeting the SLA on each ticket hides the real problem. Look for root cause (aging fixtures, failing photocell or timer, wiring) and propose a durable fix with the host."
+        }
+      ],
+      "interviewNote": "Expect a question like \"What do you think the most important non-charging issues are?\" Answer with categories, a severity logic, and an ownership logic. A strong line: \"I'd rank issues by safety first, then access, capacity and experience, and I'd route each one by asking who owns the asset under the host agreement. The tickets that worry me most are the repeats, because they mean we're fixing symptoms.\""
+    },
+    {
+      "id": "m1-l3",
+      "title": "Key metrics and how to calculate them",
+      "minutes": 10,
+      "competencies": [
+        "dataAnalysis",
+        "siteIssues",
+        "chargingFundamentals"
+      ],
+      "summary": "The core site and ticket metrics, their formulas, and the traps to avoid when you read them.",
+      "sections": [
+        {
+          "heading": "Site demand: utilization and congestion",
+          "body": "**Utilization** tells you how busy a site is. A common way to express it:\n\n- **Utilization = occupied (or charging) stall-minutes / (number of stalls x minutes in the period)**\n- A simpler proxy: **sessions per stall per day = sessions / (stalls x days)**\n\n*Fictional example:* A 12-stall site logs 9,000 sessions in a 30-day month. Sessions per stall per day = 9,000 / (12 x 30) = 25.\n\n**Congestion** tells you whether drivers have to wait. Utilization alone hides peaks: a site can average 30% utilization and still have queues every Friday afternoon. Useful congestion measures:\n\n- **Share of time at full occupancy = minutes with all stalls occupied / total minutes**\n- **Average wait time** for drivers who queue, if the data exists\n- **Peak-hour occupancy**, by day of week\n\nCongestion makes non-charging issues worse: one blocked stall at a busy site creates a queue, while at a quiet site it barely matters."
+        },
+        {
+          "heading": "Availability: uptime vs experience issues",
+          "body": "**Uptime** measures whether chargers are available to charge.\n\n- **Uptime % = (total port-hours - downtime port-hours) / total port-hours x 100**\n\nPublic programs define this formally. For example, federal NEVI minimum standards require charging ports funded under the program to meet an average annual uptime of 97% [verify current rule text], with defined exclusions.\n\nUptime is necessary but not sufficient. A site can have near-perfect uptime while being dark, locked, filthy or full of gas cars. That is why it helps to track **experience issues** separately: non-charging tickets per site, normalized for traffic.\n\n- **Experience issue rate = non-charging tickets / sessions x 1,000** (tickets per 1,000 sessions)\n\n*Fictional example:* Site A has 18 tickets on 9,000 sessions (2.0 per 1,000). Site B has 12 tickets on 1,600 sessions (7.5 per 1,000). Site B has fewer tickets but a much worse experience per visit."
+        },
+        {
+          "heading": "Ticket metrics: volume, time to resolution, SLA rate",
+          "body": "**Ticket volume** is the count of tickets opened in a period, sliced by site, category, source (customer, host, social) and severity. Always normalize by traffic before comparing sites.\n\n**Time to resolution (TTR) = resolved timestamp - created timestamp.**\n\n- Report the **median** and a high percentile (for example the 90th), not just the average. A few very old tickets distort the mean.\n- Decide up front whether TTR runs on calendar hours or business hours, and whether paused time (waiting on a host) counts. Write the definition down.\n\n**SLA rate = tickets resolved within their SLA target / tickets with an SLA due in the period x 100**\n\n*Fictional example:* 127 tickets were due in a quarter and 75 were resolved within target. SLA rate = 75 / 127 = 59%. Against a 90% target, the gap is 31 points, roughly 39 tickets that needed to be faster.\n\nWatch the denominator. If you only count *closed* tickets, the old open tickets that already blew their SLA disappear and the rate looks better than reality."
+        },
+        {
+          "heading": "Quality: repeat tickets and reading metrics together",
+          "body": "Speed without quality is a trap: closing a ticket fast and having it come back is worse than taking a day longer and fixing it properly.\n\n- **Repeat ticket rate = tickets that recur on the same asset or issue at the same site within a window (for example 30 days) / total resolved tickets x 100**\n- **Reopen rate = tickets reopened after closure / tickets closed x 100**\n\nRead metrics as a set:\n\n- High SLA rate + high repeat rate = fast but shallow fixes.\n- Low ticket volume + low traffic = maybe drivers have stopped coming, not a healthy site.\n- Rising tickets + rising sessions = check the per-1,000 rate before panicking.\n\nA useful weekly view for a submarket: tickets per 1,000 sessions by site, median TTR and SLA rate by category, open tickets past SLA, and the top three repeat issues. Pick a small set and keep the definitions stable so trends mean something."
+        }
+      ],
+      "experienceMap": "This is one of your strongest areas. At Sun Life you cut SLA turnaround from 72 hours to 24-48 hours by automating a pricing and reporting workflow, so you can speak to SLA definitions, measuring turnaround and fixing the process behind it. Your census and claims trend analysis maps to normalizing ticket volume and spotting outliers.\n\nAt Samuels & Associates your contract and renewal tracker is a small version of an operational dashboard: dates, owners, status.\n\n**Gap:** you have not worked with charging session or uptime data. Bridge it by practicing the formulas here until you can do them out loud, and by knowing the difference between uptime and experience issues cold.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "Fictional: 80 tickets were due in a month. 68 were resolved within SLA. What is the SLA rate?",
+          "options": [
+            "68%",
+            "80%",
+            "85%",
+            "88%"
+          ],
+          "answer": 2,
+          "explanation": "SLA rate = resolved within SLA / tickets due = 68 / 80 = 0.85, so 85%."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these steps for building a trustworthy ticket-metrics view in order.",
+          "items": [
+            "Write down metric definitions (clock type, paused time, repeat window)",
+            "Pull ticket and session data for the period",
+            "Normalize ticket counts per 1,000 sessions by site",
+            "Compare SLA rate, median TTR and repeat rate across sites and categories",
+            "Pick the top issues and owners for action"
+          ],
+          "explanation": "Definitions first so the numbers mean something, then data, then normalization, then comparison, then action. Skipping normalization is the most common mistake."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: Site X reports 99% uptime and 22 non-charging tickets on 2,000 sessions last month. Site Y reports 96% uptime and 20 tickets on 10,000 sessions. A manager asks which site has the worse customer experience.",
+          "options": [
+            "Site Y, because uptime is lower",
+            "Site X, because it has 11 tickets per 1,000 sessions versus Site Y's 2 per 1,000, even though its uptime is higher",
+            "They are the same because ticket counts are similar",
+            "It cannot be judged without more uptime data"
+          ],
+          "answer": 1,
+          "explanation": "Uptime measures charger availability, not experience. Normalized, Site X has 22 / 2,000 x 1,000 = 11 tickets per 1,000 sessions vs 20 / 10,000 x 1,000 = 2 for Site Y. Site Y's uptime gap is worth flagging to energy service, but Site X is the experience problem."
+        }
+      ],
+      "interviewNote": "Case studies and technical questions will test whether you can do this math quickly and explain what it means. A strong line: \"I'd measure success on SLA rate and median time to resolution, but I'd pair them with repeat ticket rate so we don't reward fast, shallow fixes, and I'd normalize tickets per 1,000 sessions so busy sites aren't unfairly flagged. At Sun Life I took SLA turnaround from 72 hours to 24-48 by fixing the process, not just pushing harder.\""
+    },
+    {
+      "id": "m1-l4",
+      "title": "The customer journey: plan, arrive, charge, leave",
+      "minutes": 9,
+      "competencies": [
+        "customerExperience",
+        "siteIssues"
+      ],
+      "summary": "Walk the driver's journey stage by stage, from app listing and trip planning to leaving the site, and learn where each stage breaks.",
+      "sections": [
+        {
+          "heading": "Stage 1: Trip planning and the app listing",
+          "body": "For many drivers the visit starts long before they arrive. Tesla vehicles and the Tesla app show Supercharger locations, and the in-car **Trip Planner** routes long trips through charging stops based on the car's charge level [verify current feature details on Tesla's public support pages]. Non-Tesla drivers may also find sites through the Tesla app and third-party apps.\n\nWhat the listing typically needs to get right:\n\n- **Location pin** that drops drivers at the right entrance, not the back of a mall.\n- **Hours and access**, especially for garages, gated lots and sites inside businesses that close.\n- **Stall count and any restrictions** such as height limits or trailer-friendly stalls.\n- **Nearby amenities** like restrooms, food and lodging.\n\n**Where it breaks:** wrong hours (the app says 24/7 but the gate locks at 11 pm), a pin on the wrong side of a divided highway, amenities listed that have closed, a new site published before it is actually ready. These are data errors, and fixing them usually means an internal escalation with clear evidence."
+        },
+        {
+          "heading": "Stage 2: Arrival and wayfinding",
+          "body": "The **arrival experience** is the stretch from leaving the road to parking at a stall. It is where first-time visitors struggle most.\n\n- **Arrival instructions:** short text in the listing such as \"Enter from Main St, level 2 of the garage, take a ticket, validation at front desk.\" These matter most for garages, hotels and large retail lots.\n- **Wayfinding signage:** signs from the street, at the lot entrance and inside garages pointing to the stalls.\n- **Access:** gates that open, ticket machines that work, clearance bars showing height.\n\n**Where it breaks:** no sign from the street, signs blocked by landscaping, a garage that changed its entry process without telling anyone, construction rerouting traffic. *Fictional example:* A downtown garage moves its entrance to a side street during renovation. The listing and signs still point to the old entrance, and ticket volume jumps the same week."
+        },
+        {
+          "heading": "Stage 3: Charging (the wait around the plug-in)",
+          "body": "While the car charges, the driver experiences the site itself, often for 15 to 40 minutes [verify typical session lengths].\n\n- **Stall usability:** clear striping, no blocked stalls, cable reach, room to open doors.\n- **Comfort and safety:** lighting, shade, seating, cleanliness, a sense that the area is watched or busy.\n- **Amenities:** restrooms, food, coffee, Wi-Fi, a place for kids or pets. Most are host-owned.\n- **Information:** posted rules (idle fees, EV-only parking), a support contact, accessible signage.\n\n**Where it breaks:** restroom locked after hours, dark stalls, overflowing trash, a non-EV vehicle blocking stalls, nowhere to sit in the heat. Note that most of these are not in the operator's direct control, which is why host agreements and relationships matter so much."
+        },
+        {
+          "heading": "Stage 4: Leaving, and closing the loop",
+          "body": "Leaving seems trivial until it fails.\n\n- **Exit access:** can the driver get out? Garage exits, parking validation, gates on timers.\n- **Moving on promptly:** clear idle fee messaging and app notifications help free stalls for the next driver [verify current policy].\n- **Feedback:** the driver may rate the visit, file a support case or post online. This is where your tickets come from.\n\n**Where it breaks:** exit gate requires a validated ticket that the host's front desk will not validate after hours; parking charges the driver did not expect.\n\n**Using the journey as a tool.** When a ticket comes in, place it on the journey: plan, arrive, charge or leave. Then ask what else on that stage might be wrong. A wrong-hours complaint (plan) often comes with an access complaint (arrive) and an exit complaint (leave), all from one root cause: the listing does not match the real access hours. Fixing the data, the sign and the host agreement together closes all three."
+        }
+      ],
+      "experienceMap": "At Sun Life you manage the experience of 30+ client groups and 15+ brokers end to end, from quote to renewal, so you already think in journeys with handoffs where things break. Your workflow automation that cut SLA turnaround from 72 hours to 24-48 hours is a journey fix: you found the slow step and removed it.\n\n**Gap:** you have not owned a digital product listing or escalated app bugs. Bridge it by taking a planned trip in a navigation or charging app, noting each place a listing could mislead a driver, and practicing writing a clear one-paragraph data correction request with evidence (photo, posted hours, date checked).",
+      "check": [
+        {
+          "type": "order",
+          "prompt": "Order the stages of the driver journey.",
+          "items": [
+            "Trip planning and app listing",
+            "Arrival and wayfinding",
+            "Plugging in and charging",
+            "Waiting and using amenities",
+            "Leaving the site"
+          ],
+          "explanation": "Drivers plan (listing, Trip Planner), arrive (instructions, signs, access), plug in, spend the session on site (amenities, comfort), then leave (exit access, feedback)."
+        },
+        {
+          "type": "mc",
+          "prompt": "A new hotel garage site is listed as open 24/7, but the garage gate locks at 11 pm. Which journey stages does this one root cause break?",
+          "options": [
+            "Only trip planning",
+            "Only arrival",
+            "Planning, arrival and leaving",
+            "Only charging"
+          ],
+          "answer": 2,
+          "explanation": "The listing misleads drivers while planning, they cannot get in after 11 pm when arriving, and drivers already inside may be unable to exit. One data mismatch, three broken stages."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: Tickets at a downtown garage site doubled this week, mostly 'couldn't find the chargers.' Nothing changed in the app. What is the most likely cause to check first?",
+          "options": [
+            "A charger hardware outage",
+            "A change at the garage, such as a moved entrance or new signage, that the listing and arrival instructions no longer match",
+            "Drivers are unfamiliar with NACS connectors",
+            "Seasonal changes in traffic"
+          ],
+          "answer": 1,
+          "explanation": "A sudden spike in arrival complaints with no app change points to a physical change at the host's property. Call the host, confirm what changed, then update arrival instructions, signage and the host communication process."
+        }
+      ],
+      "interviewNote": "The posting explicitly mentions owning the customer journey, arrival experience, app bug escalations and Trip Planner flags, so expect a question on how you would improve a site's experience end to end. A strong line: \"I'd walk the journey the way a driver does: plan, arrive, charge, leave. For each ticket I'd ask which stage broke and what else on that stage might be wrong, because one bad data point like wrong hours usually breaks three stages at once.\""
+    }
+  ]
+}

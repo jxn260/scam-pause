@@ -1,0 +1,299 @@
+{
+  "id": "m5",
+  "number": 5,
+  "title": "Stakeholders & communication",
+  "description": "Work across internal teams, hosts and vendors; write work orders, host updates, escalations and weekly reports with good and bad examples; and use Spanish in the field. Examples are fictional; team descriptions are general, not any company's real org.",
+  "lessons": [
+    {
+      "id": "m5-l1",
+      "title": "Working with internal teams, hosts and vendors",
+      "minutes": 8,
+      "competencies": [
+        "stakeholderComms",
+        "hostRelations",
+        "vendorMgmt"
+      ],
+      "summary": "Know what each partner needs from you, who decides what, and how to keep everyone moving with clear asks and follow-up.",
+      "sections": [
+        {
+          "heading": "A market asset manager sits in the middle",
+          "body": "The job posting for this kind of role describes coordinating internal and external stakeholders with **clear direction, timelines and deliverables** and following up proactively. In practice you are the hub between people who each see a slice of a site: the team that services charging equipment, the team that builds new sites, engineers and product people who own the app, data and analytics partners, the site host, and contracted vendors.\n\nThis lesson describes those partners in **general functional terms**. Real team names, structures and responsibilities differ by company and change over time, so do not describe any specific employer's org chart in an interview unless it is public. Ask the interviewers how their teams split the work; it is a good question."
+        },
+        {
+          "heading": "Who they are and what they need from you",
+          "body": "- **Energy service / field service (charging equipment):** they keep chargers and power equipment working. They need clean handoffs when a ticket is really a hardware fault, and a heads-up when your vendors will work near their equipment.\n- **Deployment / construction (new sites and expansions):** they plan, permit and build. They need your field feedback on what fails after opening (lighting levels, signage, gate access) so the next site is designed better, and they need you ready to validate at opening.\n- **Engineering / product / digital (app, listing, trip planning):** they own the software. They need precise, reproducible bug reports and clear evidence of customer impact.\n- **Data / analytics:** they own dashboards and definitions. They need consistent categories from you and early notice when a data spike is really a process change.\n- **Site hosts (property owners and managers):** they need predictability, respect for their property and customers, fast fixes for issues that hurt their business, and a single reliable contact.\n- **Vendors (lighting, gates, cleaning, signage, paving, security):** they need a clear scope, site access details, a PO, realistic timelines and prompt payment for verified work."
+        },
+        {
+          "heading": "A RACI-style view (practice example)",
+          "body": "RACI is a common project-management tool: **Responsible** (does the work), **Accountable** (owns the outcome, one person), **Consulted** (gives input before), **Informed** (told after). This example is a **fictional practice assignment**, not any company's real process.\n\n- **Dark lot at an existing site:** Responsible = lighting vendor. Accountable = market asset manager. Consulted = site host (access, timing). Informed = data team (ticket closure), host.\n- **Listing hours wrong at a new site:** Responsible = digital/listing owner. Accountable = digital/listing owner for the fix; market asset manager for the escalation and follow-up. Consulted = host (actual hours), deployment (what was promised at opening). Informed = customer support.\n- **Damaged bollard protecting equipment:** Responsible = repair vendor for the bollard; field service checks the equipment. Accountable = market asset manager for the non-charging asset. Consulted = host (property damage report). Informed = safety contact if anyone was hurt.\n- **Host amenity upgrade (shade canopy):** Responsible = vendor and host's contractor. Accountable = market asset manager or whoever owns host relationships. Consulted = finance (budget), legal/real estate (agreement), deployment (site layout). Informed = data team (amenity listing update).\n\nThe rule that matters most: **one Accountable per item**. Two accountable people means none."
+        },
+        {
+          "heading": "Habits that make you easy to work with",
+          "body": "1. **Make the ask explicit.** What you need, from whom, by when, and why it matters to drivers.\n2. **Use their language.** Engineers want reproduction steps; hosts want impact on their business; vendors want scope and access; finance wants numbers and POs.\n3. **Follow up before the deadline, not after.** A short check-in the day before keeps dates real.\n4. **Close the loop.** When something is fixed, tell everyone who was informed. Hosts especially remember who told them.\n5. **Escalate early and calmly** when a dependency will miss, with options instead of blame.\n6. **Keep a stakeholder map** per site: host contacts (day and after-hours), vendor contacts, and internal owners."
+        },
+        {
+          "heading": "Long-term host partnerships",
+          "body": "The insider view of this kind of role stresses keeping hosts in the portfolio over many years. That comes from consistent small behaviors: visiting in person, reporting issues before the host notices them, sharing results (fewer complaints, better ratings), being fair on cost sharing, and showing up early for renewals instead of the month the agreement expires. Treat each host like a client account with a relationship plan, not a ticket source."
+        }
+      ],
+      "experienceMap": "You coordinate across many parties today: at Sun Life you are the point of contact for 15+ broker partners and route work across internal underwriting, pricing and service teams for a 30+ account portfolio. At Samuels you worked with property managers, vendors and the legal team across a 20+ property portfolio, joined site visits, and ran renewals. That is the host-and-vendor half of this role. The gap: you have not worked with engineering, construction or field-service teams on physical infrastructure, so listen for how the interviewers describe their teams and ask good questions.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "In a RACI chart, how many people should be Accountable for a single deliverable?",
+          "options": [
+            "None",
+            "Exactly one",
+            "At least two for backup",
+            "Everyone involved"
+          ],
+          "answer": 1,
+          "explanation": "One Accountable owner. Shared accountability tends to mean no one drives the outcome."
+        },
+        {
+          "type": "order",
+          "prompt": "Order the steps for coordinating a fix that needs a vendor, the host and the app team.",
+          "items": [
+            "Confirm the problem and who owns each part",
+            "Send each party a clear ask with a date",
+            "Check in before each deadline",
+            "Verify the fix on site and in the app",
+            "Close the loop with everyone, including the host"
+          ],
+          "explanation": "Clarify ownership, ask clearly, follow up proactively, verify, then communicate the result."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: an engineer asks why you keep reporting \"wrong app info\" without details. What is the best response?",
+          "options": [
+            "Thank them, and from now on send site ID, field, actual vs expected value, evidence and impact for each report",
+            "Explain that customers are angry and it is urgent",
+            "Escalate to their manager",
+            "Stop reporting app issues"
+          ],
+          "answer": 0,
+          "explanation": "Meet partners in their language. Engineers act on reproducible specifics."
+        }
+      ],
+      "interviewNote": "Expect \"Tell me about a time you got several groups to deliver on a deadline.\" Use a broker or vendor story and name how you made asks explicit and followed up. A line you could use: \"I make every ask specific, with an owner and a date, and I check in the day before, not the day after.\""
+    },
+    {
+      "id": "m5-l2",
+      "title": "Writing templates, part 1: vendor work orders and host updates",
+      "minutes": 9,
+      "competencies": [
+        "stakeholderComms",
+        "vendorMgmt",
+        "hostRelations"
+      ],
+      "summary": "Write work orders a crew can execute without calling you, and host updates that build trust instead of worry.",
+      "sections": [
+        {
+          "heading": "Why the written word matters here",
+          "body": "Much of this role happens in writing: dispatches, emails, texts and tickets. A vague work order produces a return trip and a second invoice. A vague host update produces anxiety and a phone call. Good writing saves time, money and relationships. The examples below are **fictional**; adapt them to whatever tools and templates your team uses."
+        },
+        {
+          "heading": "Vendor work order: the essentials",
+          "body": "A work order should let a crew lead arrive, do the work and prove it, without calling you.\n\n1. **Site:** name, address, site ID, where the work is on the property (level, row, stall numbers).\n2. **Access:** hours, gate codes or who to call, parking for the truck, host contact.\n3. **Problem:** what is wrong, with photos and ticket numbers.\n4. **Scope:** exactly what to do, quantities and materials.\n5. **Safety and constraints:** live equipment nearby, traffic control, hours to avoid, stalls to keep open.\n6. **Timing:** required arrival window and completion date.\n7. **PO and rate:** PO number and the rate or quote it is under.\n8. **Proof of completion:** what photos or reports you need.\n9. **Contact for questions:** your name and number."
+        },
+        {
+          "heading": "Work order: BAD vs GOOD (fictional)",
+          "body": "**BAD:**\n\n*\"Lights out at the Pearland site again, please go fix ASAP. Thanks.\"*\n\nProblems: which lights, where, how many, what access, what PO, what deadline, what proof. The crew may arrive during the day, see nothing wrong, and bill a trip.\n\n**GOOD:**\n\n*Subject: WO for PO 5120, 3 pole lights out, [fictional] Pearland Outlet charging site, by Thu 12/10*\n\n- **Site:** [fictional] Pearland Outlet, east lot, charging stalls 1 to 10, site ID PRL-01.\n- **Problem:** 3 of 6 pole fixtures dark at night (poles 2, 4, 5 on attached map). Tickets 8812, 8820, 8833. Photos attached from 12/3, 9 pm.\n- **Scope:** diagnose and repair the 3 fixtures (lamp/driver/photocell as needed). If a pole needs more than a repair, stop and call me with a quote before continuing.\n- **Access:** lot open 24/7. Host contact: [fictional] Maria, mall operations, day line on file. Keep at least 6 stalls open during work.\n- **Safety:** lift work near charging equipment; cone off the work zone; do not open charging equipment.\n- **Timing:** complete by Thu 12/10. Night check required after repair.\n- **PO/rate:** PO 5120, blanket, contracted call-out and hourly rates.\n- **Proof:** before/after photos of each pole at night, parts list, technician name, time on site.\n- **Questions:** me, [your name and number]."
+        },
+        {
+          "heading": "Host update: the essentials",
+          "body": "Hosts care about their customers, their property and their reputation. A good update is **short, proactive, specific and calm**. It says what happened, what you are doing, when it will be done, and what (if anything) you need from them. Send it before they have to ask."
+        },
+        {
+          "heading": "Host update: BAD vs GOOD (fictional)",
+          "body": "**BAD:**\n\n*\"Hi, we're aware of some issues at your site and are working on it. Will update when we can.\"*\n\nProblems: which issues, when fixed, what do you need from them, will crews be on their property? It sounds evasive and invites a call from an annoyed manager.\n\n**GOOD:**\n\n*\"Hi Maria, a quick update on the charging area in your east lot. Three of the six pole lights there went dark last week; drivers reported it and so did your security team. Our lighting contractor will be on site Wednesday 12/9 from 8 am to noon with a lift. They will cone off a small area and keep most stalls open, and they will not block your store entrances. We will check the lights after dark that evening and I will confirm by Thursday morning. Is there anything about Wednesday morning that would not work for you, like deliveries? Thanks for your patience, and thanks to your security team for flagging it.\"*\n\nWhy it works: it names the issue, credits the host's team, gives date and time, respects their operations, asks one useful question, and commits to a follow-up.\n\n**Tone tips:** use their name, keep it to one screen on a phone, do not over-apologize or blame vendors, and always end with the next touchpoint."
+        }
+      ],
+      "experienceMap": "You have written vendor-facing documents at volume: at Samuels you drafted and executed 150+ vendor agreements, which means you know how to make scope and obligations unambiguous. At Sun Life you write to broker partners every day, where tone and clarity affect whether accounts renew. The gap: field work orders for crews and day-to-day updates to a property host are new formats, so practice turning a ticket into a GOOD work order in under five minutes.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "Which element is most likely missing when a lighting vendor arrives, sees nothing wrong, and bills a trip?",
+          "options": [
+            "The PO number",
+            "The host's email address",
+            "The invoice due date",
+            "Which fixtures, where, and that the problem shows at night, with photos"
+          ],
+          "answer": 3,
+          "explanation": "Lighting problems often only show after dark. Specific location, photos and a night check requirement prevent wasted trips."
+        },
+        {
+          "type": "order",
+          "prompt": "Order the parts of a good host update.",
+          "items": [
+            "Greet by name and name the issue plainly",
+            "Say what is being done and by whom",
+            "Give the date, time and any impact on their property",
+            "Ask for anything you need from them",
+            "Commit to the next update"
+          ],
+          "explanation": "What happened, what you are doing, when, what you need, and when they will hear from you next."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: a crew can only come during the host's busiest Saturday hours. What do you write to the host?",
+          "options": [
+            "Nothing; the crew will be quick",
+            "Ask the host to close the lot",
+            "A heads-up with the exact window, how much space the crew needs, and an offer of an alternative date if Saturday hurts their business",
+            "Tell the host the vendor insisted"
+          ],
+          "answer": 2,
+          "explanation": "Respecting the host's operations and offering a choice protects the relationship more than speed does."
+        }
+      ],
+      "interviewNote": "You may be asked to draft a quick message on the spot. Use the structure: issue, action, timing, ask, next update. A line you could use: \"I write work orders so the crew lead never has to call me, and host updates so the host never has to chase me.\""
+    },
+    {
+      "id": "m5-l3",
+      "title": "Writing templates, part 2: escalations and weekly market reports",
+      "minutes": 9,
+      "competencies": [
+        "stakeholderComms",
+        "dataAnalysis"
+      ],
+      "summary": "Escalate so a decision gets made fast, and report weekly so your manager knows the market's health in one minute.",
+      "sections": [
+        {
+          "heading": "When and how to escalate",
+          "body": "Escalation is not complaining upward. It is asking someone with more authority or resources to **make a decision or unblock something** you cannot. Escalate when a safety risk is unresolved, an SLA will clearly be missed, a partner is unresponsive after reasonable follow-up, spend exceeds your authority, or a host relationship is at risk.\n\nA good escalation follows the BLUF habit (bottom line up front) used widely in business and military writing: the ask comes first.\n\n1. **Ask / decision needed** and by when.\n2. **Situation** in two or three sentences.\n3. **Impact:** drivers, safety, money, host.\n4. **What you have done** already.\n5. **Options** with your recommendation."
+        },
+        {
+          "heading": "Escalation: BAD vs GOOD (fictional)",
+          "body": "**BAD:**\n\n*\"FYI the gate vendor still hasn't come out to the downtown garage. I've emailed them like 5 times. Not sure what else to do. Customers keep complaining. Can you help?\"*\n\nProblems: no clear ask, no data, no options, a hint of blame, and the manager has to start investigating.\n\n**GOOD:**\n\n*Subject: Decision needed by Wed: replace gate vendor for downtown garage site (fictional)*\n\n- **Ask:** approve a one-time dispatch of our backup gate vendor at a quoted $1,450 (under a new standard PO) by Wednesday noon.\n- **Situation:** the gate arm at the downtown garage has failed open/closed intermittently since 11/20. Our contracted vendor has missed two scheduled visits; their contract has no response-time SLA.\n- **Impact:** 14 tickets in 14 days, 3 Sev 1 lockouts at night. Host manager called twice and mentioned the renewal conversation in spring.\n- **Done so far:** 4 calls and 3 emails to vendor; host attendant covering nights through Friday only.\n- **Options:** (A) wait for current vendor, no date; (B) backup vendor Thursday, $1,450; (C) host's own contractor, unknown cost and timing. **Recommend B**, then add a response-time SLA at the vendor's renewal."
+        },
+        {
+          "heading": "Weekly market report: the essentials",
+          "body": "A weekly report should let your manager understand the market in **one minute** and drill in if they want. Use the same structure every week so changes jump out.\n\n1. **Headline:** one sentence on the week.\n2. **Key metrics vs target and last week:** tickets opened and closed, SLA rate, open backlog over SLA, repeat tickets, spend vs budget to date.\n3. **Top issues:** three at most, each with owner and date.\n4. **Wins:** what got fixed or improved.\n5. **Risks and asks:** what needs a decision or help.\n6. **Next week:** planned visits, campaigns, host meetings."
+        },
+        {
+          "heading": "Weekly report: BAD vs GOOD (fictional)",
+          "body": "**BAD:**\n\n*\"Busy week. Lots of tickets, mostly lighting and gates. Working with vendors. Some host stuff going on in Houston. Budget is ok I think. Will keep pushing.\"*\n\nProblems: no numbers, no comparison, no owners, no asks. It reads as activity, not results.\n\n**GOOD:**\n\n*Austin market, week of 12/7 (fictional data)*\n\n- **Headline:** SLA rate up to 74% (from 66%) as gate backlog clears; one renewal risk needs attention.\n- **Metrics:** 19 opened, 23 closed; SLA 74% vs 90% target; 6 open past SLA (was 11); repeat tickets 3; Q4 spend $31,200 of $40,000 (78% with 3 weeks left, on track).\n- **Top issues:** (1) downtown garage gate, backup vendor fixed Thu, monitoring 2 weeks, owner: me; (2) hotel garage listing hours, correction submitted, digital team targeting 12/11; (3) Site 5 lighting, retrofit PO pending approval.\n- **Wins:** 0 Sev 1 tickets after Thursday; host at Site 2 thanked us for proactive update.\n- **Risks/asks:** approve LED retrofit PO for Sites 2 and 5 ($12,000) this week to complete before the holiday travel peak.\n- **Next week:** visits to Sites 3 and 7 (night check), host renewal prep meeting at the hotel site."
+        },
+        {
+          "heading": "Style rules for both",
+          "body": "- Numbers beat adjectives: \"14 tickets in 14 days,\" not \"lots of complaints.\"\n- Compare to target and to last period.\n- Name owners and dates.\n- Keep emotion and blame out; keep facts and options in.\n- If something is bad news, say it early and plainly with a plan."
+        }
+      ],
+      "experienceMap": "At Sun Life you report on a 30+ account, roughly $18M premium portfolio and escalate broker issues internally, and your SLA improvement from 72 hours to 24 to 48 hours is exactly the kind of number that belongs in a headline. At Samuels your renewal tracker was a weekly status tool in all but name. The gap is format: field operations reports mix safety, vendor and host items, so practice the GOOD weekly template with the fictional Austin case data.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "What should come first in an escalation email?",
+          "options": [
+            "A full history of everything that happened",
+            "The ask or decision needed, with a deadline",
+            "An apology for escalating",
+            "A list of everyone who was copied"
+          ],
+          "answer": 1,
+          "explanation": "Bottom line up front. The reader should know what you need within the first line."
+        },
+        {
+          "type": "order",
+          "prompt": "Order the sections of a weekly market report.",
+          "items": [
+            "One-sentence headline",
+            "Key metrics vs target and last week",
+            "Top issues with owners and dates",
+            "Wins",
+            "Risks, asks and next week's plan"
+          ],
+          "explanation": "Headline first, then the numbers, then the issues, wins, and what you need."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: your SLA rate dropped from 80% to 68% this week because a storm caused a spike in damage tickets. How do you report it?",
+          "options": [
+            "Report 68% vs 80% last week and the 90% target, explain the storm spike with numbers, and state the recovery plan and date",
+            "Leave the SLA number out this week",
+            "Report only the tickets that met SLA",
+            "Blame the damage vendor"
+          ],
+          "answer": 0,
+          "explanation": "Consistency and honesty build trust. Show the drop, explain it with data, and give a plan."
+        }
+      ],
+      "interviewNote": "The case presentation is essentially a long escalation: ask, situation, impact, options, recommendation. A line you could use: \"I put the ask in the first line and the numbers in the second, so a busy reader can decide without scrolling.\""
+    },
+    {
+      "id": "m5-l4",
+      "title": "Spanish in the field",
+      "minutes": 8,
+      "competencies": [
+        "spanish",
+        "stakeholderComms",
+        "vendorMgmt"
+      ],
+      "summary": "Use Spanish to build trust and get the job right with vendor crews and hosts, with the right register and a habit of confirming understanding.",
+      "sections": [
+        {
+          "heading": "Why it matters",
+          "body": "The posting for this kind of role lists Spanish as strongly preferred. In Texas and across much of the US Southwest, a large share of the construction, facilities, landscaping and cleaning workforce speaks Spanish as a first language; public labor statistics show Hispanic and Latino workers are heavily represented in construction and building-maintenance occupations [verify current figures]. Some site hosts, property managers and business owners also prefer Spanish.\n\nSpeaking with a crew lead in their language does three things: it **reduces mistakes** in scope and safety instructions, it **builds trust** so crews tell you about problems early, and it **speeds up** on-site decisions. It is not about replacing written work orders; those may still be in English, so confirm the key points out loud."
+        },
+        {
+          "heading": "Tone and register: usted vs tú",
+          "body": "- **Usted** is the respectful form. Default to it with hosts, property managers, business owners, older people, and anyone you have just met. *\"¿Me podría indicar dónde está el cuarto eléctrico?\"*\n- **Tú** is informal. Crew leads you work with often may switch to tú with you; it is generally fine to follow their lead. *\"¿Ya terminaste con el poste dos?\"*\n- When unsure, use usted. Nobody is offended by respect.\n- **Formulas that soften requests:** *¿Me podría...?*, *¿Sería posible...?*, *Le agradecería si...*. They make an instruction sound like a professional request.\n- **Titles:** *señor*, *señora*, *don/doña* plus first name for respected older people in many communities (more common in Mexico and Texas than in some other regions).\n\nIn Texas you will mostly hear Mexican and Central American Spanish. Vocabulary varies by country: for example a parking space may be *cajón* (common in Mexico), *espacio*, *lugar* or *plaza* elsewhere; a truck may be *troca* in Texas informal speech and *camioneta* more broadly. Use the word the crew uses."
+        },
+        {
+          "heading": "Confirming understanding",
+          "body": "Misunderstandings are expensive on site. Build in confirmation without sounding condescending:\n\n1. **Ask them to summarize:** *\"Para confirmar, ¿me puede repetir qué va a hacer primero?\"* (To confirm, can you tell me what you'll do first?)\n2. **Confirm numbers and times twice:** quantities, stall numbers and times are where errors hide. *\"Son tres postes: el dos, el cuatro y el cinco, ¿verdad?\"*\n3. **Point and show:** use the site map, photos or walk to the spot.\n4. **Write it down too:** follow up by text or in the work order with the key points.\n5. **Invite questions:** *\"¿Tiene alguna pregunta o algo que no esté claro?\"*\n\nAvoid asking only *\"¿Entiende?\"* People often say yes to be polite."
+        },
+        {
+          "heading": "Safety and scope in Spanish",
+          "body": "Two topics deserve extra precision in any language: **safety** and **scope**. For safety, learn terms like *bloqueo y etiquetado* (lockout/tagout), *conos*, *chaleco reflectante*, *zona de trabajo*, *peligro*, and *no toque el equipo de carga* (do not touch the charging equipment). For scope, be precise about what is included and what needs approval first: *\"Si necesita hacer algo fuera del alcance, primero llámeme con una cotización.\"* (If you need to do anything outside the scope, call me first with a quote.)\n\nNever improvise safety rules. Point crews to their own employer's safety program and any site rules, and stop work if something looks unsafe."
+        },
+        {
+          "heading": "Common pitfalls and a practice plan",
+          "body": "- **False friends:** *realizar* means to carry out, not to realize; *asistir* means to attend; *éxito* means success, not exit; *embarazada* means pregnant, not embarrassed.\n- **Too direct commands:** a bare imperative like *\"Arregle eso\"* can sound curt to someone you just met. Add *por favor* or use *¿Me podría...?*\n- **Spanglish technical terms:** many crews say *el breaker*, *la troca* or *el estimate*. That is normal in Texas; match it rather than correct it.\n- **Numbers and times:** say times clearly (*a las once de la noche*) and confirm in writing.\n\n**Practice plan:**\n\n- Learn the glossary terms in this app's Spanish track, especially charging, facilities and safety words you may not use day to day.\n- Run the four roleplays: a night lighting crew, a gate vendor without parts, an upset host, and a cleaning crew scope talk.\n- Practice explaining a work order out loud in Spanish in under two minutes.\n- Notice regional words and write them down after real conversations."
+        }
+      ],
+      "experienceMap": "You are fluent in Spanish and have used it professionally in Southern Texas, where your Sun Life portfolio covers Houston, Austin and San Antonio. That is a real advantage for this role. The gap is vocabulary: charging hardware, electrical, construction and facilities terms (for example *gabinete de potencia*, *fotocelda*, *bloqueo y etiquetado*) may be new even to fluent speakers, so drill the glossary and roleplays.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "You are meeting a hotel's general manager for the first time. Which is the best opener?",
+          "options": [
+            "\"Oye, ¿qué onda con los baños?\"",
+            "\"Tienes que abrir los baños en la noche.\"",
+            "\"¿Entiendes el problema?\"",
+            "\"Buenas tardes, señora Ramírez. Gracias por recibirme. ¿Me podría mostrar el área de los baños?\""
+          ],
+          "answer": 3,
+          "explanation": "Usted, a greeting, thanks and a softened request fit a first meeting with a host."
+        },
+        {
+          "type": "order",
+          "prompt": "Order the steps for giving a crew lead instructions in Spanish.",
+          "items": [
+            "Greet them and introduce yourself",
+            "Walk to the location and point out the problem",
+            "Explain the scope and safety constraints",
+            "Ask them to summarize what they will do",
+            "Follow up in writing with the key points"
+          ],
+          "explanation": "Build rapport, show, explain, confirm understanding, then document."
+        },
+        {
+          "type": "scenario",
+          "prompt": "A crew lead nods and says \"sí, sí\" to your instructions, but looks unsure about which poles to fix. What do you do?",
+          "options": [
+            "Assume they understood and leave",
+            "Say \"¿Entiende?\" more loudly",
+            "Walk to each pole, point, and ask: \"Para confirmar, ¿cuáles postes va a reparar?\"",
+            "Switch to English"
+          ],
+          "answer": 2,
+          "explanation": "Pointing and asking for a summary confirms understanding without embarrassing anyone."
+        }
+      ],
+      "interviewNote": "If they ask about Spanish, give a concrete example, not just \"I'm fluent.\" A line you could use: \"I'd walk the site with the crew lead in Spanish, point at each fixture, and ask him to repeat back the scope, then send the work order in writing so nothing gets lost.\" Offer to answer a question in Spanish if they want."
+    }
+  ]
+}

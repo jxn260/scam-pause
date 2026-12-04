@@ -1,0 +1,13 @@
+[
+  { "id": "siteIssues", "name": "Site issue resolution", "description": "Triage and resolve real-time non-charging site issues fast and well (time to resolution, quality of resolution).", "weight": 1.3, "source": "Job posting" },
+  { "id": "propertyMgmt", "name": "Property & amenity management", "description": "Own sites and amenities, run site visits, preventive maintenance, safety and compliance basics.", "weight": 1.5, "source": "Insider insight" },
+  { "id": "hostRelations", "name": "Host relationships & retention", "description": "Keep site hosts in the portfolio long term: renewals, cost sharing, partnership.", "weight": 1.5, "source": "Insider insight" },
+  { "id": "vendorMgmt", "name": "Vendor management", "description": "Scope of work, RFPs, bid comparison, SLAs, performance tracking, renew or replace.", "weight": 1.2, "source": "Job posting" },
+  { "id": "financials", "name": "Budgets, POs & invoices", "description": "Build budgets, issue purchase orders, audit and approve invoices, make the case for spend.", "weight": 1.1, "source": "Job posting" },
+  { "id": "dataAnalysis", "name": "Data, trends & PM campaigns", "description": "Own non-charging asset data, find trends, size and measure preventative maintenance campaigns.", "weight": 1.1, "source": "Job posting" },
+  { "id": "customerExperience", "name": "Customer journey & digital accuracy", "description": "Arrival experience, site-opening validation, app/UI bug escalations, Trip Planner flags, CX SLAs.", "weight": 1.1, "source": "Job posting" },
+  { "id": "stakeholderComms", "name": "Stakeholder coordination", "description": "Clear direction, timelines and deliverables for internal teams, hosts and vendors; proactive follow-up.", "weight": 1.0, "source": "Job posting" },
+  { "id": "chargingFundamentals", "name": "EV charging site fundamentals", "description": "How a charging site works and which metrics describe it.", "weight": 0.9, "source": "Job posting" },
+  { "id": "spanish", "name": "Spanish for the field", "description": "Work with vendor crews and hosts in Spanish (strongly preferred).", "weight": 0.6, "source": "Job posting" },
+  { "id": "interview", "name": "Interview & case delivery", "description": "STAR stories, question practice and the case study presentation.", "weight": 1.2, "source": "Interview process" }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "id": "q01",
+    "type": "behavioral",
+    "question": "Walk me through your background and why it fits this role.",
+    "competencies": ["interview", "propertyMgmt", "vendorMgmt"],
+    "strongAnswer": "I've spent my career owning portfolios and the partners around them. At Samuels & Associates, a Boston commercial real estate developer, I ran the annual RFPs and renewals for building-service vendors across 20+ properties: fire safety, HVAC, maintenance and cleaning. I drafted and executed 150+ vendor agreements, built the contract and renewal tracker, reviewed 120+ legal invoices in TimeSolv, and joined the property management team on site visits. Today at Sun Life I own a 30+ account group insurance portfolio across Houston, Austin and San Antonio, about $18M in annualized premium. I'm the point of contact for 15+ broker partners, I analyze census and claims trends, and I automated a pricing and reporting workflow that cut SLA turnaround from 72 hours to 24-48. This role combines both: owning sites and amenities, managing vendors and hosts, and hitting resolution SLAs in a Texas market I already work in. I'm finishing my MBA at Brandeis and I'm fluent in Spanish, which matters for vendor crews and hosts.",
+    "lookFor": [
+      "A tight 60 to 90 second arc, not a resume read-through",
+      "Explicit link between past work and property, vendor and SLA ownership",
+      "Concrete, verifiable numbers"
+    ]
+  },
+  {
+    "id": "q02",
+    "type": "behavioral",
+    "question": "Why Tesla, and why this role in particular?",
+    "competencies": ["interview", "customerExperience", "propertyMgmt"],
+    "strongAnswer": "Two reasons. First, the charging network is one of the most visible parts of the ownership experience: a driver remembers a dark lot or a locked restroom at 11 pm far longer than a fast charge. I like that this role owns that experience end to end, from what the app says before arrival to what the driver finds on site. Second, the work matches what I'm best at. At Samuels I managed vendors and renewals across a 20+ property portfolio and went on site visits; at Sun Life I own a portfolio and I'm measured on turnaround, which I improved from 72 hours to 24-48. This role asks for exactly that mix: property and amenity ownership, vendor management, fast resolution and data. It's based in Austin, and I already cover Austin, Houston and San Antonio, so I know the market and I'm comfortable with the travel. And as sites add lounges, restrooms and food, the job becomes more like property management, which is where I want to build my career.",
+    "lookFor": [
+      "Motivation tied to the role's actual work, not just the brand",
+      "Understanding that non-charging issues shape customer experience",
+      "Fit with property management and the Texas market"
+    ]
+  },
+  {
+    "id": "q03",
+    "type": "behavioral",
+    "question": "You haven't worked in EV charging. Why should we take that risk?",
+    "competencies": ["interview", "chargingFundamentals", "propertyMgmt"],
+    "strongAnswer": "That's a fair gap, and I'd rather be specific about it. What I don't have yet is hands-on knowledge of charging hardware and Tesla's internal tools. But this role focuses on non-charging assets: lighting, access, signage, cleanliness, amenities, hosts and vendors. That's property and vendor management, and I've done it. At Samuels I ran RFPs and renewals for fire safety, HVAC, maintenance and cleaning across 20+ properties and joined site visits. At Sun Life I own a portfolio, I'm measured on SLA turnaround, and I cut it from 72 hours to 24-48 by fixing the workflow. To close the gap, I've been studying how a charging site is laid out, with stalls, posts and power cabinets, and the main metrics like utilization, time to resolution and repeat tickets. In my first 90 days I'd visit every site in my submarket, shadow the service team, and learn the systems before I change anything.",
+    "lookFor": [
+      "Owns the gap honestly without being defensive",
+      "Reframes around the transferable core of the role",
+      "A concrete plan to ramp up fast"
+    ]
+  },
+  {
+    "id": "q04",
+    "type": "behavioral",
+    "question": "Tell me about a time you improved a process that was hurting your turnaround time.",
+    "competencies": ["siteIssues", "dataAnalysis", "interview"],
+    "strongAnswer": "At Sun Life, our pricing and reporting workflow for group insurance quotes ran about 72 hours, and brokers felt it. I mapped the steps and found most of the time went to manual data pulls and reformatting reports, not to actual underwriting judgment. I automated the repeatable parts of the pricing and reporting workflow so the inputs were standardized and the reports built themselves, and I kept human review where judgment mattered. Turnaround dropped from 72 hours to 24-48 hours. The lesson I'd bring here: time to resolution is usually lost in handoffs and waiting, not in the fix itself. On a charging site, I'd look at where a ticket sits, between intake, dispatch, vendor confirmation and close-out, and remove those waits first, before asking vendors to work faster.",
+    "lookFor": [
+      "Clear before and after metric",
+      "Diagnosed where time was really lost",
+      "Translates the lesson to site-issue resolution"
+    ]
+  },
+  {
+    "id": "q05",
+    "type": "behavioral",
+    "question": "Tell me about a time you managed a large number of external partners at once.",
+    "competencies": ["stakeholderComms", "vendorMgmt"],
+    "strongAnswer": "At Sun Life I'm the point of contact for 15+ external broker partners across a 30+ account portfolio. Each broker has different clients, deadlines and communication styles, so I rely on structure: I keep a single tracker of open requests with an owner and due date, I confirm timelines in writing at the start of each request, and I follow up before a deadline slips rather than after. At Samuels it was vendors instead of brokers: 150+ vendor agreements across 20+ properties during the RFP and renewal cycle. I built a contract and renewal tracker so every agreement had a status, an expiry date and a next action. The common thread is clear direction, timelines and deliverables, plus proactive follow-up, which is exactly how I'd run vendors, hosts and internal teams in a submarket.",
+    "lookFor": [
+      "A system, not heroics",
+      "Proactive follow-up habits",
+      "Scale: many partners handled in parallel"
+    ]
+  },
+  {
+    "id": "q06",
+    "type": "behavioral",
+    "question": "Tell me about a time a partner or client escalated to you because they were unhappy.",
+    "competencies": ["stakeholderComms", "hostRelations", "interview"],
+    "strongAnswer": "At Sun Life, a broker escalated because a renewal quote for one of their clients was later than they expected and their client was pressing them. [edit: add your details] I called them the same day instead of replying by email, listened first, and acknowledged the delay without making excuses. Then I gave them a specific date and time for the quote and told them what I needed from them to hit it. I kept them updated before they had to ask, and delivered on the date I committed. Afterward I looked at why it had happened and fed that into the workflow improvements that cut our turnaround from 72 hours to 24-48. With a site host, I'd use the same approach: call fast, own the problem, commit to a date, over-communicate, and fix the root cause so it doesn't repeat.",
+    "lookFor": [
+      "Speed and ownership of the first response",
+      "Specific commitments, kept",
+      "Root-cause follow-through so it doesn't recur"
+    ]
+  },
+  {
+    "id": "q07",
+    "type": "behavioral",
+    "question": "Tell me about a time you used data to spot a trend and act on it.",
+    "competencies": ["dataAnalysis", "interview"],
+    "strongAnswer": "At Sun Life I run trend analysis on census and claims data for the accounts I own. Rather than reviewing each account in isolation, I compare changes over time, such as shifts in census composition or in claims experience, so I can see which accounts need attention before renewal and raise it with the broker early. [edit: add a specific example] The habit I'd bring here is the same: don't just close tickets one at a time. I'd group site tickets by category, site and time of day, run a Pareto to find the few causes behind most of the volume, and check for repeats. If two sites drive most of the lighting tickets, that's a preventive maintenance campaign, not twenty separate repairs. Then I'd measure the ticket rate before and after so I know it worked.",
+    "lookFor": [
+      "Moves from individual cases to patterns",
+      "Data leads to an action, not just a report",
+      "Measures the result"
+    ]
+  },
+  {
+    "id": "q08",
+    "type": "behavioral",
+    "question": "Tell me about something you owned end to end.",
+    "competencies": ["propertyMgmt", "hostRelations", "interview"],
+    "strongAnswer": "My Sun Life portfolio: 30+ group insurance accounts across Houston, Austin and San Antonio, about $18M in annualized premium. Owning it means I'm accountable for turnaround, accuracy and the relationships, with 15+ brokers, across the whole year, not just one transaction. Keeping accounts in the book over time is the job, so I watch trends in census and claims data and get ahead of renewal issues. At Samuels I owned the vendor renewal cycle across 20+ properties: I ran the RFPs, executed the agreements and built the tracker that kept every renewal date visible. In this role, owning a submarket means the same thing: I'm accountable for every site's experience and every host relationship, I keep the data clean, and I don't wait for a ticket to tell me something is wrong.",
+    "lookFor": [
+      "Genuine accountability over time, not a one-off task",
+      "Retention and renewal mindset",
+      "Proactive, not ticket-driven"
+    ]
+  },
+  {
+    "id": "q09",
+    "type": "behavioral",
+    "question": "Tell me about a time you reviewed invoices or billing for accuracy.",
+    "competencies": ["financials", "vendorMgmt"],
+    "strongAnswer": "At Samuels I reviewed 120+ legal invoices in TimeSolv. I checked each one against the engagement terms: were the rates the agreed rates, did the time entries match the work, were there duplicates or charges outside scope. When something didn't line up, I flagged it with the specific line item and the reason, so it could be resolved quickly rather than going back and forth. [edit: add an example of an error you caught, if you have one] Here, invoice approval is part of the job, and I'd use a three-way match: the purchase order, proof the work was done such as photos or a completion report, and the invoice. Common errors I'd watch for are duplicate charges, wrong rates, work not done, and invoices with no PO.",
+    "lookFor": [
+      "Systematic checking against an agreement",
+      "Knows three-way match and common billing errors",
+      "Resolves discrepancies cleanly"
+    ]
+  },
+  {
+    "id": "q10",
+    "type": "behavioral",
+    "question": "Tell me about a time you had many deadlines competing at once. How did you prioritize?",
+    "competencies": ["vendorMgmt", "stakeholderComms"],
+    "strongAnswer": "During the annual renewal cycle at Samuels, I was handling RFPs and renewals for fire safety, HVAC, maintenance and cleaning vendors across 20+ properties, and the deadlines overlapped. I built a contract and renewal tracker with each agreement's expiry date, status and next step, and I sorted the work by two things: how soon it expired, and the risk if it lapsed. A fire safety inspection contract lapsing is a compliance and safety issue, so it went ahead of a lower-risk service. I'd prioritize site issues the same way: safety and access first, then anything blocking charging or arrival, then experience issues, then cosmetic. And I'd make the priority visible to the team so nobody is guessing.",
+    "lookFor": [
+      "A clear prioritization rule (urgency times risk)",
+      "Safety and compliance first",
+      "Makes priorities visible to others"
+    ]
+  },
+  {
+    "id": "q11",
+    "type": "behavioral",
+    "question": "Tell me about a mistake you made and what you changed afterward.",
+    "competencies": ["interview", "stakeholderComms"],
+    "strongAnswer": "[edit: confirm or swap in your own example] Early at Samuels, I was tracking renewal dates through email threads and individual files. With 20+ properties and many vendor categories, that wasn't reliable, and I realized I'd be relying on memory to catch expirations. Rather than wait for something to slip, I built a contract and renewal tracker that listed every agreement, its expiry date, its status and the next action. From then on, nothing depended on someone remembering. What I took from it: if a process depends on memory, it will eventually fail at scale. In a submarket with many sites, hosts and vendors, I'd set up the tracking first, so tickets, renewals and follow-ups all have an owner and a date.",
+    "lookFor": [
+      "Takes real ownership, no blaming",
+      "A specific change made afterward",
+      "Lesson that applies to this role"
+    ]
+  },
+  {
+    "id": "q12",
+    "type": "behavioral",
+    "question": "Tell me about a time you had to influence people you had no authority over.",
+    "competencies": ["stakeholderComms", "vendorMgmt"],
+    "strongAnswer": "Most of my work is influence without authority. At Sun Life, the 15+ brokers I work with don't report to me, and neither do the internal teams I need for pricing and reporting. What works for me is making it easy to say yes: I come with the data, a clear ask, a deadline and what's in it for them. When I automated our pricing and reporting workflow, I needed others to change how they submitted inputs; I showed them the time it would save and kept human review where they wanted it. Turnaround went from 72 hours to 24-48. Here, energy service, deployment, engineering, hosts and vendors all have their own priorities, so I'd use the same approach: specific asks, data, clear timelines and follow-up.",
+    "lookFor": [
+      "Uses data and clear asks to persuade",
+      "Considers the other party's incentives",
+      "Follow-up that keeps commitments alive"
+    ]
+  },
+  {
+    "id": "q13",
+    "type": "behavioral",
+    "question": "The role strongly prefers Spanish. How would you use it, and can you give me a quick example in Spanish?",
+    "competencies": ["spanish", "stakeholderComms"],
+    "strongAnswer": "I'm fluent in Spanish, and I'd use it most with vendor crews and some site hosts, where a clear, respectful conversation in someone's first language avoids mistakes and builds trust. For example, briefing a crew lead on a lighting repair: \"Buenos días. Hoy necesitamos revisar las luces del estacionamiento, especialmente en los cajones del fondo. Por favor, tomen fotos antes y después del trabajo y mándenmelas al terminar. Si encuentran algún problema de seguridad, me llaman de inmediato.\" That covers the scope, the proof of work I need for invoice approval, and the safety escalation. I'd also make sure written work orders are bilingual when that helps the crew, and I'd keep an English summary for the ticket record.",
+    "lookFor": [
+      "Natural, practical Spanish, not textbook",
+      "Covers scope, proof of work and safety",
+      "Knows where Spanish matters in the job"
+    ]
+  },
+  {
+    "id": "q14",
+    "type": "behavioral",
+    "question": "Tell me about a time you had to learn a new domain quickly.",
+    "competencies": ["interview", "propertyMgmt"],
+    "strongAnswer": "At Samuels I came in as a legal operations intern at a commercial real estate developer, and I had to learn building services fast: what a fire safety inspection contract covers, how HVAC and maintenance scopes differ, what cleaning contracts specify. I learned by doing: reading existing agreements, asking the property management team questions, and going on site visits to see what the contracts actually covered on the ground. Within the summer I ran the RFPs and renewals across 20+ properties and executed 150+ agreements. I'd ramp here the same way: learn the site basics like stalls, posts and power cabinets, walk every site in my submarket early, shadow the service team, and read past tickets to learn what actually goes wrong.",
+    "lookFor": [
+      "A repeatable learning method",
+      "Goes to the field, not just documents",
+      "Fast time to real contribution"
+    ]
+  },
+  {
+    "id": "q15",
+    "type": "situational",
+    "question": "A viral post shows a dark charging site at 11 pm. Walk me through your first two hours.",
+    "competencies": ["siteIssues", "stakeholderComms", "customerExperience"],
+    "strongAnswer": "First 15 minutes: confirm and assess safety. I'd verify the site and time, check recent tickets for that site, and contact the host's on-site or security contact to confirm whether lights are out now. A dark lot at night is a safety issue, so it's top priority. By 30 minutes: get light back. I'd dispatch the lighting or electrical vendor as an emergency call, and ask the host whether they can do anything right away, like turn on their own lot lights or check a photocell or timer. By 60 minutes: communicate. I'd brief my manager and whoever handles social and customer communications, with facts only: what's out, what's dispatched, ETA. I wouldn't post publicly myself unless that's my role. By 2 hours: plan the root cause. Is it one fixture, a breaker, a photocell, or a pattern? I'd check repeat tickets, and if it's recurring, I'd open a follow-up for a permanent fix and a check-back after dark.",
+    "lookFor": [
+      "Safety first, then restore, then communicate",
+      "Uses the host as an immediate resource",
+      "Moves to root cause and prevention, not just the fix"
+    ]
+  },
+  {
+    "id": "q16",
+    "type": "situational",
+    "question": "Drivers report the app says a hotel garage site is open 24/7, but the gate locks at 11 pm. What do you do?",
+    "competencies": ["customerExperience", "hostRelations", "siteIssues"],
+    "strongAnswer": "Drivers are being sent to a site they can't get into, so this is a customer-experience emergency. First, I'd confirm the real hours with the host and with a check at the site after 11 pm. Then I'd fix the information fast: I'd submit a data correction or bug escalation through whatever process the team uses so the app and trip routing show accurate hours, with evidence such as the host's confirmation and a photo of posted hours. In parallel, I'd talk with the host about options: could guests and drivers get gate access after 11, a call box, or a code? If access can be extended, great; if not, the listing must reflect the real hours. Finally, I'd ask why it happened. If the site-opening validation missed it, I'd add 'verify gate hours on site after dark' to the checklist so it doesn't repeat at the next garage site.",
+    "lookFor": [
+      "Fixes the customer-facing data quickly with evidence",
+      "Works with the host on access, not just the listing",
+      "Closes the validation gap that caused it"
+    ]
+  },
+  {
+    "id": "q17",
+    "type": "situational",
+    "question": "A vendor no-shows for a repair you promised the host would be done today. The host is angry. What now?",
+    "competencies": ["vendorMgmt", "hostRelations", "stakeholderComms"],
+    "strongAnswer": "I'd call the host first, before they call me. I'd own it: we committed to today, and we missed it. Then I'd give them a new, realistic time. To get that time, I'd reach the vendor immediately to find out what happened and get a firm arrival window. If they can't commit, I'd dispatch a backup vendor if one is available. Once the repair is done, I'd confirm with photos and tell the host personally. After that, I'd deal with the vendor: document the miss, check it against the SLA in their agreement, and track it in their performance record. One miss is a conversation; a pattern affects renewal. I'd also look at my own process: did I confirm the appointment the day before? If not, I'd add that step.",
+    "lookFor": [
+      "Proactive, accountable host communication",
+      "Backup plan to still get the work done",
+      "Holds the vendor accountable using the SLA and data"
+    ]
+  },
+  {
+    "id": "q18",
+    "type": "situational",
+    "question": "A host tells you they're thinking about not renewing when their agreement ends in four months. How do you respond?",
+    "competencies": ["hostRelations", "propertyMgmt"],
+    "strongAnswer": "Four months is enough time if I move now. I'd set up an in-person meeting at the site, and my goal would be to listen. Why are they considering leaving: operational issues like cleanliness or damage, a cost or revenue question, space they want back, or not feeling heard? Before the meeting, I'd pull the site's ticket history, open issues and how fast we resolved them, so I know our side honestly. Then I'd show them a concrete plan for their top concerns with dates, and fix a quick win right away to rebuild trust. I'd also bring the value story: the drivers we bring to their property. If they want something like parking validation or an amenity upgrade, I'd evaluate it against the value at risk if the site leaves, and I'd involve my manager early on any commercial terms. And I'd schedule regular check-ins so we're not only talking at renewal.",
+    "lookFor": [
+      "Listens to diagnose the real reason",
+      "Comes prepared with the site's data",
+      "Weighs concessions against value at risk"
+    ]
+  },
+  {
+    "id": "q19",
+    "type": "situational",
+    "question": "Three tickets come in at once: a damaged bollard leaning into a stall, an overflowing trash can, and a wrong amenity listing in the app. How do you sequence them?",
+    "competencies": ["siteIssues", "customerExperience"],
+    "strongAnswer": "Safety first, so the bollard is number one. A damaged bollard can mean a hazard to people and equipment. I'd ask the host to cone or tape off the stall if possible, and dispatch the repair vendor as urgent. Second, the wrong amenity listing, because it affects every driver who plans around that site until it's fixed, and the fix is usually quick: I'd submit the data correction with evidence. Third, the trash, which I'd route to the host or cleaning vendor for same-day service. It's real, but it's lower impact and the responsible party is usually clear. Then I'd look for patterns: if trash overflows every weekend, the service frequency is wrong, and that's a schedule change, not a ticket.",
+    "lookFor": [
+      "Explicit prioritization logic: safety, scale of impact, effort",
+      "Interim containment for the safety issue",
+      "Spots the repeat-ticket pattern"
+    ]
+  },
+  {
+    "id": "q20",
+    "type": "situational",
+    "question": "A vendor invoice comes in 30% above the purchase order. What do you do?",
+    "competencies": ["financials", "vendorMgmt"],
+    "strongAnswer": "I wouldn't approve it as submitted. I'd compare it line by line against the PO and the agreement. Is the difference from a higher rate, extra hours, extra materials, or added work? Then I'd check proof of work, such as photos or a completion report, and ask: was there an approved change order? If the extra work was real, necessary and approved, the fix is a PO revision through the proper approval, and then I'd approve. If it wasn't approved, I'd go back to the vendor with the specific lines in question and ask them to rebill at the PO amount or provide justification. Either way, I'd note why it happened. If vendors keep finding extra scope, maybe our scopes of work are too vague, and I'd tighten them.",
+    "lookFor": [
+      "Doesn't approve without reconciling",
+      "Knows the PO, proof of work and change-order path",
+      "Fixes the upstream cause: vague scopes"
+    ]
+  },
+  {
+    "id": "q21",
+    "type": "situational",
+    "question": "Halfway through the quarter, you're tracking 15% over your maintenance budget. What do you do?",
+    "competencies": ["financials", "dataAnalysis"],
+    "strongAnswer": "First, understand why. I'd break spend down by category, site and vendor and compare it to plan. Is it one large unplanned repair, a rate problem, or volume? Usually a few items drive most of the overrun. Then I'd act on each driver: audit recent invoices for errors, renegotiate or rebid where rates are off, and look for repeat repairs that a preventive fix would stop. I wouldn't cut safety or access work to hit the number. I'd tell my manager early, with a forecast for the quarter and options: what I can bring back down, and what needs an exception with a clear justification, such as payback on a fix that reduces future tickets. Surprises at quarter end are worse than an early, honest forecast.",
+    "lookFor": [
+      "Diagnoses the drivers before cutting",
+      "Protects safety and access work",
+      "Raises it early with a forecast and options"
+    ]
+  },
+  {
+    "id": "q22",
+    "type": "situational",
+    "question": "A new site goes live next week. What do you validate before and right after opening?",
+    "competencies": ["customerExperience", "siteIssues", "propertyMgmt"],
+    "strongAnswer": "I'd validate that what the driver sees in the app matches what they find on site. Before opening: the site's name, address and pin location; the hours, including any gate or garage hours; the listed amenities and restroom access; and the arrival instructions: which entrance, which level, any access code. On site, I'd check wayfinding signage from the street, lighting after dark, ADA access, cleanliness, and that the host's staff know the site exists and who to call. Right after opening, I'd do an early visit or call, watch the first tickets and feedback closely, and fix any data mismatch through the team's escalation process with evidence. I'd keep a written checklist so every opening is validated the same way, and add to it whenever we find a new gap.",
+    "lookFor": [
+      "App data matches the physical site",
+      "Arrival experience: entrances, signs, lighting, access",
+      "A repeatable checklist that improves over time"
+    ]
+  },
+  {
+    "id": "q23",
+    "type": "situational",
+    "question": "You and the energy service team disagree on who owns a recurring issue at a site. How do you resolve it?",
+    "competencies": ["stakeholderComms", "siteIssues"],
+    "strongAnswer": "I'd start by solving the customer problem, then the ownership question. While we sort out ownership, someone has to take the next step, and I'd rather it be me than let the ticket sit. Then I'd sit down with my counterpart with the facts: the ticket history, what's been tried, and what the issue actually is. Often the disagreement comes from a fuzzy line between charging and non-charging scope. I'd propose a clear rule for this type of issue, something like a simple RACI: who triages, who fixes, who confirms, who updates the host. If we can't agree, I'd take it to our managers together, with the options laid out, not as a complaint. Then I'd document the agreement so the next ticket like it routes correctly.",
+    "lookFor": [
+      "Customer comes first while ownership is resolved",
+      "Facts and a proposed rule, not blame",
+      "Documents the decision so it scales"
+    ]
+  },
+  {
+    "id": "q24",
+    "type": "situational",
+    "question": "One site keeps getting trash and cleanliness tickets, about one a week. What do you do?",
+    "competencies": ["siteIssues", "dataAnalysis", "propertyMgmt"],
+    "strongAnswer": "One a week is a pattern, so I'd stop treating it as separate tickets. I'd pull the history: which days and times, which areas, and who's responsible for cleaning, the host or a vendor. Then I'd run a quick 5 whys. Is the trash can too small, is pickup on the wrong day, is a nearby business or event creating overflow, or is the vendor not showing up? I'd visit at the peak time to see it myself. The fix depends on the cause: change the service frequency, add or move a bin, adjust the vendor's scope, or talk with the host about their staff. Then I'd measure it: if tickets drop from about one a week to near zero over the next month, it worked. If not, I'd go back to the root cause.",
+    "lookFor": [
+      "Treats repeats as a root-cause problem",
+      "Goes to see it at the peak time",
+      "Measures before and after"
+    ]
+  },
+  {
+    "id": "q25",
+    "type": "situational",
+    "question": "A vendor crew lead on site speaks mostly Spanish and is unclear on the scope. Explain the job to them in Spanish.",
+    "competencies": ["spanish", "vendorMgmt", "stakeholderComms"],
+    "strongAnswer": "I'd keep it simple and confirm understanding: \"Buenas tardes, soy Jason, el encargado de este sitio. Hoy el trabajo es reparar el letrero de la entrada y reemplazar las dos lámparas fundidas en la parte de atrás del estacionamiento. No toquen los cargadores ni los gabinetes eléctricos; eso no está incluido. Por favor, tomen fotos antes y después y mándenmelas cuando terminen, porque las necesito para aprobar la factura. Si ven algo peligroso, como un bolardo dañado o cables expuestos, me llaman enseguida. ¿Alguna pregunta? ¿Me pueden repetir el plan para confirmar?\" In English, that covers the scope, what's out of scope, proof of work for the invoice, the safety escalation, and a read-back to confirm. I'd follow up with the same scope in writing.",
+    "lookFor": [
+      "Clear scope and out-of-scope in natural Spanish",
+      "Proof-of-work and safety instructions",
+      "Confirms understanding with a read-back"
+    ]
+  },
+  {
+    "id": "q26",
+    "type": "situational",
+    "question": "A car hit a bollard at a site overnight. It's bent and the stall next to it is partly blocked. What are your steps?",
+    "competencies": ["siteIssues", "propertyMgmt", "vendorMgmt"],
+    "strongAnswer": "First, safety and containment. I'd get the host or a local contact to cone or tape off the affected area, and check with the right internal team whether any equipment was hit, since a damaged post or cabinet isn't something I'd assess myself. Second, document it: photos, time, any host security footage or incident report, and whether we know who hit it, since that may matter for cost recovery. Third, dispatch the repair vendor with a clear scope and timeline. Fourth, update the site status so drivers aren't sent to a blocked stall, if that's in our process. Afterward, I'd check whether this location gets hit repeatedly. If so, it might need better wheel stops, more visible paint, or a reflective sleeve, which is cheaper than repeat repairs.",
+    "lookFor": [
+      "Safety containment before repair",
+      "Documentation for incident and cost recovery",
+      "Prevention if it's a repeat location"
+    ]
+  },
+  {
+    "id": "q27",
+    "type": "technical",
+    "question": "Your market had 127 tickets last quarter and 75 were resolved within SLA. What's your SLA rate, and how would you get it to 90%?",
+    "competencies": ["dataAnalysis", "siteIssues"],
+    "strongAnswer": "SLA rate is tickets resolved within SLA divided by total tickets: 75 / 127 is about 59%. To reach 90%, I'd need about 115 of 127 within SLA, so I'd need to save around 40 more tickets. I'd find where the misses are concentrated. I'd break the 52 misses down by category, site and vendor, and by stage: waiting on triage, on dispatch, on the vendor, or on confirmation. Usually a few causes drive most of the misses, like one vendor with no SLA in their contract, or one category with no clear owner. Then I'd fix those: put SLAs into vendor agreements, set dispatch rules so tickets route on day one, and remove repeat tickets at the source with preventive work. I'd track the SLA rate weekly so I can see it move. (Numbers here are practice data.)",
+    "lookFor": [
+      "Correct math: about 59%, about 115 needed for 90%",
+      "Breaks misses down by stage, vendor and category",
+      "Fixes the few drivers rather than pushing everyone harder"
+    ]
+  },
+  {
+    "id": "q28",
+    "type": "technical",
+    "question": "How would you use a Pareto analysis on your ticket data? Walk me through it.",
+    "competencies": ["dataAnalysis"],
+    "strongAnswer": "I'd group tickets by category, such as lighting, access and gates, app information, amenities, cleanliness, signage and damage, and count each. I'd sort from largest to smallest and calculate the cumulative percentage. Typically a few categories account for most of the volume, often around 80%. Then I'd do a second cut within the top categories, by site, to see whether it's market-wide or concentrated. If lighting is the top category and two sites drive most of it, that's a clear target for a capital fix like an LED upgrade. I'd also weight by impact, not just count: a few gate-lockout tickets may hurt drivers more than many trash tickets. The output I'd want is a short list: the top two or three problems, where they are, and the fix for each.",
+    "lookFor": [
+      "Correct method: sort, cumulative percentage, focus on the vital few",
+      "Second-level cut by site",
+      "Considers impact, not just count"
+    ]
+  },
+  {
+    "id": "q29",
+    "type": "technical",
+    "question": "What is a three-way match, and what errors does it catch?",
+    "competencies": ["financials"],
+    "strongAnswer": "A three-way match checks three documents before paying: the purchase order, which says what we agreed to buy and at what price; the receiving record, which for services means proof the work was done, like a completion report, photos or a sign-off; and the invoice. Quantities, rates and totals should match across all three. It catches the common errors: billing for work that wasn't done, wrong rates compared to the agreement, extra quantities or hours, duplicate invoices for the same job, and invoices with no PO behind them. At Samuels I reviewed 120+ legal invoices in TimeSolv against engagement terms, which is the same discipline. If something doesn't match, I'd hold the invoice and resolve the specific line with the vendor, rather than rejecting the whole thing without explanation.",
+    "lookFor": [
+      "Names PO, proof of receipt or work, and invoice",
+      "Lists specific error types",
+      "Handles mismatches line by line"
+    ]
+  },
+  {
+    "id": "q30",
+    "type": "technical",
+    "question": "An LED retrofit costs $6,000 per site and cuts about 80% of lighting tickets. How would you decide whether it's worth it?",
+    "competencies": ["financials", "dataAnalysis"],
+    "strongAnswer": "I'd calculate the payback period: upfront cost divided by annual savings. Savings are the lighting tickets avoided times the cost per ticket, including the vendor callout and parts. For example, with illustrative numbers: if a site has 12 lighting tickets a year at $500 each, that's $6,000 a year; cutting 80% saves $4,800 a year, so payback is $6,000 / $4,800, about 1.25 years. Then I'd add what's harder to price: safety, customer ratings, host satisfaction, and fewer dark-lot posts. I'd rank sites by payback and do the shortest-payback sites first, especially older sites with frequent tickets. And I'd confirm results afterward by comparing lighting tickets before and after, so the next budget request has real evidence behind it.",
+    "lookFor": [
+      "Correct payback formula with clear assumptions",
+      "Includes non-financial benefits like safety and ratings",
+      "Prioritizes sites and measures results"
+    ]
+  },
+  {
+    "id": "q31",
+    "type": "technical",
+    "question": "You have six host agreements expiring in the next year. How do you prioritize your renewal work?",
+    "competencies": ["hostRelations", "financials", "dataAnalysis"],
+    "strongAnswer": "I'd score each site on three things. First, value at risk: monthly sessions times revenue per session times the months we'd lose if the site went away, or at least monthly revenue for comparison. For example, in practice data, 9,000 sessions a month at $14 is about $126,000 a month. Second, urgency: months to expiry, since the closest dates need action now. Third, renewal risk: host mood, open issues, rating, and whether there's a nearby alternative. A high-value site that expires soon with an unhappy host is first. A low-volume site with a nearby alternative and an unresponsive host may not justify much spend. Then I'd plan site visits for the top ones first, match amenity spend to what each host actually wants, and keep the budget for sites where it changes the outcome.",
+    "lookFor": [
+      "Value at risk using sessions and revenue per session",
+      "Combines value, urgency and risk",
+      "Spends where it changes the renewal outcome"
+    ]
+  },
+  {
+    "id": "q32",
+    "type": "technical",
+    "question": "How would you keep app and Trip Planner information accurate for the sites in your market?",
+    "competencies": ["customerExperience", "dataAnalysis"],
+    "strongAnswer": "I'd treat customer-facing site data like an asset I own. First, a baseline: audit each site's listing, including location pin, hours, access instructions and amenities, against what's actually on site, ideally during visits. Second, catch changes early: hosts change gate hours, renovate or close restrooms, so I'd ask hosts to tell me about changes and check in regularly. Third, use the signals: customer feedback and tickets like 'couldn't find the entrance' or 'gate locked' often point to wrong data. Fourth, escalate well: a clear bug or data report with the site, what the app shows, what's true, evidence like photos, and the customer impact, through whatever process the team uses. I don't know Tesla's internal tools yet [verify], so I'd learn the existing flag and escalation process first rather than invent one.",
+    "lookFor": [
+      "Proactive audit, not only reactive fixes",
+      "Uses tickets and feedback as data-quality signals",
+      "Writes clear, evidence-based escalations"
+    ]
+  },
+  {
+    "id": "q33",
+    "type": "technical",
+    "question": "How would you size and justify a preventive maintenance campaign?",
+    "competencies": ["dataAnalysis", "financials", "propertyMgmt"],
+    "strongAnswer": "Start with the pattern: which issue, at which sites, how often. Say tickets show worn signage or failing lights at a group of older sites. Sizing has three parts. Scope: how many sites and assets, based on the data and on inspection, since some sites without tickets may be close to failing. Cost: unit cost times assets, plus labor, from vendor quotes. Benefit: tickets avoided times cost per ticket, plus faster resolution and better ratings. That gives a payback period to compare against the budget. I'd pilot at a few sites first if the benefit is uncertain, compare their ticket rate before and after against similar sites without the fix, then roll out. And I'd schedule the work in batches by geography, so one vendor trip covers several sites.",
+    "lookFor": [
+      "Data-driven scope with field inspection",
+      "Cost, benefit and payback",
+      "Pilot, measure, then roll out efficiently"
+    ]
+  },
+  {
+    "id": "q34",
+    "type": "technical",
+    "question": "How do you compare three vendor bids when the cheapest one isn't obviously the best?",
+    "competencies": ["vendorMgmt", "financials"],
+    "strongAnswer": "I'd use a weighted scoring matrix, and I'd set the weights before I open the bids so price doesn't automatically win. For site services, I might weight price at 35%, response-time SLA at 25%, references and past performance at 15%, insurance and compliance at 10%, and capacity to cover the market at 15%, adjusted to what matters most for the service. I'd score each vendor 1 to 5 on each criterion, multiply by the weight and add them up. At Samuels I ran annual RFPs for fire safety, HVAC, maintenance and cleaning, and the cheapest bid wasn't always the right one: if a vendor can't respond fast or doesn't carry the right insurance, the savings disappear in missed SLAs and risk. I'd document the scoring so the decision is defensible.",
+    "lookFor": [
+      "Weights set before scoring",
+      "Includes SLA, insurance and capacity, not just price",
+      "Documents a defensible decision"
+    ]
+  },
+  {
+    "id": "q35",
+    "type": "technical",
+    "question": "What would you put in a weekly market report to your manager?",
+    "competencies": ["dataAnalysis", "stakeholderComms", "siteIssues"],
+    "strongAnswer": "One page, with the headline first. Top: SLA rate this week versus target, open tickets and the oldest open ticket, and any safety issues. Then trends: ticket volume by category versus last week, repeat tickets, and the top sites by tickets. Then money: spend to date versus budget, and anything over threshold awaiting approval. Then the host and vendor section: upcoming renewals, at-risk hosts, vendor performance against SLA. Then what I need: decisions, approvals or help from other teams, with dates. I'd keep the format the same every week so trends are easy to see, and I'd write it so my manager can read it in two minutes and know where the market stands and what needs their attention.",
+    "lookFor": [
+      "Headline first, short and consistent",
+      "Covers SLA, trends, money, hosts and vendors",
+      "Ends with clear asks"
+    ]
+  },
+  {
+    "id": "q36",
+    "type": "technical",
+    "question": "Explain how you'd use the 5 whys or a fishbone diagram on a recurring gate-access problem.",
+    "competencies": ["dataAnalysis", "siteIssues"],
+    "strongAnswer": "With 5 whys, I'd ask why repeatedly until I reach something fixable. Drivers can't get in. Why? The gate is closed. Why? The garage changed its hours. Why weren't we told? There's no process for the host to notify us of changes. Why? The agreement and our check-ins don't cover it. So the root fix is a notification process and a regular hours check, not just reopening the gate. A fishbone is useful when causes are less obvious: I'd sort possible causes into categories like people, process, equipment, information, environment and vendor, then check each against the data. For gate issues that could include a broken gate arm, a misprogrammed access system, staff not knowing drivers need access, or the app showing wrong hours. Then I'd fix the causes the evidence supports.",
+    "lookFor": [
+      "Reaches a process root cause, not a symptom",
+      "Knows when a fishbone helps",
+      "Tests causes against evidence"
+    ]
+  },
+  {
+    "id": "q37",
+    "type": "property",
+    "question": "What property management experience do you bring to this role?",
+    "competencies": ["propertyMgmt", "vendorMgmt", "interview"],
+    "strongAnswer": "My most direct experience is at Samuels & Associates, a Boston commercial real estate developer. I supported a 20+ property portfolio by running the annual RFPs and renewals for building-service vendors: fire safety inspections and equipment replacement, HVAC, maintenance and cleaning. I drafted and executed 150+ vendor agreements, built a contract and renewal tracker, and reviewed 120+ legal invoices in TimeSolv. I also joined the property management team on site visits, which showed me how contracts translate into what's actually happening at a property. I want to be honest that I haven't been the long-term on-site owner of a physical property; my long-term ownership experience is my Sun Life portfolio, where I keep 30+ accounts healthy year after year. This role combines both, and that's why it fits.",
+    "lookFor": [
+      "Specific building-service categories and scale",
+      "Honest about where experience is direct versus adjacent",
+      "Connects vendor work to on-site reality"
+    ]
+  },
+  {
+    "id": "q38",
+    "type": "property",
+    "question": "How do you keep a site host in the portfolio for the long term?",
+    "competencies": ["hostRelations", "propertyMgmt"],
+    "strongAnswer": "Retention is earned between renewals, not at them. First, run the site well: fast resolution of issues on their property, so we make their site look good rather than create problems for their staff. Second, show up: regular site visits and check-ins with the host contact, not only when something breaks. Third, show value: share what the site brings them, like drivers who visit their business, in terms they care about. Fourth, know what they want: more stalls, shade, parking validation, restroom arrangements, and track it so the renewal conversation starts from their priorities. Fifth, track renewal dates early and start conversations months ahead. It's the same thing I do at Sun Life with a 30+ account portfolio: the accounts that stay are the ones where problems are fixed fast and the relationship is active all year.",
+    "lookFor": [
+      "Retention as a year-round practice",
+      "Fast resolution and visible value to the host",
+      "Early renewal tracking and knowing host priorities"
+    ]
+  },
+  {
+    "id": "q39",
+    "type": "property",
+    "question": "Walk me through how you'd prepare for and run a host renewal conversation.",
+    "competencies": ["hostRelations", "financials", "stakeholderComms"],
+    "strongAnswer": "Preparation is most of it. I'd start several months ahead and pull together the site's data: sessions, ratings, ticket history and resolution times, plus anything we owe them. I'd estimate the value at risk if the site left and the cost of alternatives nearby, so I know what a concession is worth. Then I'd talk with the host before any formal renewal, ideally on site, to learn what's changed for them and what they want. In the conversation, I'd lead with what's working, acknowledge what hasn't and how we fixed it, and then discuss their asks. I'd keep commercial terms within whatever authority I have, involve my manager and legal or real estate partners as needed [verify], and follow up in writing with dates. After renewal, I'd deliver on every commitment, because that's what the next renewal is built on.",
+    "lookFor": [
+      "Starts early with data and value at risk",
+      "Listens for the host's priorities",
+      "Knows the limits of their authority and follows through"
+    ]
+  },
+  {
+    "id": "q40",
+    "type": "property",
+    "question": "A travel center host is open to splitting the cost of a $30,000 shade canopy. How do you approach it?",
+    "competencies": ["hostRelations", "financials", "propertyMgmt"],
+    "strongAnswer": "I'd see it as a good sign: a host who wants to co-invest is planning to stay. I'd build the case first. What problem does shade solve? Driver comfort, ratings and dwell time at a high-volume site. What does it cost us under different splits, say 50/50 versus 60/40? And how does that compare to the value at risk at renewal? Then I'd work through the practical questions with the host: who owns and maintains the canopy, who insures it, what happens if the agreement ends, and whether permits or engineering review are needed [verify]. Ideally, the cost share is tied to a renewal, so our investment is protected by a longer term. I'd get my manager's approval on the terms before committing, and I'd document everything in writing.",
+    "lookFor": [
+      "Ties the cost share to renewal or term length",
+      "Thinks through ownership, maintenance and insurance",
+      "Gets approval and documents terms"
+    ]
+  },
+  {
+    "id": "q41",
+    "type": "property",
+    "question": "Walk me through how you'd run a vendor RFP for site services in a new market.",
+    "competencies": ["vendorMgmt", "propertyMgmt"],
+    "strongAnswer": "I ran annual RFPs at Samuels for fire safety, HVAC, maintenance and cleaning across 20+ properties, so I'd follow the same steps. One: write a clear scope of work, including sites, services, frequency, response-time SLAs, proof-of-work requirements and reporting. Vague scopes cause change orders later. Two: build a vendor list from referrals, current vendors and local providers, and confirm they can cover the geography. Three: issue the RFP with a deadline and a standard pricing format so bids compare cleanly. Four: score bids on a weighted matrix of price, SLA, references, insurance and capacity, with weights set beforehand. Five: check references and the certificate of insurance. Six: negotiate, contract and set up a performance tracker. Then review performance quarterly, so the renewal decision is based on data.",
+    "lookFor": [
+      "Clear scope with SLAs and proof of work",
+      "Comparable bids and weighted scoring",
+      "Ongoing performance tracking feeding renewal"
+    ]
+  },
+  {
+    "id": "q42",
+    "type": "property",
+    "question": "How would you design a preventive maintenance program for a site with lounges, restrooms and other amenities?",
+    "competencies": ["propertyMgmt", "vendorMgmt", "dataAnalysis"],
+    "strongAnswer": "I'd start with an asset list for each site: lighting, signage, restrooms, lounge furniture and fixtures, HVAC if there's an enclosed lounge, trash, landscaping, shade structures, bollards and paint. For each asset, I'd set an inspection or service frequency: daily or more for restroom cleaning at busy sites, monthly for lighting checks, seasonal for HVAC or landscaping, and annual for things like fire safety equipment where required [verify]. I'd assign each task to an owner, either a vendor under contract or the host where the agreement says so, with a checklist and photo proof. Then I'd use ticket data to adjust: if an asset keeps failing between inspections, increase the frequency; if it never does, reduce it. Over time, the goal is fewer reactive tickets and lower cost per site.",
+    "lookFor": [
+      "Asset inventory with frequencies by asset type",
+      "Clear owner for each task, host or vendor",
+      "Uses data to tune the schedule"
+    ]
+  },
+  {
+    "id": "q43",
+    "type": "property",
+    "question": "What do you look at on a site visit, and how do you turn findings into action?",
+    "competencies": ["propertyMgmt", "siteIssues", "customerExperience"],
+    "strongAnswer": "I walk it as a driver would, from the street to the stall and back. Arrival: can I find the entrance, is signage clear, do posted hours match the app? Safety and lighting: are all lights working, is it well lit after dark, any damaged bollards, trip hazards or exposed wiring? Access: gates, ADA stalls and access aisles, curb ramps. Amenities: restrooms open and clean, lounge and seating condition, shade, trash. Cleanliness and damage overall. Then the host: a quick conversation about what's working and what they need. I document each finding with a photo, location, severity and owner, then turn it into tickets with due dates and send the host a short summary. At Samuels I joined property management site visits, and the follow-up list is what made them worth doing.",
+    "lookFor": [
+      "Walks the customer journey",
+      "Covers safety, access, amenities and data accuracy",
+      "Photo documentation that becomes owned actions"
+    ]
+  },
+  {
+    "id": "q44",
+    "type": "property",
+    "question": "What is a certificate of insurance, and why does it matter for vendors working at your sites?",
+    "competencies": ["vendorMgmt", "propertyMgmt"],
+    "strongAnswer": "A certificate of insurance, or COI, is a document from the vendor's insurer showing they carry the required coverage, typically general liability, workers' compensation and auto, with limits and expiry dates. It matters because if a vendor's crew causes damage or someone is injured on site, we want their insurance to respond, not ours or the host's. Often the agreement requires the company, and sometimes the host, to be named as additional insured [verify for specific requirements]. In practice, I'd collect the COI before any work starts, check the coverage types, limits and dates against the contract, and track expiry dates so no vendor works on an expired certificate. When I ran vendor RFPs and agreements at Samuels, insurance requirements were part of every contract, and I'd use the same tracker approach here.",
+    "lookFor": [
+      "Knows what a COI shows: coverage types, limits, dates",
+      "Explains the risk transfer purpose",
+      "Tracks expirations proactively"
+    ]
+  },
+  {
+    "id": "q45",
+    "type": "property",
+    "question": "A host wants amenity upgrades and you have a limited budget. How do you decide which upgrades to fund?",
+    "competencies": ["propertyMgmt", "financials", "hostRelations"],
+    "strongAnswer": "I'd rank upgrades by impact per dollar, across the whole portfolio, not one request at a time. For each option, I'd ask: what driver problem does it solve, how many drivers does it reach, what does it do for renewal risk, and what does it cost? Safety items like lighting come first because they're risk, not just comfort. Then I'd look for low-cost wins: a restroom access agreement or better signage can matter a lot to drivers at little or no cost. Big items like shade canopies go to high-volume sites, ideally with host cost sharing tied to renewal. I'd also check ratings and feedback to see what drivers actually complain about. Then I'd go back to the host with what I can fund now, what could be phased in, and why.",
+    "lookFor": [
+      "Impact per dollar and portfolio view",
+      "Safety first, then low-cost high-impact wins",
+      "Clear, honest answer back to the host"
+    ]
+  },
+  {
+    "id": "q46",
+    "type": "property",
+    "question": "As sites add more amenities like lounges, restrooms and food, how would you manage that complexity across many sites?",
+    "competencies": ["propertyMgmt", "vendorMgmt", "stakeholderComms"],
+    "strongAnswer": "More amenities means more assets, more vendors and more ways the experience can break, so I'd standardize. First, a site profile for each location listing every amenity, who owns it under the agreement, the vendor, the service schedule and the SLA. Second, standard checklists for site visits and preventive maintenance by amenity type, so restrooms are inspected the same way everywhere. Third, fewer, better vendors with clear scopes and SLAs, covering several sites or categories where it makes sense. Fourth, clear roles with hosts, since restrooms and food are often run by the host, so we agree on standards and escalation paths. Fifth, data: tickets by amenity type, so I can see where problems concentrate. It's the same as Samuels, where a 20+ property portfolio worked because every vendor and renewal was tracked in one place.",
+    "lookFor": [
+      "Standardization: site profiles, checklists, schedules",
+      "Clear ownership split between host and vendor",
+      "Data by amenity type to find problems"
+    ]
+  },
+  {
+    "id": "q47",
+    "type": "property",
+    "question": "A cleaning vendor has missed its SLA repeatedly, and the contract is up for renewal. Renew, renegotiate or replace?",
+    "competencies": ["vendorMgmt", "financials"],
+    "strongAnswer": "It depends on the data and the alternatives. I'd pull their record: SLA rate over the contract, how many misses, whether it's getting better or worse, and the reasons. I'd also talk to them: is it a capacity issue, a scope issue on our side, or poor management? If they were good before and the problem has a clear fix, I'd renegotiate: tighter SLAs, credits for misses, and a review in 90 days. If it's a pattern without a credible fix, I'd replace them, but I'd line up the replacement first through an RFP or a qualified backup so service doesn't lapse. Renewing unchanged isn't an option with a weak record. At Samuels I managed annual renewals across several service categories, and having the tracker data made these decisions much easier.",
+    "lookFor": [
+      "Decision based on performance data and trend",
+      "Renegotiation with teeth: SLAs, credits, review date",
+      "Avoids a service gap when replacing"
+    ]
+  },
+  {
+    "id": "q48",
+    "type": "property",
+    "question": "What's the difference between a license agreement and a lease for a charging site, and why would it matter to you?",
+    "competencies": ["hostRelations", "propertyMgmt"],
+    "strongAnswer": "At a general level, a lease grants the tenant an interest in the property, usually exclusive possession of a defined space for a term, with more formal rights. A license grants permission to use the space for a specific purpose, and is typically simpler and can be easier to end. Charging sites at host properties may use either structure, or something in between [verify how Tesla structures its host agreements]. It matters to me because the agreement defines who does what: who maintains the lighting and restrooms, who pays for repairs and utilities, whether there are cost-sharing obligations, access hours, the term and renewal options, and termination rights. Before I promise a host anything, I'd read the agreement and work with legal or real estate partners on anything I'm unsure of. That's what I did at Samuels, drafting and executing 150+ vendor agreements.",
+    "lookFor": [
+      "Basic, accurate distinction without overclaiming",
+      "Knows the agreement defines responsibilities and costs",
+      "Partners with legal and real estate on terms"
+    ]
+  },
+  {
+    "id": "q49",
+    "type": "property",
+    "question": "A host has stopped responding to your calls and emails, and their agreement expires in five months. What do you do?",
+    "competencies": ["hostRelations", "stakeholderComms"],
+    "strongAnswer": "First, figure out why. The contact may have left, changed roles, or the business may be changing hands. I'd try other channels: visit the site in person and ask for the manager, and look for other contacts at the business or its corporate or property management office. Meanwhile, I'd prepare for both outcomes. I'd assess the site's value: sessions, revenue and rating, and whether there are other sites nearby that could absorb drivers if it closed. If the site is valuable, I'd escalate the effort, possibly with my manager reaching their leadership. If it's low-volume with a nearby alternative, I'd still try to renew, but I'd plan for a smooth exit and make sure the data and customer communication are ready. Five months is enough time if I start now.",
+    "lookFor": [
+      "Multiple channels, including showing up in person",
+      "Plans for both renewal and exit",
+      "Effort matched to the site's value"
+    ]
+  },
+  {
+    "id": "q50",
+    "type": "property",
+    "question": "Drivers complain there's no restroom access after 10 pm at a hotel host site. How would you solve it?",
+    "competencies": ["hostRelations", "propertyMgmt", "customerExperience"],
+    "strongAnswer": "I'd start with the host's side, because they have real reasons: security, staffing, or keeping non-guests out of the lobby at night. I'd meet with the hotel manager and come with data: how many complaints, at what hours, and how many drivers charge there late. Then I'd look for options that address their concern: access to a lobby restroom with a front desk check-in, a keypad or code shared through the app, or access to one specific restroom near the entrance. A restroom access agreement may cost us little or nothing compared to other upgrades. If we agree, I'd document the arrangement, make sure the app and arrival instructions reflect it accurately, and check it on an after-hours visit. If not, the app must clearly show the restroom hours so drivers can plan.",
+    "lookFor": [
+      "Understands and addresses the host's concerns",
+      "Low-cost creative options",
+      "Updates customer-facing information either way"
+    ]
+  }
+]
