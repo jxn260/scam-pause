@@ -1,5 +1,5 @@
 import { lazy, Suspense, type ComponentType } from 'react';
-import { StoreProvider, useRoute } from './store';
+import { StoreProvider, useRoute, link } from './store';
 import Dashboard from './pages/Dashboard';
 import { LearnPage, ModulePage } from './pages/Learn';
 import LessonPage from './pages/Lesson';
@@ -21,6 +21,9 @@ const Flashcards = lazy(() => import('./pages/Flashcards'));
 const StudyPlan = lazy(() => import('./pages/StudyPlan'));
 const Spanish = lazy(() => import('./pages/Spanish'));
 const Settings = lazy(() => import('./pages/Settings'));
+const JobHome = lazy(() => import('./pages/job/JobHome'));
+const JobTask = lazy(() => import('./pages/job/JobTask'));
+const Coverage = lazy(() => import('./pages/Coverage'));
 
 type Match = { C: ComponentType<{ param?: string }>; param?: string };
 
@@ -48,6 +51,10 @@ function match(route: string): Match {
           portfolio: { C: PortfolioSim },
         } as Record<string, Match>
       )[b] ?? { C: PracticePage };
+    case 'job':
+      return b ? { C: JobTask, param: b } : { C: JobHome };
+    case 'coverage':
+      return { C: Coverage };
     case 'case':
       return b ? { C: CaseStudio, param: b } : { C: CaseList };
     case 'interview':
@@ -58,6 +65,7 @@ function match(route: string): Match {
       return { C: StudyPlan };
     case 'spanish':
       return { C: Spanish };
+    case 'data':
     case 'settings':
       return { C: Settings };
     case 'more':
@@ -70,25 +78,29 @@ function match(route: string): Match {
 const TABS = [
   { href: '/', label: 'Home', icon: '◎', match: (r: string) => r === '/' },
   { href: '/learn', label: 'Learn', icon: '📘', match: (r: string) => /^\/(learn|module|lesson)/.test(r) },
-  { href: '/practice', label: 'Practice', icon: '🎮', match: (r: string) => /^\/(practice|sim|case)/.test(r) },
+  { href: '/practice', label: 'Practice', icon: '🎮', match: (r: string) => /^\/(practice|sim|case|job)/.test(r) },
   { href: '/interview', label: 'Interview', icon: '🎤', match: (r: string) => r.startsWith('/interview') },
-  { href: '/more', label: 'More', icon: '☰', match: (r: string) => /^\/(more|flashcards|plan|spanish|settings)/.test(r) },
+  { href: '/more', label: 'More', icon: '☰', match: (r: string) => /^\/(more|flashcards|plan|spanish|settings|data|coverage|writing)/.test(r) },
 ];
 
 function Shell() {
   const route = useRoute();
   const { C, param } = match(route);
   return (
-    <div className="min-h-dvh bg-slate-50">
+    <div className="min-h-dvh bg-slate-50 lg:pl-56">
       <Suspense fallback={<div className="p-8 text-center text-slate-400">Loading…</div>}>
         <C key={route} param={param} />
       </Suspense>
-      <nav className="safe-bottom fixed inset-x-0 bottom-0 z-30 border-t border-slate-200 bg-white/95 backdrop-blur">
-        <div className="mx-auto flex max-w-xl">
+      <nav className="safe-bottom fixed inset-x-0 bottom-0 z-30 border-t border-slate-200 bg-white/95 backdrop-blur lg:inset-y-0 lg:right-auto lg:w-56 lg:border-r lg:border-t-0">
+        <div className="hidden px-5 pb-4 pt-6 lg:block">
+          <div className="text-sm font-bold leading-tight">Charging Asset Manager Academy</div>
+          <div className="mt-0.5 text-xs text-slate-500">Interview and job readiness</div>
+        </div>
+        <div className="mx-auto flex max-w-xl lg:mx-0 lg:max-w-none lg:flex-col lg:gap-1 lg:px-3">
           {TABS.map((t) => {
             const active = t.match(route);
             return (
-              <a key={t.href} href={`#${t.href}`} className={`flex min-h-14 flex-1 flex-col items-center justify-center gap-0.5 text-[11px] ${active ? 'font-semibold text-brand-700' : 'text-slate-500'}`}>
+              <a key={t.href} href={link(t.href)} className={`flex min-h-14 flex-1 flex-col items-center justify-center gap-0.5 text-[11px] lg:min-h-11 lg:flex-none lg:flex-row lg:justify-start lg:gap-3 lg:rounded-xl lg:px-3 lg:text-[15px] ${active ? 'font-semibold text-brand-700 lg:bg-brand-50' : 'text-slate-500 lg:hover:bg-slate-100'}`}>
                 <span className="text-lg leading-none">{t.icon}</span>
                 {t.label}
               </a>

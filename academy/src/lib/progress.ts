@@ -37,6 +37,32 @@ export interface Progress {
   caseDrafts: Record<string, { scratch: string; slides: string[]; notes?: string[]; answers: Record<string, string | string[]> }>;
   plan: { startDate: string | null; done: string[] }; // done = "day:index"
   settings: { lang: 'en' | 'es' };
+  /** Set on every change; used to reconcile local and synced copies. */
+  updatedAt?: string;
+  /** In-progress Host Portfolio year (synced with everything else). */
+  portfolioGame?: unknown;
+  /** Job simulation answers and grades, keyed by task id. */
+  job?: Record<string, JobAnswer>;
+  /** Writing Lab and mock-interview graded attempts. */
+  graded?: GradedAttempt[];
+}
+
+export interface JobAnswer {
+  answer: unknown;
+  score: number; // 0..100
+  gradedBy: 'auto' | 'claude' | 'rubric';
+  feedback?: string;
+  criteria?: { criterion: string; points: number; max: number; note?: string }[];
+  seconds?: number;
+  at: string;
+}
+
+export interface GradedAttempt {
+  kind: 'writing' | 'interview';
+  ref: string;
+  score: number; // 0..100
+  gradedBy: 'claude' | 'rubric' | 'self';
+  at: string;
 }
 
 export function today(d = new Date()): string {
@@ -163,4 +189,11 @@ export function saveProgress(p: Progress, storage: Pick<Storage, 'setItem'> | un
   } catch {
     /* storage full or unavailable: ignore */
   }
+}
+
+/** Choose the copy to keep when local and synced progress differ: the most recently updated wins. */
+export function newerProgress(a: Progress | null, b: Progress | null): Progress | null {
+  if (!a) return b;
+  if (!b) return a;
+  return (a.updatedAt ?? a.createdAt) >= (b.updatedAt ?? b.createdAt) ? a : b;
 }

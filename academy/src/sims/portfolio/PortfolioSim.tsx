@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Bar, Button, Card, Fictional, Page, Pill, Stat, money } from '../../components/ui';
+import { Bar, Button, Card, Fictional, Page, Pill, Stat, money, ConfirmButton } from '../../components/ui';
 import data from '../../content/sims/portfolio.json';
 import { recordSim } from '../../lib/progress';
 import { actionBlocked, actionCost, annualRevenue, applyAction, endMonth, initGame, portfolioMetrics, portfolioScore, rating, renewalProbability, revenueAtRisk, type Action, type Config, type GameState, type SiteDef, type SiteState } from '../../lib/portfolio';
@@ -84,8 +84,9 @@ function SiteCard({ s, st, onAct }: { s: SiteState; st: GameState; onAct: (a: Ac
 }
 
 export default function PortfolioSim() {
-  const { update } = useStore();
+  const { progress, update } = useStore();
   const [st, setSt] = useState<GameState | null>(() => {
+    if (progress.portfolioGame) return progress.portfolioGame as GameState;
     try {
       const raw = localStorage.getItem(SAVE_KEY);
       return raw ? (JSON.parse(raw) as GameState) : null;
@@ -96,8 +97,13 @@ export default function PortfolioSim() {
   const [monthLog, setMonthLog] = useState<number | null>(null);
   const save = (s: GameState | null) => {
     setSt(s);
-    if (s) localStorage.setItem(SAVE_KEY, JSON.stringify(s));
-    else localStorage.removeItem(SAVE_KEY);
+    // Kept in progress so an unfinished year syncs across devices
+    update((p) => ({ ...p, portfolioGame: s ?? undefined }));
+    try {
+      localStorage.removeItem(SAVE_KEY);
+    } catch {
+      /* storage unavailable */
+    }
   };
 
   if (!st)
@@ -161,7 +167,7 @@ export default function PortfolioSim() {
   const lastLog = monthLog !== null ? st.log.filter((l) => l.month === monthLog) : [];
 
   return (
-    <Page title={`Month ${st.month} of ${cfg.months}`} back="/practice" right={<button className="text-sm text-slate-500" onClick={() => confirm('Abandon this year?') && save(null)}>Reset</button>}>
+    <Page title={`Month ${st.month} of ${cfg.months}`} back="/practice" right={<ConfirmButton plain confirmText="Abandon year?" onConfirm={() => save(null)}>Reset</ConfirmButton>}>
       <div className="sticky top-[60px] z-10 -mx-4 mb-3 grid grid-cols-4 gap-1.5 bg-slate-50 px-4 pb-2">
         <Stat label="Actions" value={st.actionsLeft} />
         <Stat label="Budget left" value={`$${Math.round((cfg.annualBudget - st.spend) / 1000)}k`} />

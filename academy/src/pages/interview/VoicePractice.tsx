@@ -1,3 +1,4 @@
+import { link } from '../../store';
 import { useEffect, useRef, useState } from 'react';
 import { Button, Card, Page } from '../../components/ui';
 import { fmtSec } from '../../components/Timer';
@@ -57,7 +58,7 @@ export default function VoicePractice() {
       r.start();
       setRecording(true);
     } catch (e) {
-      setError(`Couldn't access the microphone: ${(e as Error).message}. On iPhone, allow microphone access for Safari in Settings.`);
+      setError(`Couldn't access the microphone: ${(e as Error).message}. On iPhone, allow microphone access for Safari in Settings. Inside the Claude app the microphone is only available through Dictate in the Question bank.`);
     }
   };
   const stop = () => {
@@ -67,6 +68,9 @@ export default function VoicePractice() {
 
   return (
     <Page title="Voice practice" back="/interview">
+      <a href={link('/interview/questions')} className="mb-3 block rounded-xl border border-brand-500 bg-brand-50 p-3 text-sm">
+        <b>Want a grade?</b> In the Question bank, use <b>🎙 Dictate</b> to answer out loud and the mock interviewer scores your answer against a rubric (in the Claude app). Recording below works in a regular browser, for listening back.
+      </a>
       <p className="mb-3 text-sm text-slate-600">Recordings stay in this browser tab only. Nothing is uploaded or saved, and they disappear when you leave the page.</p>
       <Card>
         <div className="text-xs font-semibold uppercase text-slate-500">Prompt</div>
@@ -74,7 +78,7 @@ export default function VoicePractice() {
         <Button variant="ghost" className="!px-0" onClick={() => setPrompt(questions[Math.floor(Math.random() * questions.length)]?.question ?? prompt)}>Another question ↻</Button>
         <div className="my-3 text-center text-5xl font-bold tabular-nums">{fmtSec(elapsed)}</div>
         {!supported ? (
-          <p className="text-sm text-rose-700">This browser doesn't support in-browser recording (it needs MediaRecorder; Safari supports it on iOS 14.3+).</p>
+          <p className="text-sm text-rose-700">This browser doesn't support in-browser recording (it needs MediaRecorder; Safari supports it on iOS 14.3+). Inside the Claude app, recording isn't available, so use Dictate in the Question bank.</p>
         ) : recording ? (
           <Button variant="danger" className="w-full" onClick={stop}>■ Stop</Button>
         ) : (

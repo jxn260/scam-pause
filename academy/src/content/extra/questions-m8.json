@@ -1,0 +1,98 @@
+[
+  {
+    "id": "q801",
+    "type": "technical",
+    "question": "Walk me through how you'd build a weekly SLA report.",
+    "competencies": [
+      "dataAnalysis",
+      "siteIssues",
+      "interview"
+    ],
+    "strongAnswer": "I'd start with definitions, because that's where SLA reports go wrong: when the clock starts, when it stops, whether it pauses, and whether it runs on calendar or business hours. Then I'd pull tickets and sessions for the same week and site list, join tickets to sites so every ticket has a market and host, and run quality checks for duplicates, missing categories and tickets closed before they opened. From there it's COUNTIFS or a GROUP BY: attainment by category and priority, median hours to resolution, backlog past target, tickets per 1,000 sessions and repeat rate. I'd show a trend against target, a Pareto of categories, a site watchlist and three actions with owners. I did a version of this at Sun Life, where I automated a pricing and reporting workflow and cut SLA turnaround from 72 hours to 24-48 hours. The lesson there was that clear definitions and automation free up time to act on the numbers.",
+    "lookFor": [
+      "Defines the SLA clock before calculating",
+      "Normalizes and checks data quality",
+      "Ends in actions with owners, not just charts"
+    ]
+  },
+  {
+    "id": "q802",
+    "type": "situational",
+    "question": "What would you do in your first 90 days?",
+    "competencies": [
+      "interview",
+      "hostRelations",
+      "propertyMgmt",
+      "vendorMgmt"
+    ],
+    "strongAnswer": "I'd listen and baseline first, then stabilize, then improve. In the first 30 days I'd build a register of every site, meet every host and key vendor, pull three to six months of ticket data to baseline attainment, resolution time and repeat rate, and visit the worst sites, including at night. By day 60 I'd clear the backlog past target, fix wrong listing data I found on visits, and set a weekly rhythm of queue reviews, vendor calls and host check-ins. By day 90 I'd have a PM calendar and a renewal pipeline live and one campaign aimed at the biggest problem category, with a before-and-after measure. I've done a version of this before: at Samuels I built the contract and renewal tracker for vendors across 20+ properties, and at Sun Life I took on a 30+ account portfolio and improved the process once I understood it. I'd also ask you what a great first 90 days looks like to you.",
+    "lookFor": [
+      "Learns before changing",
+      "Concrete actions per phase",
+      "Measurable outputs without invented targets",
+      "Asks what success looks like"
+    ]
+  },
+  {
+    "id": "q803",
+    "type": "technical",
+    "question": "How would you find which sites have repeat issues?",
+    "competencies": [
+      "dataAnalysis",
+      "siteIssues"
+    ],
+    "strongAnswer": "First I'd agree on what counts as a repeat: the same category at the same site within a set window, say 30 days. In a spreadsheet I'd sort by site, category and open date and compare each row's date to the row above. In SQL I'd use a LAG window partitioned by site and category and ordered by open time, then keep rows where the gap is 30 days or less. For a quick view, a GROUP BY site and category with HAVING a count of three or more shows hotspots. Then I'd normalize by sessions so busy sites aren't unfairly flagged, and look at the vendor and fix notes on the repeats, because a repeat usually means we fixed a symptom. My trend analysis on census and claims data at Sun Life used the same idea: separate a real pattern from noise before acting.",
+    "lookFor": [
+      "Defines a repeat precisely",
+      "Knows a workable method (sort and compare, or LAG)",
+      "Connects repeats to root cause and vendor quality"
+    ]
+  },
+  {
+    "id": "q804",
+    "type": "technical",
+    "question": "What KPIs would you put on a market dashboard, and how would you avoid vanity metrics?",
+    "competencies": [
+      "dataAnalysis",
+      "customerExperience"
+    ],
+    "strongAnswer": "I'd keep five headline numbers: SLA attainment, median time to resolution, open tickets past target, tickets per 1,000 sessions, and 30-day repeat rate. Those are lagging, so I'd pair them with leading indicators: tickets about to breach, overdue PM tasks, vendor acknowledgment time, and host agreements coming up for renewal without a conversation logged. To avoid vanity metrics I ask one question of each number: if it moved, what would I do differently on Monday? Tickets closed or percent acknowledged usually fail that test. I'd also normalize by sessions with a minimum volume, show medians rather than only averages, and put a data notes line on the page. At Sun Life my census and claims trend analysis taught me that a raw count without the right denominator can tell the opposite story.",
+    "lookFor": [
+      "A short, prioritized list",
+      "Leading and lagging pairing",
+      "Normalization and data honesty"
+    ]
+  },
+  {
+    "id": "q805",
+    "type": "behavioral",
+    "question": "Tell me about a time you used data or automation to improve a process.",
+    "competencies": [
+      "dataAnalysis",
+      "interview",
+      "stakeholderComms"
+    ],
+    "strongAnswer": "At Sun Life I own a 30+ account group insurance portfolio, and our pricing and reporting workflow was slow and manual, so turnaround for brokers ran around 72 hours. I mapped the steps, found where the same data was being re-entered and re-checked by hand, and automated the pricing and reporting pieces. Turnaround dropped to 24-48 hours, which mattered because I'm the point of contact for 15+ broker partners and speed is how they judge us. What I'd bring to this role is the same approach to the ticket queue and weekly reporting: define the clock clearly, automate the repetitive parts of the report, and spend the saved time on the sites and vendors that are driving misses.",
+    "lookFor": [
+      "Clear before and after with real numbers",
+      "Specific actions, not just \"I used Excel\"",
+      "Link to the role's SLA focus"
+    ]
+  },
+  {
+    "id": "q806",
+    "type": "situational",
+    "question": "You're expected to travel up to 25% while also owning a live ticket queue. How would you organize your week?",
+    "competencies": [
+      "stakeholderComms",
+      "propertyMgmt",
+      "siteIssues"
+    ],
+    "strongAnswer": "I'd run a fixed rhythm so travel doesn't mean the queue goes dark. Every morning I'd review open tickets sorted by time to breach and make sure each has an owner and a dated next step. I'd hold standing weekly calls with major vendors, rotate host check-ins on a set cadence, and publish a dashboard early in the week. For travel I'd cluster visits by geography, mix purposes on each trip (problem sites, routine walks, a host meeting), include a night visit when lighting or access is an issue, and agree queue coverage before I leave. I'd send a write-up within 24 hours of each visit. At Samuels I joined the property management team on site visits across a 20+ property portfolio, and at Sun Life I manage accounts across Houston, Austin and San Antonio, so balancing field time with a deadline-driven queue is familiar.",
+    "lookFor": [
+      "A concrete cadence",
+      "Travel planned and batched with queue coverage",
+      "Fast post-visit documentation"
+    ]
+  }
+]

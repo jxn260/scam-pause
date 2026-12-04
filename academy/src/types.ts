@@ -146,3 +146,70 @@ export interface PlanDay {
   theme: string;
   tasks: PlanTask[];
 }
+
+// ---------- Job Simulation ("First Week on the Job") ----------
+
+export interface JobFact {
+  label: string;
+  value: string;
+}
+
+interface JobTaskBase {
+  id: string; // "d1-t1"
+  day: number; // 1..5
+  title: string;
+  channel: 'email' | 'ticket' | 'call' | 'text' | 'report' | 'meeting' | 'site';
+  from?: string; // fictional sender, e.g. "Dana Ruiz, GM, Westlake Grand Hotel (host)"
+  /** The situation, lightweight markdown. */
+  brief: string;
+  /** Optional structured facts shown as cards (no wide tables). */
+  facts?: JobFact[];
+  competencies: CompetencyId[];
+  /** Relative importance, default 1. */
+  weight?: number;
+  /** How long a strong performer would take, minutes. */
+  targetMinutes?: number;
+}
+
+export interface WriteRubricItem {
+  criterion: string;
+  points: number;
+  lookFor: string; // what full credit looks like
+}
+export interface LocalCheck {
+  label: string;
+  /** Case-insensitive substrings or /regex/ strings; any match earns the points. */
+  anyOf: string[];
+  points: number;
+}
+
+export type JobTask =
+  | (JobTaskBase & { kind: 'decision'; question: string; options: { text: string; points: number; feedback: string }[] })
+  | (JobTaskBase & { kind: 'multi'; question: string; options: { text: string; correct: boolean; feedback: string }[] })
+  | (JobTaskBase & { kind: 'rank'; question: string; items: string[]; explanation: string })
+  | (JobTaskBase & { kind: 'calc'; question: string; answer: number; unit: string; tolerance: number; workings: string })
+  | (JobTaskBase & {
+      kind: 'write';
+      prompt: string;
+      deliverable: 'work_order' | 'host_email' | 'escalation' | 'weekly_report' | 'bug_report' | 'spanish_message' | 'internal_update' | 'budget_request' | 'vendor_email';
+      language?: 'en' | 'es';
+      minWords: number;
+      maxWords: number;
+      rubric: WriteRubricItem[];
+      localChecks: LocalCheck[];
+      modelAnswer: string;
+    });
+
+export interface JobDay {
+  day: number;
+  title: string;
+  intro: string;
+}
+
+export interface JobSim {
+  disclaimer: string;
+  role: string;
+  market: string;
+  days: JobDay[];
+  tasks: JobTask[];
+}

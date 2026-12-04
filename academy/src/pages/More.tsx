@@ -1,11 +1,13 @@
 import { LinkCard, Page } from '../components/ui';
 
 const LINKS = [
+  { href: '/job', icon: '💼', title: 'First week on the job', sub: 'The graded job simulation and your Ready / Not yet verdict' },
+  { href: '/coverage', icon: '🗺️', title: 'What the job needs', sub: 'Every responsibility mapped to lessons, simulators and graded tasks' },
   { href: '/plan', icon: '🗓️', title: '14-day study plan', sub: '20 to 30 minutes a day, with mock cases on days 5, 10 and 14' },
   { href: '/flashcards', icon: '🃏', title: 'Flashcards', sub: 'Spaced repetition for terms, metrics and formulas' },
   { href: '/spanish', icon: '🇲🇽', title: 'Spanish track', sub: 'Glossary, phrases and role-plays' },
   { href: '/case', icon: '🎤', title: 'Case Study Studio', sub: 'Austin, Houston and generated cases' },
-  { href: '/settings', icon: '⚙️', title: 'Settings & data', sub: 'Export or import progress, language, reset' },
+  { href: '/data', icon: '⚙️', title: 'Settings & data', sub: 'Export or import progress, language, reset' },
 ];
 
 export default function MorePage() {

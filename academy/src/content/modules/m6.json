@@ -1,0 +1,365 @@
+{
+  "id": "m6",
+  "number": 6,
+  "title": "Hardware, construction & site launches",
+  "description": "Closes the gaps in your background: how charging hardware fits together and where your safety boundary sits, construction basics for owners, opening validation and hypercare, utility and power basics, and weather and seasonal operations. Each lesson names the gap honestly and gives you a concrete plan to close it.",
+  "lessons": [
+    {
+      "id": "m6-l1",
+      "title": "Charging hardware for asset managers",
+      "minutes": 9,
+      "competencies": [
+        "chargingFundamentals",
+        "siteIssues",
+        "propertyMgmt"
+      ],
+      "summary": "How a DC fast charging site is put together at a general level, what drivers notice when it fails, and where your hands-off safety line sits.",
+      "sections": [
+        {
+          "heading": "The equipment chain from street to stall",
+          "body": "A DC fast charging (DCFC) site is a chain of equipment. Power flows from the utility to the car in roughly this order (layouts vary by manufacturer and site):\n\n1. **Utility service and transformer.** The utility delivers medium-voltage power, and a transformer (often a pad-mounted green box) steps it down to the voltage the site uses. Whether the utility or the site owns the transformer depends on the service arrangement [verify for each site].\n2. **Switchgear.** The site's main electrical distribution: breakers, disconnects and metering that protect and split the incoming power. Think of it as a large, industrial version of a home breaker panel.\n3. **Power cabinets.** Large enclosures that convert AC power to DC and manage how power is shared among stalls. They contain power electronics, cooling fans or liquid cooling, and air filters.\n4. **Posts (dispensers).** The units at the stall with the screen or status light, the cable and the connector. Supercharger sites, described publicly at a general level, have stalls, posts and power cabinets.\n5. **Cable management.** Cable length, retractors or hangers that keep cables off the ground, and bollards or wheel stops that protect posts from vehicles.\n\nThe chain matters to you because a symptom at the post can start anywhere upstream. One dark post points to that post. A whole dark site points to the cabinet, switchgear or the utility."
+        },
+        {
+          "heading": "Connectors: NACS, J3400 and CCS",
+          "body": "In North America, two DC connector families matter today:\n\n- **NACS (North American Charging Standard),** Tesla's connector design, which SAE International standardized as **SAE J3400** [verify current revision]. Many automakers have announced a move to NACS ports on new vehicles from about 2025 [verify by brand].\n- **CCS1 (Combined Charging System),** the connector most non-Tesla EVs sold in North America have used for DC fast charging.\n\nDuring the transition, drivers use **adapters** (CCS1-to-NACS or NACS-to-CCS1) and some sites offer a built-in adapter option for CCS vehicles [verify which sites]. Federally funded NEVI sites have connector requirements set by FHWA rules, and those rules have been updated to address J3400 [verify current text of 23 CFR 680].\n\nWhy you care: connector and adapter confusion shows up as non-charging complaints. A driver may report 'charger broken' when the issue is the wrong adapter, a cable that does not reach their charge port, or unclear signage about which stalls serve which vehicles. Those are wayfinding, signage and app-listing problems you can own."
+        },
+        {
+          "heading": "Failure modes drivers notice",
+          "body": "Drivers describe symptoms, not causes. Common reports and the questions they raise:\n\n- **Post dark or screen blank:** power to that post, a tripped breaker, a damaged post. Is it one post or many?\n- **Session starts then stops, or speed is low:** power sharing, a cabinet fault, heat derating, or the vehicle (cold battery, high state of charge). Not always a hardware fault.\n- **Damaged cable or connector:** cut, crushed, run over, or vandalized. Treat as a safety issue.\n- **Cable will not reach:** a layout or stall-assignment issue, common with vehicles whose charge port is in an unexpected place.\n- **Whole site down:** often power upstream: a utility outage, a tripped main, or a communications outage that affects payment.\n- **Physical damage:** a vehicle hits a post or bollard, or a cabinet door is pried open.\n\nYour job is to capture clean facts: which stalls, since when, photos, what the driver saw, and whether anything looks unsafe. Good intake speeds up the field service team that owns the repair."
+        },
+        {
+          "heading": "Your safety boundary: look, document, escalate",
+          "body": "A non-charging asset manager is not a qualified electrical worker. Charging equipment carries high voltage and stored energy. The rule is simple: **you look, you document, you make safe from a distance, you escalate.**\n\n**What you may do:**\n- Observe and photograph from a safe distance.\n- Cone off or tape off a damaged stall and ask the host to keep people away.\n- Report the issue to the charging field service channel and, for immediate danger (sparking, smoke, fire, exposed conductors), call 911 first.\n- Fix non-charging items around the hardware: signage, lighting, trash, landscaping, striping, wheel stops, using qualified vendors.\n\n**What you do not do:**\n- Open cabinets, posts or switchgear, reset breakers, or handle damaged cables.\n- Direct a host's electrician or a general contractor to work on charging equipment.\n\n**Lockout/tagout (LOTO)** is the OSHA-required practice (29 CFR 1910.147) of isolating energy sources and placing locks and tags so equipment cannot be re-energized while someone works on it. Electrical work also follows NFPA 70E safe work practices. You will not perform LOTO, but you should recognize a lock and tag and **never remove or bypass one**, and you should expect field teams and vendors to work under it."
+        },
+        {
+          "heading": "When hardware and non-charging issues collide",
+          "body": "Many 'non-charging' tickets are tangled with hardware, and the reverse. Fictional examples:\n\n- **The dark site.** Drivers report the site is dark. The posts are off *and* the canopy lights are off. That pattern suggests upstream power, such as a utility outage or a tripped main, not a lighting vendor problem. Check the utility outage map and escalate to field service instead of dispatching a lighting vendor.\n- **The flooded vault.** After heavy rain, a handhole near the cabinets is full of water. That is a hardware and safety call, not a landscaping ticket.\n- **The lighting fix that touches charging power.** If the canopy lighting is fed from the same switchgear as the chargers [verify per site], your lighting vendor's work may need coordination with field service.\n- **Snow piled against a cabinet.** A plow contractor (your vendor) can block airflow or damage equipment. A scope-of-work fix prevents a hardware ticket.\n\nAsk two questions on every ticket: *Is anything unsafe?* and *Who owns the root cause?* Then route it once, correctly."
+        }
+      ],
+      "experienceMap": "At Samuels & Associates you ran annual RFPs and renewals for building-service vendors, including **fire safety inspections and equipment replacement** and HVAC. That means you already know the pattern this lesson relies on: qualified vendors do the regulated technical work, the owner's representative scopes it, schedules it, keeps people safe around it and checks it was done. You also joined site visits, so you know what to look for and document.\n\nAt Sun Life you triage incoming issues and route them to the right partner fast, which is the same intake discipline drivers' hardware reports need.\n\n**Gap:** you have no hands-on DC charging or electrical background. Say so plainly. To close it: read the DOE Alternative Fuels Data Center (AFDC) pages on charging infrastructure, take an OSHA 10-hour general industry course that covers LOTO awareness, walk three or four public fast charging sites in Austin and note the equipment chain at each, and ask to shadow a field service technician in your first month.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "Drivers report that every post at a site is dark and the canopy lights are also off. What is the most likely starting hypothesis?",
+          "options": [
+            "A single post has failed",
+            "The lighting vendor missed a scheduled repair",
+            "Upstream power, such as a utility outage or a tripped main",
+            "A connector adapter is missing"
+          ],
+          "answer": 2,
+          "explanation": "When chargers and site lighting fail together, the common factor is upstream power. Check the utility outage map and escalate to field service rather than dispatching a lighting vendor."
+        },
+        {
+          "type": "order",
+          "prompt": "Order the equipment chain from the street to the car at a typical DC fast charging site.",
+          "items": [
+            "Utility service and transformer",
+            "Switchgear",
+            "Power cabinet",
+            "Post (dispenser)",
+            "Cable and connector"
+          ],
+          "explanation": "Power comes from the utility, is stepped down by the transformer, distributed and protected by switchgear, converted to DC in the power cabinet, and delivered through the post's cable and connector. Exact layouts vary by manufacturer [verify per site]."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: On a site visit you find a post's cable crushed with exposed inner material. The host's maintenance lead offers to 'tape it up' so drivers can keep charging.",
+          "options": [
+            "Let the host tape it since they know the site",
+            "Tape it yourself and log a ticket",
+            "Thank the host, keep anyone from using or touching it, cone off the stall, photograph it, and escalate to field service as a safety issue",
+            "Unplug the post from the cabinet to make it safe"
+          ],
+          "answer": 2,
+          "explanation": "A damaged high-voltage cable is a safety issue for qualified field service only. Make the area safe from a distance, document it and escalate. Never let a host or yourself repair or de-energize charging equipment."
+        }
+      ],
+      "interviewNote": "Expect a question that tests whether you know your lane, such as \"A driver says the site is down. What do you do?\" A strong line: \"I'm not the electrician, so I separate safety from ownership. If anything is unsafe I make it safe from a distance and escalate. Then I ask whether the root cause is the hardware, upstream power or something I own, like signage or access, and route it once. At Samuels I managed fire safety and HVAC vendors the same way: qualified people do the technical work, I scope it, schedule it and verify it.\""
+    },
+    {
+      "id": "m6-l2",
+      "title": "Construction basics for site owners",
+      "minutes": 10,
+      "competencies": [
+        "propertyMgmt",
+        "vendorMgmt",
+        "stakeholderComms"
+      ],
+      "summary": "Who does what on a construction project, how permits, RFIs, submittals and change orders work, and how a project closes out cleanly.",
+      "sections": [
+        {
+          "heading": "Who is who on a project",
+          "body": "Site upgrades such as a canopy, a restroom building, lighting or a new charging site are construction projects. Common roles, described generally (contract structures vary):\n\n- **Owner:** the party paying for and accepting the work. For an amenity upgrade, you may be the owner's representative.\n- **General contractor (GC):** holds the construction contract with the owner, manages schedule, safety and subcontractors.\n- **Subcontractors (subs):** specialty trades hired by the GC: electrical, concrete, paving, plumbing, signage.\n- **Engineer or architect of record:** the licensed professional who stamps the design drawings and answers design questions.\n- **AHJ (Authority Having Jurisdiction):** the government body, often the city or county building department or fire marshal, that issues permits, interprets codes and performs inspections.\n- **Utility:** designs and builds the service connection, which is often its own schedule.\n- **Host:** for a hosted site, the property owner whose operations and parking the work disrupts.\n\nA useful rule: talk to the GC about the work, not directly to their subs, unless the GC agrees. Going around the GC muddies responsibility."
+        },
+        {
+          "heading": "Permits, inspections and the critical path",
+          "body": "Most electrical and structural work needs a **permit** from the AHJ. The permit approves the plans, and **inspections** at set points (for example underground before trenches are backfilled, rough-in, and final) confirm the work matches the plans and code. Electrical work is generally reviewed against the locally adopted edition of the **National Electrical Code (NFPA 70)**, which includes an article on EV charging equipment (Article 625) [verify adopted edition by city].\n\nThe **schedule** lists every task and its dependencies. The **critical path** is the longest chain of dependent tasks; any delay on it delays completion. On charging and amenity projects, items commonly on or near the critical path include:\n\n- Permit approval\n- Utility design and energization\n- Long-lead equipment such as switchgear and transformers [verify current lead times]\n- Failed inspections that require rework\n\nAsk the GC for a schedule that shows the critical path, and ask every week what moved on it."
+        },
+        {
+          "heading": "RFIs, submittals and change orders",
+          "body": "Three documents carry most of the day-to-day decisions:\n\n- **RFI (Request for Information):** a formal question from the contractor when drawings are unclear or conflict with field conditions. *Fictional example:* 'Drawings show the light pole on top of an existing storm drain. Where should it go?' Slow RFI answers delay the job.\n- **Submittal:** documents the contractor sends for approval before buying or installing, such as product data sheets for a light fixture, shop drawings for a canopy or a paint sample. Approving a submittal confirms it meets the design intent.\n- **Change order:** a signed change to the contract's scope, price or time. Changes come from owner requests, unforeseen conditions (buried rock, an old foundation) or design errors.\n\nOwner discipline on change orders:\n\n1. Ask what caused the change and whether it was foreseeable.\n2. Ask for a priced proposal with labor, materials and markup broken out.\n3. Check whether it moves the critical path.\n4. Approve in writing before the work happens, within your approval authority.\n\nVerbal 'just do it' approvals are how budgets drift. Concepts like these are standard in AIA-style construction contracts [verify against the actual contract form used]."
+        },
+        {
+          "heading": "Punch lists and substantial vs final completion",
+          "body": "Near the end, the owner and GC walk the site and build a **punch list**: small items left to finish or fix, such as missing signage, a scuffed bollard or a light aimed wrong.\n\n- **Substantial completion** generally means the work is complete enough that the owner can use it for its intended purpose, even if punch items remain. It often starts warranty periods and shifts some responsibilities to the owner [verify against the contract].\n- **Final completion** means the punch list is done and closeout documents are delivered. It is often tied to final payment and release of **retainage**, the portion of each payment held back until the end [verify typical percentage in the contract].\n\nDo not let a site 'open' in the customer's eyes while serious punch items remain. A missing accessible-route sign or a dark corner is a customer issue on day one."
+        },
+        {
+          "heading": "Closeout: what you need in the file",
+          "body": "Closeout is where the owner gets everything needed to operate the asset for years. Ask for:\n\n- **As-builts:** drawings marked up to show what was actually built, including where conduits and underground lines really run. Essential for future work.\n- **Warranties:** for each system, with start date, length, what is covered and who to call.\n- **O&M manuals:** operations and maintenance instructions and recommended maintenance intervals.\n- **Final inspection sign-offs and the certificate or permit close** from the AHJ.\n- **Lien waivers** from the GC and subs, confirming they have been paid [verify state requirements].\n- **Vendor and spare parts list.**\n\nLoad warranty dates into your tracker so a failed fixture in month 10 is a warranty claim, not a new purchase order."
+        }
+      ],
+      "experienceMap": "At Samuels & Associates you worked inside a commercial real estate developer, drafted and executed 150+ vendor agreements and built a contract and renewal tracker. You already understand scopes, signed changes and the value of a clean file. Equipment replacement and fire safety work you helped procure also ran on permits and inspections, even if you were not managing the project.\n\nAt Sun Life, your workflow automation that cut turnaround from 72 hours to 24-48 is the same instinct an owner needs on RFIs and submittals: answer fast because slow answers hold up everyone downstream.\n\n**Gap:** you have not run a construction project. Close it by reading a public summary of the AIA A201 general conditions, asking a Samuels or Brandeis contact to let you sit in on a construction OAC (owner-architect-contractor) meeting, and building a one-page closeout checklist you would use on day one. In the interview, frame yourself as a disciplined owner's representative, not a builder.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "A contractor finds that the drawings place a light pole on top of an existing drain. What document should they send?",
+          "options": [
+            "A change order",
+            "A submittal",
+            "An RFI (Request for Information)",
+            "A punch list"
+          ],
+          "answer": 2,
+          "explanation": "An RFI asks the design team or owner to clarify unclear or conflicting information. If the answer changes cost or time, a change order may follow."
+        },
+        {
+          "type": "order",
+          "prompt": "Order these milestones on a typical amenity construction project.",
+          "items": [
+            "Permit issued by the AHJ",
+            "Submittals approved and equipment ordered",
+            "Construction and inspections",
+            "Punch walk and substantial completion",
+            "Closeout documents and final completion"
+          ],
+          "explanation": "Permits come first, then approved submittals let the contractor buy materials, then build and inspect, then punch and substantial completion, and finally closeout and final completion with final payment."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: During a canopy project the GC's superintendent calls: 'We hit an old concrete footing. I need $8,000 to remove it, okay if we just go ahead?'",
+          "options": [
+            "Say yes on the call to keep the schedule",
+            "Ask for a written, priced change order with the cause and schedule impact, confirm it is within your approval authority, and approve in writing before work proceeds",
+            "Refuse because unforeseen conditions are always the contractor's problem",
+            "Tell the sub directly to work around it"
+          ],
+          "answer": 1,
+          "explanation": "Unforeseen conditions can be legitimate changes, but the owner needs a priced proposal, the schedule impact and written approval within authority. Verbal approvals cause budget drift and disputes."
+        }
+      ],
+      "interviewNote": "If asked about construction, be honest and structured. A strong line: \"I haven't run a build, but I know how an owner protects the project: answer RFIs and submittals fast, approve change orders only in writing and with the cause and schedule impact, and don't accept a site as done without as-builts, warranties and inspection sign-offs. At Samuels I built the contract and renewal tracker for 150+ vendor agreements, so closeout and warranty tracking are natural for me.\""
+    },
+    {
+      "id": "m6-l3",
+      "title": "Site launch and opening validation",
+      "minutes": 9,
+      "competencies": [
+        "customerExperience",
+        "siteIssues",
+        "stakeholderComms"
+      ],
+      "summary": "A customer-experience checklist from commissioning to opening day, with owners for each item and a day-1, week-1, month-1 hypercare cadence.",
+      "sections": [
+        {
+          "heading": "Commissioned is not the same as open",
+          "body": "**Commissioning** is the process of testing and verifying that installed equipment works as designed: power flows, posts charge, communications and payment work. Charging and deployment teams own that. But a site can be fully commissioned and still fail its first driver at 10 pm because the gate is locked, the stalls are dark or the app sends people to the wrong entrance.\n\n**Opening validation** is your part: confirming the customer experience works end to end before and after the site goes live. The job posting lists site-opening validations and arrival experience as part of the role. A simple test: could a first-time driver, at night, in the rain, find the site, enter it, charge, use the restroom and leave without calling anyone?"
+        },
+        {
+          "heading": "The opening validation checklist",
+          "body": "Walk the site in person, ideally once in daylight and once after dark. Fictional practice checklist, with a suggested owner for each item (actual owners vary by organization and host agreement):\n\n- **Hours and access:** posted hours match the app; gates, garages and barriers open when the app says. *Owner: you with the host.*\n- **Pin and arrival instructions:** the map pin lands on the right entrance, and arrival notes say which level, which lot and which entrance. *Owner: you, with the team that manages listings.*\n- **Signage and wayfinding:** visible from the road and inside the lot, with stall numbers that match the app. *Owner: you and your sign vendor.*\n- **Lighting at night:** stalls, walkways and the path to amenities are evenly lit with no dark corners. Use a light meter app or a vendor's light meter reading against the target in your design standard [verify target levels]. *Owner: you and the lighting vendor or host.*\n- **Amenities and restroom access:** open during posted hours, and staff know drivers may use them. *Owner: the host, confirmed by you.*\n- **Accessible path:** an accessible stall where designed, a clear route with curb ramps, nothing blocking reach to controls. The US Access Board has published design recommendations for EV charging [verify current guidance]. *Owner: deployment team for design, you for ongoing upkeep.*\n- **Host staff briefing:** front desk or store manager knows what the site is, who to call and what drivers may ask. *Owner: you.*\n- **App listing fields:** name, address, hours, amenities, access notes and restrictions are correct. *Owner: you, with the listing team.*\n- **Trip Planner flags:** anything that should change how drivers are routed, such as access hours or height limits in a garage, flagged through the right channel. *Owner: you.*"
+        },
+        {
+          "heading": "Hypercare: day 1, week 1, month 1",
+          "body": "**Hypercare** is a period of heightened monitoring right after launch, when problems are most likely and first impressions are formed.\n\n**Day 1**\n- Be on site or have someone on site for the first evening peak.\n- Watch the first sessions and the first feedback.\n- Confirm the host's staff have your contact and know who to call.\n\n**Week 1**\n- Review every piece of driver feedback, social post and host comment daily.\n- Visit once after dark.\n- Fix listing errors immediately; they compound with every arrival.\n- Send the host a short note: what you saw, what you fixed, what is next.\n\n**Month 1**\n- Compare tickets per session against a similar mature site in your market.\n- Close out the construction punch list and confirm warranties are logged.\n- Hold a 30-day review with the host and internal teams, then hand the site into normal operations with its open items listed."
+        },
+        {
+          "heading": "Running the launch across teams",
+          "body": "A launch touches deployment, construction, field service, the listing owners, the host and your vendors. Keep one shared tracker with each item, its owner, its due date and its status. Three habits help:\n\n- **Name one owner per item.** 'Lighting: vendor X, by Thursday, verified by you' beats 'lighting: team.'\n- **Set the go-live criteria in advance.** Decide which items block opening (no access, no lighting, wrong pin) and which can be fixed in hypercare (a sign that needs repainting).\n- **Close the loop in writing.** When an item is fixed, record who verified it and how, with a photo.\n\n*Fictional example:* A new site in a parking garage opens on a Friday. The app shows 24/7, but the garage closes at midnight on weekends. A validation walk on Thursday night would have caught it. Instead, three drivers are locked out Saturday. The fix is fast, but the first reviews stick."
+        }
+      ],
+      "experienceMap": "At Sun Life you cut SLA turnaround from 72 hours to 24-48 by building a repeatable workflow, which is exactly what a launch checklist and hypercare cadence are: a repeatable process that catches problems before customers do. You also own a 30+ account portfolio where a new account's first months decide whether it renews, the same logic as hypercare.\n\nAt Samuels & Associates you joined the property management team on site visits and coordinated building-service vendors, so walking a site and turning findings into vendor tasks is familiar.\n\n**Gap:** you have never launched a physical site. Close it by building your own launch checklist from this lesson, testing it on two or three public charging sites near Austin (one in a garage, one at a retail lot, one after dark), and writing down every arrival issue you find. Bring that list to the interview as proof of how you think.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "What is the main difference between commissioning and opening validation as described in this lesson?",
+          "options": [
+            "They are the same thing",
+            "Commissioning verifies the equipment works as designed; opening validation confirms the end-to-end customer experience works",
+            "Opening validation is done only by the utility",
+            "Commissioning happens after the site opens"
+          ],
+          "answer": 1,
+          "explanation": "Commissioning tests the equipment. Opening validation checks everything a driver experiences: hours, access, pin, signage, lighting, amenities and listing accuracy."
+        },
+        {
+          "type": "order",
+          "prompt": "Order these launch activities from first to last.",
+          "items": [
+            "Agree go-live criteria and owners in a shared tracker",
+            "Do a daylight and after-dark validation walk before opening",
+            "Be on site or covered for the first evening peak on day 1",
+            "Review feedback daily and fix listing errors in week 1",
+            "Hold a 30-day review and hand off to normal operations"
+          ],
+          "explanation": "Define criteria first, validate before opening, cover day 1, monitor closely in week 1, then review at 30 days and hand off."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: The night before a hotel-garage site opens, your validation walk finds the garage closes at 11 pm, but the app listing will show 24/7. Equipment is commissioned and the launch is announced.",
+          "options": [
+            "Open as planned and fix the listing next week",
+            "Correct the listing hours and arrival notes before launch, brief the hotel front desk, flag the access hours through the Trip Planner channel, and agree a longer-term access plan with the host",
+            "Ask the hotel to leave the garage open without asking",
+            "Delay commissioning"
+          ],
+          "answer": 1,
+          "explanation": "Wrong hours strand drivers and push complaints onto the host. Fix what you own before launch, brief the host's staff, flag routing impacts, and then solve access with the host."
+        }
+      ],
+      "interviewNote": "Expect \"How would you validate a new site before it opens?\" A strong line: \"I treat commissioned and open as two different gates. I walk the site in daylight and after dark against a checklist: hours, access, pin, signage, lighting, restrooms, accessible path, host briefing and the app listing. Then I run hypercare at day 1, week 1 and month 1. It's the same idea as the workflow I built at Sun Life that took turnaround from 72 hours to 24-48: catch problems before the customer does.\""
+    },
+    {
+      "id": "m6-l4",
+      "title": "Utilities and power basics for non-engineers",
+      "minutes": 8,
+      "competencies": [
+        "chargingFundamentals",
+        "stakeholderComms",
+        "financials"
+      ],
+      "summary": "How electric service reaches a site, who owns what, how demand charges work at a high level, and how to communicate outages to drivers and hosts.",
+      "sections": [
+        {
+          "heading": "Service, meters and who owns what",
+          "body": "A site gets power through an **electric service**: the utility's lines, a transformer and a **meter** that measures usage for billing. The **point of delivery** or service point is where the utility's ownership and responsibility generally end and the customer's begin [verify per utility tariff and site].\n\nA general split (it varies by utility and site design):\n\n- **Utility side:** distribution lines, poles, often the transformer, and the meter.\n- **Site side:** everything after the service point: switchgear, power cabinets, posts, and site lighting circuits.\n\nIn Texas, much of the state is on the ERCOT grid. In competitive areas such as Houston, a wires company like CenterPoint Energy owns the poles and lines while customers buy power from a retail provider; Austin (Austin Energy) and San Antonio (CPS Energy) are served by municipally owned utilities [verify for each site]. This affects whom you call: outages are reported to the wires or municipal utility, not the retail provider.\n\nKnow, for each site in your market, the utility, the account or meter number and the outage reporting route."
+        },
+        {
+          "heading": "Outages and planned work",
+          "body": "Outages come in two types:\n\n- **Unplanned:** storms, equipment failure, vehicle hits a pole, grid emergencies. Check the utility's public outage map first. If the whole block is dark, it is the utility. If only your site is dark, it may be site-side equipment, which goes to field service.\n- **Planned:** the utility schedules work and usually notifies the account holder in advance [verify notice practices by utility]. Planned outages are a gift: you can update the app, warn the host and route drivers to nearby sites before anyone arrives.\n\n**Backup generators are rare** at fast charging sites because the power needed is large. Expect a utility outage to take the charging site down. Hosts may have their own backup for their building, which can mean the store is open and lit while the chargers are dark, a confusing picture for drivers.\n\nKeep a simple power record for each site: utility name, account and meter numbers, the outage reporting phone line or web page, the host's facilities contact, and the date and cause of past outages. When an outage hits at 9 pm, that record turns a scramble into a two-minute routine, and over time it shows which sites have recurring power problems worth raising with the utility."
+        },
+        {
+          "heading": "Demand charges at a high level",
+          "body": "Commercial electric bills often have two main parts [verify by tariff]:\n\n- **Energy charge:** price per kilowatt-hour (kWh) used over the month.\n- **Demand charge:** price per kilowatt (kW) of the highest power draw in the billing period, often measured over a 15- or 30-minute interval [verify].\n\nFast charging draws a lot of power in short bursts, so demand charges can be a large part of a site's bill [verify]. *Fictional example:* a site whose peak is 600 kW on a tariff with a $10 per kW demand charge would pay $6,000 in demand charges that month, even if usage was low.\n\nYou will not set tariffs, but this explains why the business may care about power management and why a 'small' amenity load on the same meter, like a new HVAC unit for a lounge, can matter. Ask before adding load to a charging meter."
+        },
+        {
+          "heading": "Communicating outages and storm restoration",
+          "body": "During a utility outage, drivers and hosts need three things: **what is happening, what to do now, and when you will update them.**\n\n**To drivers** (through the channels your team uses): the site is unavailable due to a utility outage; here are nearby options; next update by a set time. Make sure the site's status is accurate so routing tools avoid it.\n\n**To the host:** a short message from you: 'The utility reports an outage in your area. Our chargers are offline until power is restored. We'll confirm when they're back and check the site after restoration.'\n\n**After major storms,** utilities restore in priority order, usually starting with critical facilities and main lines that bring back the most customers, then smaller lines and individual services [verify utility restoration plans]. Full restoration can take days. When power returns, do not assume the site is fine. Ask field service to confirm equipment status, and check lighting, signage, debris and access yourself or through a vendor before telling drivers the site is ready."
+        }
+      ],
+      "experienceMap": "At Sun Life you work across Houston, Austin and San Antonio, so you already know the market's geography, including the difference between the Houston area and the Austin and San Antonio metros. Your role as point of contact for 15+ broker partners is the communication skill outages need: clear, calm updates with a next-update time.\n\nAt Samuels & Associates you reviewed 120+ legal invoices in TimeSolv, which builds the habit of reading a bill line by line. That transfers to understanding energy vs demand charges on a utility bill.\n\n**Gap:** you have no utility or electrical training. Close it by reading the DOE AFDC overview of charging and electricity costs, pulling up the public outage maps for CenterPoint, Austin Energy and CPS Energy and bookmarking them, and reading one public commercial rate schedule from a Texas utility to see how demand charges are written.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "What does a demand charge generally bill for?",
+          "options": [
+            "Total kilowatt-hours used in the month",
+            "The highest power draw (kW) in the billing period, measured over a set interval",
+            "A flat connection fee",
+            "Late payment penalties"
+          ],
+          "answer": 1,
+          "explanation": "Demand charges generally bill the peak kW over a set interval in the billing period, separate from the energy (kWh) charge. Exact structures vary by tariff [verify]."
+        },
+        {
+          "type": "order",
+          "prompt": "A site goes dark during a thunderstorm. Order your first steps.",
+          "items": [
+            "Check whether anything is unsafe and the utility's public outage map",
+            "Escalate to field service if the outage is site-only, or log the utility outage",
+            "Update the site status and tell drivers about nearby options",
+            "Message the host with what you know and the next update time",
+            "After restoration, confirm equipment status and check the site before reopening"
+          ],
+          "explanation": "Safety and diagnosis first, then the right escalation, then drivers and host, then verify before reopening."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: A host plans to install a large HVAC unit for a new driver lounge and suggests tying it into the charging site's electrical service 'since it's right there.'",
+          "options": [
+            "Approve it to save the host money",
+            "Thank the host, explain that added load on the charging service can affect capacity and bills, and route the request to the appropriate engineering and energy teams before anything is connected",
+            "Tell the host to call the utility directly and proceed",
+            "Ask your lighting vendor to wire it"
+          ],
+          "answer": 1,
+          "explanation": "Adding load to a charging service can affect capacity and demand charges and is an engineering decision. Route it to the right teams; do not approve electrical changes yourself."
+        }
+      ],
+      "interviewNote": "Expect \"A site is down because of a utility outage. How do you handle drivers and the host?\" A strong line: \"I confirm it's the utility, make sure the site status is right so drivers are routed elsewhere, and send the host a short note with what's happening and when I'll update them. When power is back I don't just flip it to open. I confirm equipment status with field service and check lighting and access first. Covering Houston, Austin and San Antonio for Sun Life, I already know each metro has a different utility setup.\""
+    },
+    {
+      "id": "m6-l5",
+      "title": "Weather and seasonal operations across North America",
+      "minutes": 10,
+      "competencies": [
+        "propertyMgmt",
+        "dataAnalysis",
+        "vendorMgmt"
+      ],
+      "summary": "How snow, freezes, heat, hurricanes, flooding and wildfire smoke affect sites, and how to plan seasonal preventive maintenance around them.",
+      "sections": [
+        {
+          "heading": "Snow and ice",
+          "body": "In snowy markets, the plow contract is one of the most important vendor agreements you own. Write the scope to protect stalls, equipment and the driver's path:\n\n- **Where snow goes:** designated pile areas that are *not* in charging stalls, accessible stalls, against posts or cabinets, on storm drains, over cable paths or blocking sight lines and hydrants.\n- **Clear stalls and the walk path,** including the area in front of each post so drivers can reach the cable.\n- **Keep cables clear.** Plow blades and ice can damage cables and posts. Require operators to stay a set distance from equipment and to hand-shovel near posts.\n- **Triggers and timing:** plow at a set snowfall depth, and before peak hours; apply de-icer on walkways, using products that will not damage concrete or equipment [verify with the equipment manufacturer].\n- **Proof of service:** timestamped photos after each event.\n\nAfter each storm, check for cables frozen to the ground, connectors packed with ice and buried signage."
+        },
+        {
+          "heading": "Texas freezes and extreme heat",
+          "body": "**Freeze events** in Texas, such as Winter Storm Uri in February 2021, showed that a warm-climate market can face days of ice and grid emergencies. Practical prep:\n\n- Confirm the host's plan for restrooms and pipes; a burst pipe closes the amenity for weeks.\n- Line up a de-icing vendor in advance, since many Texas vendors do not own the equipment.\n- Expect drivers to arrive with cold batteries that charge slower, and more calls about 'slow chargers.'\n- Prepare outage messages, since grid conditions may lead to rolling outages.\n\n**Extreme heat** is the more frequent Texas problem:\n\n- **Shade** at the stalls and waiting areas is a major comfort and rating driver; canopies or shade structures are a common cost-share ask with hosts.\n- **Equipment derating:** power electronics generally reduce output to protect themselves at high temperatures, so charging can be slower on very hot days [verify by equipment]. Clean cabinet air filters and clear airflow help.\n- **Amenities:** water, working lounge HVAC and shaded walkways. Check host restroom and lounge cooling during summer site visits."
+        },
+        {
+          "heading": "Hurricanes and flooding",
+          "body": "Gulf Coast and Atlantic sites need a hurricane routine. Fictional practice checklist:\n\n**Before landfall (72 to 24 hours):**\n- Confirm vendor availability for debris removal and post-storm checks.\n- Secure loose items: A-frame signs, trash cans, furniture in lounges.\n- Photograph every site for a before-and-after record.\n- Share the post-storm plan and contacts with hosts.\n\n**After the storm:**\n- Do not enter flooded areas or approach equipment in standing water. Floodwater and electrical equipment are a serious hazard.\n- Equipment that was submerged needs inspection by qualified field service before use [verify manufacturer guidance].\n- Inspect for downed lights, damaged signage, debris in stalls, canopy damage and blocked access.\n- Document damage with photos for insurance and warranty claims.\n- Reopen in the app only after field service and your own checks agree the site is safe."
+        },
+        {
+          "heading": "Wildfire smoke and air quality",
+          "body": "In western markets, wildfire smoke and dust affect both people and equipment:\n\n- **People:** drivers wait outside. On poor Air Quality Index (AQI) days, the value of an indoor lounge or partner store rises. Make sure amenity hours and access are accurate.\n- **Vendors:** outdoor crews may need to reschedule or use protective equipment under applicable state rules [verify, for example Cal/OSHA wildfire smoke rules].\n- **Equipment:** heavy smoke and dust can clog cabinet air filters faster, which can contribute to heat-related derating [verify]. Increase filter checks during and after smoke events through field service.\n- **Evacuations and power shutoffs:** some utilities pre-emptively cut power during high fire risk (often called public safety power shutoffs). Treat these like planned outages: update status and warn hosts."
+        },
+        {
+          "heading": "Building a seasonal PM calendar",
+          "body": "A **preventive maintenance (PM) calendar** schedules work before the season that needs it. Fictional example for a mixed North American portfolio:\n\n- **Late summer:** lock in snow and de-icing contracts for northern sites; review last winter's tickets.\n- **Fall:** check lighting as days shorten; clear leaves from drains; confirm freeze plans with Texas hosts.\n- **Winter:** post-storm inspections; track cable and post damage from plows.\n- **Spring:** repaint striping, repair potholes and damage from winter, clean signage.\n- **Before summer:** check shade structures, cabinet airflow and filters through field service, lounge HVAC with hosts.\n- **Hurricane season (roughly June to November in the Atlantic basin):** pre-storm checklist ready by June.\n\nUse your data: if last winter's tickets show most cable damage came from one plow vendor, fix the scope or replace the vendor before the next season."
+        }
+      ],
+      "experienceMap": "At Samuels & Associates you ran **annual** RFPs and renewals for building-service vendors, including HVAC, maintenance and cleaning, across 20+ properties. Seasonal vendor planning is the same cycle: lock in the right contracts before the season that needs them. Building a contract and renewal tracker is the foundation of a PM calendar.\n\nAt Sun Life you do trend analysis on census and claims data, which maps directly to reading last season's tickets to plan this season's PM. You also live in the Texas market and know what heat and freezes do to daily life.\n\n**Gap:** you have not managed snow removal or post-storm recovery for physical sites. Close it by reading a few public snow removal scopes of work, drafting a one-page snow scope and a hurricane checklist for a fictional site, and asking a property manager contact how they handle post-storm inspections.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "Which is the best place to pile plowed snow at a charging site?",
+          "options": [
+            "In unused charging stalls",
+            "Against the power cabinets to shield them from wind",
+            "In a designated area away from stalls, equipment, drains, accessible routes and sight lines",
+            "In the accessible stall since it is used less"
+          ],
+          "answer": 2,
+          "explanation": "Snow should go in designated areas that do not block stalls, equipment, drains, accessible routes or visibility. Piling against equipment can damage it or block airflow."
+        },
+        {
+          "type": "order",
+          "prompt": "Order your hurricane response for a coastal site.",
+          "items": [
+            "Confirm vendors and contacts and share the plan with the host",
+            "Secure loose items and photograph the site before the storm",
+            "After the storm, stay clear of flooded areas and equipment",
+            "Have field service inspect equipment and do your own amenity and access check",
+            "Update the app and reopen once both checks agree the site is safe"
+          ],
+          "explanation": "Prepare, secure and document before the storm; after it, safety first, then qualified inspection plus your own checks, then reopen."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: After the first big snow of the season, three posts at a site have damaged cables and photos show snow piled against a cabinet. Your plow vendor's contract says only 'clear the lot.'",
+          "options": [
+            "Do nothing; plowing is the vendor's job",
+            "Escalate cable damage to field service, have the vendor move the pile right away, then rewrite the scope with pile locations, equipment setbacks, hand-shoveling near posts and photo proof, and track damage by vendor",
+            "Cancel the vendor immediately without talking to them",
+            "Ask the host to plow instead"
+          ],
+          "answer": 1,
+          "explanation": "Handle safety and damage first, then fix the root cause: a vague scope. Clear requirements and tracking let you hold the vendor accountable or replace them with evidence."
+        }
+      ],
+      "interviewNote": "Expect a property question like \"How would you prepare a portfolio for winter or hurricane season?\" A strong line: \"I'd build a seasonal PM calendar so contracts and checklists are in place before the season, not during it. For snow that means a scope with pile locations, setbacks from equipment and photo proof. For hurricanes, a pre-storm checklist and a post-storm inspection before reopening. At Samuels I ran annual vendor RFPs and renewals across 20+ properties, so seasonal planning is a cycle I already know.\""
+    }
+  ]
+}

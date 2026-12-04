@@ -1,0 +1,107 @@
+[
+  {
+    "id": "f701",
+    "front": "License (host agreement)",
+    "back": "Permission to use a defined area for a defined purpose. Generally personal to the licensee, does not create an interest in the land, and can often be ended on the terms written, so its termination and notice language matters most. [verify with counsel]",
+    "competency": "hostRelations",
+    "tag": "term"
+  },
+  {
+    "id": "f702",
+    "front": "Lease vs license: practical differences",
+    "back": "A lease grants a possessory interest for a term and is more likely to be recorded (often via a memorandum of lease) and paired with an SNDA so it survives a lender foreclosure. A license is usually lighter and easier to end. [verify]",
+    "competency": "hostRelations",
+    "tag": "term"
+  },
+  {
+    "id": "f703",
+    "front": "Exclusivity clause",
+    "back": "The host agrees not to allow a competing charging provider on the property, sometimes within a radius. Read the scope: all EV charging, only fast charging, or only the license area.",
+    "competency": "hostRelations",
+    "tag": "term"
+  },
+  {
+    "id": "f704",
+    "front": "Relocation clause",
+    "back": "Lets the host move the license area (for example during redevelopment), usually with notice and at the host's cost. Critical on sites where the host may renovate. [verify per agreement]",
+    "competency": "hostRelations",
+    "tag": "term"
+  },
+  {
+    "id": "f705",
+    "front": "Indemnity",
+    "back": "A promise to cover the other party's losses caused by your acts (\"hold harmless\"). Mutual indemnity is common, often excluding the other party's own negligence. [verify with counsel]",
+    "competency": "propertyMgmt",
+    "tag": "term"
+  },
+  {
+    "id": "f706",
+    "front": "Additional insured",
+    "back": "An endorsement that extends a party's liability policy to cover another named party, for example a host named as additional insured on the operator's or a vendor's general liability policy.",
+    "competency": "propertyMgmt",
+    "tag": "term"
+  },
+  {
+    "id": "f707",
+    "front": "Restoration clause",
+    "back": "Sets what must be removed and how the site must be returned at the end of the term, often with reasonable wear and tear excepted; sometimes below-grade conduit may stay. Restoration cost shapes renew vs exit decisions.",
+    "competency": "hostRelations",
+    "tag": "term"
+  },
+  {
+    "id": "f708",
+    "front": "Estoppel certificate",
+    "back": "A signed statement, often requested when a property sells or is refinanced, confirming the agreement is in force, its key terms and that no one is in default. It has legal effect, so route it to legal promptly. [verify]",
+    "competency": "hostRelations",
+    "tag": "term"
+  },
+  {
+    "id": "f709",
+    "front": "Subrogation",
+    "back": "After paying a loss, the insurer (or self-insured party) steps into the injured party's shoes to recover from whoever caused it, for example a driver's auto insurer after a charger strike. Needs good evidence captured at the scene.",
+    "competency": "siteIssues",
+    "tag": "term"
+  },
+  {
+    "id": "f710",
+    "front": "Waiver of subrogation",
+    "back": "A contract clause in which parties agree their insurers will not pursue each other for covered losses. It can limit cost recovery between host, operator and vendors. [verify per agreement]",
+    "competency": "propertyMgmt",
+    "tag": "term"
+  },
+  {
+    "id": "f711",
+    "front": "CPTED",
+    "back": "Crime Prevention Through Environmental Design: reduce crime opportunities through natural surveillance (sightlines, lighting), natural access control, territorial reinforcement and maintenance.",
+    "competency": "propertyMgmt",
+    "tag": "term"
+  },
+  {
+    "id": "f712",
+    "front": "Amenity ticket rate per 1,000 sessions",
+    "back": "Amenity tickets ÷ charging sessions × 1,000. Normalizes for traffic so a busy site and a quiet site can be compared fairly. Example: 42 ÷ 28,000 × 1,000 = 1.5.",
+    "competency": "dataAnalysis",
+    "tag": "formula"
+  },
+  {
+    "id": "f713",
+    "front": "Site health score",
+    "back": "A weighted scorecard per site, for example driver experience, asset condition, operations, host relationship and commercial health, each scored 1 to 5. Used to tier sites and spot risk early.",
+    "competency": "dataAnalysis",
+    "tag": "metric"
+  },
+  {
+    "id": "f714",
+    "front": "QBR (quarterly business review)",
+    "back": "A structured meeting with the host's decision makers: their priorities, a scorecard review, fixed and open items, opportunities, and one or two clear asks, followed by a written summary.",
+    "competency": "hostRelations",
+    "tag": "term"
+  },
+  {
+    "id": "f715",
+    "front": "Renewal pipeline (18 months)",
+    "back": "A monthly-reviewed list of every agreement with an expiration or notice date in the next 18 months, with tier, health score, intent (renew, renegotiate, relocate, exit), next step and owner.",
+    "competency": "hostRelations",
+    "tag": "term"
+  }
+]

@@ -1,9 +1,13 @@
 // Central content loader. Content lives in JSON next to this file; code only reads it.
-import type { Competency, CompetencyId, Flashcard, InterviewQuestion, Module, PlanDay, StarStory, GlossaryTerm, Phrase, Roleplay } from '../types';
+import type { Competency, CompetencyId, Flashcard, InterviewQuestion, JobSim, Module, PlanDay, StarStory, GlossaryTerm, Phrase, Roleplay } from '../types';
 import competenciesJson from './competencies.json';
 
 const moduleFiles = import.meta.glob<Module>('./modules/*.json', { eager: true, import: 'default' });
-const optional = import.meta.glob('./{flashcards,questions,stories,plan,spanish}.json', { eager: true, import: 'default' });
+const optional = import.meta.glob('./{flashcards,questions,stories,plan,spanish,jobsim}.json', { eager: true, import: 'default' });
+// Extra decks and question sets added alongside later modules (extra/flashcards-m6.json, extra/questions-m6.json, ...)
+const extraCards = import.meta.glob<Flashcard[]>('./extra/flashcards-*.json', { eager: true, import: 'default' });
+const extraQuestions = import.meta.glob<InterviewQuestion[]>('./extra/questions-*.json', { eager: true, import: 'default' });
+const flat = <T,>(files: Record<string, T[]>) => Object.keys(files).sort().flatMap((k) => files[k]);
 
 export const competencies = competenciesJson as Competency[];
 export const competencyName = (id: CompetencyId) => competencies.find((c) => c.id === id)?.name ?? id;
@@ -12,8 +16,9 @@ export const modules: Module[] = Object.values(moduleFiles).sort((a, b) => a.num
 export const allLessons = modules.flatMap((m) => m.lessons.map((l) => ({ ...l, moduleId: m.id, moduleTitle: m.title })));
 export const findLesson = (id: string) => allLessons.find((l) => l.id === id);
 
-export const flashcards = (optional['./flashcards.json'] ?? []) as Flashcard[];
-export const questions = (optional['./questions.json'] ?? []) as InterviewQuestion[];
+export const flashcards = [...((optional['./flashcards.json'] ?? []) as Flashcard[]), ...flat(extraCards)];
+export const questions = [...((optional['./questions.json'] ?? []) as InterviewQuestion[]), ...flat(extraQuestions)];
+export const jobsim = (optional['./jobsim.json'] ?? null) as JobSim | null;
 export const defaultStories = (optional['./stories.json'] ?? []) as StarStory[];
 export const plan = (optional['./plan.json'] ?? []) as PlanDay[];
 export const spanish = (optional['./spanish.json'] ?? { glossary: [], phrases: [], roleplays: [] }) as {

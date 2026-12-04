@@ -1,4 +1,6 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { AnswerBox, GradeView } from '../../components/AnswerBox';
+import { aiAvailable, gradeWritten, interviewRequest, type GradeResult } from '../../lib/ai';
 import { Button, Card, Markdown, Page, Pill } from '../../components/ui';
 import { fmtSec, useCountdown } from '../../components/Timer';
 import { competencyName, questions } from '../../content';
@@ -13,9 +15,31 @@ function Drill({ q, onNext }: { q: InterviewQuestion; onNext: () => void }) {
   const [reveal, setReveal] = useState(false);
   const timer = useCountdown(q.type === 'technical' ? 180 : 120);
   const prev = progress.questions[q.id];
-  const rate = (n: number) => {
+  const rate = (n: number, next = true) => {
     update((p, day) => addXp({ ...p, questions: { ...p.questions, [q.id]: { rating: n, at: new Date().toISOString() } } }, prev ? 5 : 15, day));
-    onNext();
+    if (next) onNext();
+  };
+  const [ai, setAi] = useState(false);
+  useEffect(() => {
+    aiAvailable().then(setAi);
+  }, []);
+  const [text, setText] = useState('');
+  const [grade, setGrade] = useState<GradeResult | null>(null);
+  const [busy, setBusy] = useState(false);
+  const ctl = useRef<AbortController | null>(null);
+  const gradeIt = async () => {
+    setBusy(true);
+    timer.pause();
+    ctl.current = new AbortController();
+    const g = await gradeWritten(interviewRequest(q, text), [], ctl.current.signal);
+    setBusy(false);
+    if (g.gradedBy !== 'claude') {
+      setAi(false);
+      return;
+    }
+    setGrade(g);
+    setReveal(true);
+    rate(Math.max(1, Math.round((g.score / 20) * 10) / 10), false);
   };
   return (
     <Card>
@@ -30,6 +54,26 @@ function Drill({ q, onNext }: { q: InterviewQuestion; onNext: () => void }) {
         {timer.running ? <Button variant="secondary" onClick={timer.pause}>Pause</Button> : <Button variant="secondary" onClick={timer.start}>{timer.elapsed ? 'Resume' : 'Start timer'}</Button>}
         <span className="text-xs text-slate-500">Aim for 90 to 120 seconds</span>
       </div>
+      {ai && !grade && (
+        <div className="mt-4">
+          <div className="mb-1 text-sm font-semibold text-slate-600">Mock interviewer: answer out loud with Dictate, or type it</div>
+          <AnswerBox value={text} onChange={setText} minWords={80} maxWords={350} rows={7} disabled={busy} placeholder="Say or type your answer as you would in the interview…" />
+          {busy ? (
+            <div className="mt-2 flex gap-2">
+              <div className="flex-1 rounded-xl bg-brand-50 p-3 text-center text-sm text-brand-800">The interviewer is scoring your answer…</div>
+              <Button variant="secondary" onClick={() => ctl.current?.abort()}>Stop</Button>
+            </div>
+          ) : (
+            <Button className="mt-2 w-full" disabled={text.trim().split(/\s+/).length < 20} onClick={gradeIt}>Grade my answer</Button>
+          )}
+        </div>
+      )}
+      {grade && (
+        <div className="mt-4">
+          <GradeView g={grade} />
+          <Button className="mt-2 w-full" onClick={onNext}>Next question ›</Button>
+        </div>
+      )}
       {!reveal ? (
         <Button className="mt-4 w-full" variant="secondary" onClick={() => { setReveal(true); timer.pause(); }}>Reveal a strong answer</Button>
       ) : (
@@ -41,13 +85,15 @@ function Drill({ q, onNext }: { q: InterviewQuestion; onNext: () => void }) {
           </ul>
         </div>
       )}
-      <div className="mt-4 text-sm font-semibold text-slate-600">How did your answer go?</div>
+      {!grade && <>
+      <div className="mt-4 text-sm font-semibold text-slate-600">{ai ? 'Or rate yourself:' : 'How did your answer go?'}</div>
       <div className="mt-1.5 grid grid-cols-5 gap-1.5">
         {[1, 2, 3, 4, 5].map((n) => (
           <button key={n} onClick={() => rate(n)} className="min-h-11 rounded-xl border border-slate-300 bg-white text-base font-semibold active:bg-brand-50">{n}</button>
         ))}
       </div>
       <div className="mt-1 flex justify-between text-[11px] text-slate-400"><span>Rambled / blank</span><span>Crisp, specific, with numbers</span></div>
+      </>}
     </Card>
   );
 }

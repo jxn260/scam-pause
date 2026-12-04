@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Button, Card, Choice, Page, Pill, Section } from '../../components/ui';
+import { Button, Card, Choice, Page, Pill, Section, ConfirmButton } from '../../components/ui';
 import { competencies, competencyName, defaultStories } from '../../content';
 import { useStories } from '../../hooks';
 import { storyCoverage } from '../../lib/activities';
@@ -94,7 +94,7 @@ export default function StoryBuilder() {
           ))}
         </div>
       </Section>
-      <Button variant="ghost" className="w-full" onClick={() => confirm('Reset all stories to the original drafts?') && update((p) => ({ ...p, stories: defaultStories }))}>Reset to original drafts</Button>
+      <ConfirmButton className="w-full" confirmText="Tap again to overwrite your edits" onConfirm={() => update((p) => ({ ...p, stories: defaultStories }))}>Reset to original drafts</ConfirmButton>
     </Page>
   );
 }

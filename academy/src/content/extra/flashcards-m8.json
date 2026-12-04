@@ -1,0 +1,107 @@
+[
+  {
+    "id": "f801",
+    "front": "SUMIFS / COUNTIFS",
+    "back": "Add or count rows that meet every listed condition, in range-then-criteria pairs. Example: =COUNTIFS(Tickets!C:C,\"Lighting\",Tickets!H:H,\"Met\") counts lighting tickets that met target.",
+    "competency": "dataAnalysis",
+    "tag": "formula"
+  },
+  {
+    "id": "f802",
+    "front": "SLA attainment in a spreadsheet",
+    "back": "=COUNTIFS(C:C,\"Lighting\",H:H,\"Met\")/COUNTIFS(C:C,\"Lighting\",H:H,\"<>Open\"). Met divided by resolved; open tickets go in backlog aging instead.",
+    "competency": "dataAnalysis",
+    "tag": "formula"
+  },
+  {
+    "id": "f803",
+    "front": "XLOOKUP",
+    "back": "Exact-match lookup that joins tables on an ID. =XLOOKUP(B2,Sites!A:A,Sites!B:B,\"Not found\") pulls the site name for a ticket's SiteID. Fallback: INDEX/MATCH with 0.",
+    "competency": "dataAnalysis",
+    "tag": "formula"
+  },
+  {
+    "id": "f804",
+    "front": "Pivot table",
+    "back": "Summarizes rows into a grid. For tickets: SiteName as rows, Category as columns, count of TicketID as values, Market as a filter.",
+    "competency": "dataAnalysis",
+    "tag": "term"
+  },
+  {
+    "id": "f805",
+    "front": "NETWORKDAYS vs calendar hours",
+    "back": "=NETWORKDAYS(start,end) counts weekdays inclusive of both dates (same day = 1). Calendar hours = (end - start) x 24. Use whichever clock the SLA defines.",
+    "competency": "dataAnalysis",
+    "tag": "formula"
+  },
+  {
+    "id": "f806",
+    "front": "GROUP BY",
+    "back": "SQL clause that collapses rows into one row per group so aggregates (COUNT, SUM, AVG) work. Every non-aggregated SELECT column must be in GROUP BY.",
+    "competency": "dataAnalysis",
+    "tag": "term"
+  },
+  {
+    "id": "f807",
+    "front": "HAVING vs WHERE",
+    "back": "WHERE filters rows before grouping; HAVING filters groups after. HAVING COUNT(id) >= 3 keeps site and category pairs with 3 or more tickets.",
+    "competency": "dataAnalysis",
+    "tag": "formula"
+  },
+  {
+    "id": "f808",
+    "front": "JOIN vs LEFT JOIN",
+    "back": "JOIN returns only matching rows. sites LEFT JOIN tickets keeps every site, so zero-ticket sites appear with a count of 0.",
+    "competency": "dataAnalysis",
+    "tag": "term"
+  },
+  {
+    "id": "f809",
+    "front": "CASE WHEN for SLA met",
+    "back": "SUM(CASE WHEN resolved_at <= opened_at + INTERVAL '48 hours' THEN 1 ELSE 0 END) counts tickets within target (PostgreSQL syntax).",
+    "competency": "dataAnalysis",
+    "tag": "formula"
+  },
+  {
+    "id": "f810",
+    "front": "LAG window function",
+    "back": "Returns a value from the previous row in a partition. LAG(opened_at) OVER (PARTITION BY site_id, category ORDER BY opened_at) finds the prior ticket to flag repeats.",
+    "competency": "dataAnalysis",
+    "tag": "formula"
+  },
+  {
+    "id": "f811",
+    "front": "Leading vs lagging indicator",
+    "back": "Lagging = the result (SLA attainment, complaints). Leading = moves first and can be acted on (overdue PM, tickets near breach, renewals due with no conversation).",
+    "competency": "dataAnalysis",
+    "tag": "metric"
+  },
+  {
+    "id": "f812",
+    "front": "Per-1,000 normalization",
+    "back": "Rate = tickets / sessions x 1,000. Fictional: 18 tickets / 7,200 sessions = 2.5 per 1,000. Set a minimum session volume before ranking sites.",
+    "competency": "dataAnalysis",
+    "tag": "formula"
+  },
+  {
+    "id": "f813",
+    "front": "SLA clock definition",
+    "back": "Write down clock start (report received), clock stop (fix verified), pauses (with reason codes), and calendar vs business hours before reporting.",
+    "competency": "customerExperience",
+    "tag": "metric"
+  },
+  {
+    "id": "f814",
+    "front": "CMMS",
+    "back": "Computerized maintenance management system: asset register, work orders, PM schedules, vendor assignment and completion records. Generic category, not a specific product.",
+    "competency": "propertyMgmt",
+    "tag": "term"
+  },
+  {
+    "id": "f815",
+    "front": "30/60/90-day plan",
+    "back": "Learn (portfolio, hosts, vendors, baseline) / stabilize (backlog, rhythm, quick wins) / improve (PM calendar, renewal pipeline, one measured campaign).",
+    "competency": "interview",
+    "tag": "term"
+  }
+]

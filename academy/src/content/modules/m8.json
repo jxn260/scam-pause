@@ -1,0 +1,365 @@
+{
+  "id": "m8",
+  "number": 8,
+  "title": "Tools, analytics & operating rhythm",
+  "description": "The hands-on toolkit and weekly cadence of a market asset manager: spreadsheet formulas and SQL for ticket data, dashboard and KPI design, a sample operating week with travel, and a 30/60/90-day plan. All examples use fictional practice data, and no company-specific internal tools are named.",
+  "lessons": [
+    {
+      "id": "m8-l1",
+      "title": "Spreadsheet skills for asset managers",
+      "minutes": 10,
+      "competencies": [
+        "dataAnalysis",
+        "siteIssues"
+      ],
+      "summary": "Build a ticket workbook that answers SLA, site and category questions in minutes with SUMIFS, COUNTIFS, XLOOKUP, pivots, date math, conditional formatting and validation.",
+      "sections": [
+        {
+          "heading": "Set up the workbook once (fictional practice data)",
+          "body": "Most market-level analysis still starts in a spreadsheet: an export from the ticketing or work-order system, a site list, and a few formulas. Module 3 covered the SLA and Pareto math. This lesson is about producing those numbers quickly and repeatably, so the Monday report takes 20 minutes instead of half a day.\n\nUse two sheets. Every example below is **fictional practice data**.\n\n- **Tickets** sheet: A TicketID, B SiteID, C Category, D Opened (date and time), E Resolved (date and time, blank if open), F Hours, G TargetHrs, H Status.\n- **Sites** sheet: A SiteID, B SiteName, C Host, D Market.\n- **Hours to resolve (F2):** =IF(E2=\"\",\"\",(E2-D2)*24)\n- **Status (H2):** =IF(E2=\"\",\"Open\",IF(F2<=G2,\"Met\",\"Missed\"))\n\nSpreadsheets store dates as day counts, so subtracting two timestamps gives days and multiplying by 24 gives hours. Keep one row per ticket, one header row, no merged cells and no subtotals inside the data. Format the range as a table (Excel) or use whole-column references so new rows are picked up automatically."
+        },
+        {
+          "heading": "SUMIFS, COUNTIFS and AVERAGEIFS: SLA by category",
+          "body": "The *IFS family adds or counts rows that meet every condition you list. Arguments come in pairs: a range to test, then the condition. Put the category in a cell (here J2) and the week start date in K1 so the formulas copy down a summary table.\n\n- **Resolved lighting tickets:** =COUNTIFS(Tickets!C:C,J2,Tickets!H:H,\"<>Open\")\n- **Met target:** =COUNTIFS(Tickets!C:C,J2,Tickets!H:H,\"Met\")\n- **SLA attainment:** =IFERROR(COUNTIFS(Tickets!C:C,J2,Tickets!H:H,\"Met\")/COUNTIFS(Tickets!C:C,J2,Tickets!H:H,\"<>Open\"),\"\")\n- **Total resolution hours:** =SUMIFS(Tickets!F:F,Tickets!C:C,J2)\n- **Average hours:** =AVERAGEIFS(Tickets!F:F,Tickets!C:C,J2,Tickets!H:H,\"<>Open\")\n- **Opened this week:** =COUNTIFS(Tickets!C:C,J2,Tickets!D:D,\">=\"&$K$1,Tickets!D:D,\"<\"&$K$1+7)\n\nTwo details trip people up. Comparison operators go inside quotes and join to a cell with &, as in \">=\"&$K$1. And IFERROR stops a #DIV/0! when a category had no resolved tickets that week. Averages hide outliers, so pair the average with a median: in Microsoft 365 or Google Sheets, =MEDIAN(FILTER(Tickets!F2:F2000,Tickets!C2:C2000=J2,Tickets!H2:H2000<>\"Open\")) works [verify for your spreadsheet version].\n\n**Fictional check:** lighting has 5 tickets this week: 3 Met, 1 Missed, 1 Open. Attainment is 3 / (3 + 1) = **75%**. The open ticket is excluded from attainment but belongs in backlog aging."
+        },
+        {
+          "heading": "XLOOKUP and pivots: tickets by site and category",
+          "body": "Ticket exports usually carry a site ID, not a name or market. Join them with a lookup in new columns on the Tickets sheet:\n\n- **Site name (I2):** =XLOOKUP(B2,Sites!A:A,Sites!B:B,\"Not found\")\n- **Market (J2):** =XLOOKUP(B2,Sites!A:A,Sites!D:D,\"Not found\")\n- **Older Excel fallback:** =IFERROR(INDEX(Sites!B:B,MATCH(B2,Sites!A:A,0)),\"Not found\")\n\nXLOOKUP does an exact match by default, and the fourth argument replaces #N/A with readable text. It is available in Microsoft 365, Excel 2021 and later, and Google Sheets [verify]. Filter on \"Not found\" after every refresh: each one is a ticket tied to a site ID missing from your site list, which is a data problem to fix at the source.\n\nThen build a **pivot table** from the Tickets range:\n\n1. Rows: SiteName. Columns: Category. Values: Count of TicketID.\n2. Add Market as a filter (or slicer) so one pivot serves every submarket.\n3. Add a second value, Average of Hours, or switch counts to \"% of row total\" to see each site's category mix.\n4. Sort sites by grand total, largest first, and refresh the pivot after pasting new data.\n\nThe site by category grid is where patterns jump out: a fictional site with 9 of 14 tickets in access/gate is a different problem from a site spread evenly across categories."
+        },
+        {
+          "heading": "Date math: calendar hours vs business days",
+          "body": "Your SLA definition decides the formula. Two clocks, two formulas:\n\n- **Calendar hours** count every hour: =(E2-D2)*24\n- **Business days** use NETWORKDAYS, which counts weekdays between two dates and can skip a holiday list: =NETWORKDAYS(D2,E2,Holidays!A:A)\n- **Non-standard weekends:** NETWORKDAYS.INTL lets you choose which days count as the weekend.\n\n**Fictional example:** a ticket opens Friday at 5:00 pm and closes Monday at 9:00 am.\n\n- Calendar hours: 7 (Friday) + 48 (weekend) + 9 (Monday) = **64 hours**, a miss against a 48-hour target.\n- =NETWORKDAYS(D2,E2) returns **2**, because it counts both Friday and Monday and ignores time of day.\n- Business days elapsed is therefore =NETWORKDAYS(D2,E2)-1, which gives **1**, inside a 2-business-day target.\n\nSame ticket, opposite verdicts. NETWORKDAYS counts whole days inclusive of the start and end dates, so a ticket opened and closed on the same weekday returns 1, not 0. True business-hours math (for example 8 am to 6 pm on weekdays only) needs a longer formula or a system that supports business calendars. Write down which clock you use and use it everywhere."
+        },
+        {
+          "heading": "Conditional formatting and data validation",
+          "body": "**Conditional formatting** makes breaches visible without reading every row. Select A2:J2000 and add custom formula rules (the $ locks the column so the rule reads each row):\n\n- **Open and past target (red):** =AND($E2=\"\",(NOW()-$D2)*24>$G2)\n- **Closed late (amber):** =$H2=\"Missed\"\n- **Open and due within 4 hours (yellow):** =AND($E2=\"\",(NOW()-$D2)*24>$G2-4)\n\nOrder the rules so red sits above yellow. NOW() recalculates whenever the sheet does, so the colors age with the queue.\n\n**Data validation** keeps bad data out in the first place:\n\n- Category: a drop-down list from a named range of your stable categories, so \"Lighting\", \"lighting\" and \"Lights\" never split one count three ways.\n- Priority: a list of P1, P2, P3, P4.\n- Resolved date: a custom rule =OR(E2=\"\",E2>=D2) so nobody can close a ticket before it opened.\n- SiteID: a list pointing at Sites!A:A, so every ticket maps to a real site.\n\nFive minutes of validation saves hours of cleanup before every report."
+        }
+      ],
+      "experienceMap": "At Sun Life you automated a pricing and reporting workflow that cut SLA turnaround from 72 hours to 24-48 hours, and you run trend analysis on census and claims data across 30+ accounts. Those are the same moves: join tables on an ID, count and average by group, and flag what is late. At Samuels & Associates your contract and renewal tracker was a validation and conditional-formatting problem in disguise: date columns, drop-downs and highlights for upcoming renewals. The new part is timestamps and SLA clocks. Rebuild this fictional workbook once from scratch so you can describe each formula without notes.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "Fictional data: the Tickets sheet has 6 lighting rows with Status Met, Met, Missed, Met, Open, Missed. What does =COUNTIFS(C:C,\"Lighting\",H:H,\"Met\")/COUNTIFS(C:C,\"Lighting\",H:H,\"<>Open\") return?",
+          "options": [
+            "50%",
+            "60%",
+            "75%",
+            "#DIV/0!"
+          ],
+          "answer": 1,
+          "explanation": "3 Met divided by 5 resolved (Met plus Missed, excluding the open ticket) is 60%. The open ticket belongs in backlog aging, not attainment."
+        },
+        {
+          "type": "order",
+          "prompt": "Put the steps for turning a raw ticket export into a site by category view in a sensible order.",
+          "items": [
+            "Paste the export into the Tickets sheet with one row per ticket",
+            "Add XLOOKUP columns for site name and market",
+            "Filter for \"Not found\" and fix missing site IDs",
+            "Build the pivot: SiteName rows, Category columns, count of TicketID",
+            "Sort by total and apply the market filter"
+          ],
+          "explanation": "Clean, joined data comes first. Fixing unmatched IDs before pivoting stops tickets from silently disappearing into a blank row."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: a vendor disputes a missed SLA. The ticket opened Friday 4:00 pm and closed Monday 10:00 am. The contract says \"resolve within 2 business days\". Your report used =(E2-D2)*24 against a 48-hour target. What do you do?",
+          "options": [
+            "Keep the miss, because 66 hours is more than 48",
+            "Recalculate on the contract's clock: =NETWORKDAYS(D2,E2)-1 gives 1 business day, so it was met; fix the report so this vendor's SLA uses business days",
+            "Split the difference and call it half met",
+            "Remove the ticket from the report"
+          ],
+          "answer": 1,
+          "explanation": "The measure has to match the agreed definition. On business days the ticket was met. The fix is to align the formula with the contract, not to argue the number."
+        }
+      ],
+      "interviewNote": "If asked about your tools, be specific rather than saying you are \"strong in Excel\". A line you could use: \"I'd keep one tickets tab and one sites tab, join them with XLOOKUP, use COUNTIFS for SLA attainment by category, and make sure the clock in my formula matches the clock in the SLA, because calendar hours and business days can flip a vendor from miss to met.\""
+    },
+    {
+      "id": "m8-l2",
+      "title": "SQL basics for ticket data",
+      "minutes": 10,
+      "competencies": [
+        "dataAnalysis"
+      ],
+      "summary": "Read and write the handful of SQL patterns that answer most ticket questions: filter, group, join, flag SLA met, and spot repeats.",
+      "sections": [
+        {
+          "heading": "Why SQL, and the practice schema",
+          "body": "Spreadsheets slow down past a few hundred thousand rows and break when several people need the same numbers. Many operations teams therefore keep ticket and site data in a database or warehouse and query it with SQL, or through a BI tool that writes SQL for you. You do not need to be an engineer. You need to read a query, write simple ones, and ask an analyst precise questions.\n\nAll examples use a **fictional schema**:\n\n- **tickets**(id, site_id, category, opened_at, resolved_at, priority). resolved_at is NULL while a ticket is open.\n- **sites**(id, name, host, market).\n\nDialects differ in date functions. Examples use PostgreSQL syntax; in other databases the interval and date-difference functions change [verify for your database]. One rendering note: COUNT(id) is used instead of the more common star form, which counts every row; on a primary key the result is the same."
+        },
+        {
+          "heading": "SELECT, WHERE, ORDER BY",
+          "body": "**Q1. What is open right now, oldest first?**\n\nSELECT id, site_id, category, priority, opened_at FROM tickets WHERE resolved_at IS NULL ORDER BY opened_at ASC;\n\nUse IS NULL, never = NULL, which matches nothing.\n\n**Q2. Which P1 tickets opened in November are still open?**\n\nSELECT id, site_id, category, opened_at FROM tickets WHERE priority = 'P1' AND resolved_at IS NULL AND opened_at >= '2026-11-01' AND opened_at < '2026-12-01' ORDER BY opened_at;\n\nThe half-open date range (greater than or equal to the first day, less than the next month's first day) catches every timestamp on November 30 without guessing at 23:59:59."
+        },
+        {
+          "heading": "GROUP BY, HAVING and JOIN",
+          "body": "**Q3. What is the category mix this month (the Pareto input)?**\n\nSELECT category, COUNT(id) AS tickets FROM tickets WHERE opened_at >= '2026-11-01' AND opened_at < '2026-12-01' GROUP BY category ORDER BY tickets DESC;\n\nEvery column in SELECT must either be in GROUP BY or be inside an aggregate such as COUNT, SUM or AVG.\n\n**Q4. Which site and category pairs had 3 or more tickets since September?**\n\nSELECT site_id, category, COUNT(id) AS n FROM tickets WHERE opened_at >= '2026-09-01' GROUP BY site_id, category HAVING COUNT(id) >= 3 ORDER BY n DESC;\n\n**WHERE filters rows before grouping; HAVING filters groups after.** You cannot put COUNT in a WHERE clause.\n\n**Q5. How many tickets did each site in each market get?**\n\nSELECT s.market, s.name, COUNT(t.id) AS tickets FROM tickets t JOIN sites s ON s.id = t.site_id WHERE t.opened_at >= '2026-11-01' GROUP BY s.market, s.name ORDER BY s.market, tickets DESC;\n\n**Q6. Which sites had zero tickets?** An inner JOIN drops them; a LEFT JOIN keeps every site:\n\nSELECT s.name, COUNT(t.id) AS tickets FROM sites s LEFT JOIN tickets t ON t.site_id = s.id AND t.opened_at >= '2026-11-01' GROUP BY s.name ORDER BY tickets ASC;\n\nThe date condition sits in the ON clause on purpose. In WHERE, it would remove the empty rows and turn the LEFT JOIN back into an inner join."
+        },
+        {
+          "heading": "CASE WHEN for SLA met, and averages",
+          "body": "**Q7. What share of resolved tickets met a 48-hour target, by priority?**\n\nSELECT priority, COUNT(id) AS resolved, SUM(CASE WHEN resolved_at <= opened_at + INTERVAL '48 hours' THEN 1 ELSE 0 END) AS met, ROUND(100.0 * SUM(CASE WHEN resolved_at <= opened_at + INTERVAL '48 hours' THEN 1 ELSE 0 END) / COUNT(id), 1) AS pct_met FROM tickets WHERE resolved_at IS NOT NULL GROUP BY priority ORDER BY priority;\n\nCASE turns each row into a 1 or 0, so SUM counts the hits. Multiplying by 100.0 forces decimal division; with whole numbers some databases would return 0. Real SLAs usually differ by priority, so a production version would put the target in the CASE (WHEN priority = 'P1' AND ...) or join to a small targets table.\n\n**Q8. What is the average resolution time by category, in hours?**\n\nSELECT category, ROUND(AVG(EXTRACT(EPOCH FROM (resolved_at - opened_at)) / 3600)::numeric, 1) AS avg_hours FROM tickets WHERE resolved_at IS NOT NULL GROUP BY category ORDER BY avg_hours DESC;\n\nEXTRACT(EPOCH ...) turns the time difference into seconds; dividing by 3600 gives hours. Pair it with a median (PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY ...) in PostgreSQL [verify]) because a few long tickets drag the average."
+        },
+        {
+          "heading": "Window functions for repeat tickets (high level)",
+          "body": "A window function looks at related rows without collapsing them into one group. LAG returns a value from the previous row in a defined order, which is exactly what a repeat check needs.\n\n**Q9. Which tickets repeat the same category at the same site within 30 days?**\n\nSELECT id, site_id, category, opened_at, prev_opened_at FROM (SELECT id, site_id, category, opened_at, LAG(opened_at) OVER (PARTITION BY site_id, category ORDER BY opened_at) AS prev_opened_at FROM tickets) x WHERE prev_opened_at IS NOT NULL AND opened_at - prev_opened_at <= INTERVAL '30 days' ORDER BY site_id, opened_at;\n\nRead it inside out: PARTITION BY splits rows into one queue per site and category, ORDER BY lines them up in time, and LAG fetches the previous ticket's open time. The outer query keeps rows where the gap is 30 days or less. Related functions: ROW_NUMBER numbers tickets within each site, and COUNT(id) OVER (PARTITION BY site_id) shows each site's total next to every row.\n\nLogical order of a query, which helps when debugging:\n\n1. FROM and JOIN pick and combine tables.\n2. WHERE filters rows.\n3. GROUP BY forms groups.\n4. HAVING filters groups.\n5. SELECT computes columns, then ORDER BY sorts the result."
+        }
+      ],
+      "experienceMap": "Your census and claims trend analysis at Sun Life was GROUP BY thinking: count and average by group, compare periods, explain the outliers. Your reporting automation there joined data from more than one source into one output, which is what a JOIN does. Your Samuels renewal tracker answered \"which agreements expire in the next 90 days\", a WHERE with a date range. If you have not written SQL day to day, say so honestly, then show you can read Q5 and Q7 aloud and explain them. Practise by typing these nine queries into any free SQL sandbox with a few fictional rows.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "Fictional: you want only sites with more than 10 tickets in November. Which query is correct?",
+          "options": [
+            "SELECT site_id, COUNT(id) FROM tickets WHERE COUNT(id) > 10 GROUP BY site_id;",
+            "SELECT site_id, COUNT(id) FROM tickets WHERE opened_at >= '2026-11-01' AND opened_at < '2026-12-01' GROUP BY site_id HAVING COUNT(id) > 10;",
+            "SELECT site_id, COUNT(id) FROM tickets GROUP BY site_id ORDER BY COUNT(id) > 10;",
+            "SELECT site_id, category, COUNT(id) FROM tickets HAVING COUNT(id) > 10;"
+          ],
+          "answer": 1,
+          "explanation": "Row filters (the date range) go in WHERE; filters on aggregates go in HAVING after GROUP BY. The first option puts an aggregate in WHERE, and the last option selects category without grouping by it."
+        },
+        {
+          "type": "order",
+          "prompt": "Put the clauses in the order the database logically processes them.",
+          "items": [
+            "FROM / JOIN",
+            "WHERE",
+            "GROUP BY",
+            "HAVING",
+            "SELECT and ORDER BY"
+          ],
+          "explanation": "Rows are gathered and filtered, then grouped, then groups are filtered, then output columns are computed and sorted. That is why WHERE cannot see a COUNT and HAVING can."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: an analyst sends a \"tickets by site\" report with 41 sites. Your site list has 46. The query used JOIN sites s ON s.id = t.site_id. What is the most likely explanation and fix?",
+          "options": [
+            "Five sites were deleted from the database",
+            "The inner join drops sites with no tickets; use sites LEFT JOIN tickets and COUNT(t.id) so zero-ticket sites show as 0",
+            "The report double-counted tickets",
+            "GROUP BY removes duplicates, so it is correct"
+          ],
+          "answer": 1,
+          "explanation": "Inner joins only return matches. Five quiet sites are good news you want to see, so start from sites and LEFT JOIN tickets."
+        }
+      ],
+      "interviewNote": "You may get a whiteboard question like \"How would you find sites with repeat issues?\" Talk through the logic, not just the syntax. A line you could use: \"I'd join tickets to sites, group by site and category with a HAVING count of three or more for the period, and for true repeats I'd use a LAG window over site and category to flag anything reopened within 30 days.\""
+    },
+    {
+      "id": "m8-l3",
+      "title": "Dashboards and KPI design",
+      "minutes": 9,
+      "competencies": [
+        "dataAnalysis",
+        "customerExperience",
+        "siteIssues"
+      ],
+      "summary": "Design a weekly market dashboard with precise SLA definitions, normalized rates, a few leading indicators and built-in data quality checks.",
+      "sections": [
+        {
+          "heading": "Leading vs lagging indicators",
+          "body": "A **lagging indicator** tells you how you did: SLA attainment last week, median time to resolution, driver complaints per 1,000 sessions, host renewals this year. It is the scoreboard, and it is what leadership asks about.\n\nA **leading indicator** moves before the result and can still be acted on: open tickets already within 12 hours of breach, preventative maintenance (PM) tasks overdue, vendor acknowledgment time, sites not visited in 90 days, host agreements within 180 days of expiry with no renewal conversation logged.\n\nA good market dashboard pairs them. If PM completion drops from 95% to 70% this month, expect lighting and cleanliness tickets to rise next month. If you only watch the lagging number, you learn about the problem after drivers do.\n\nRule of thumb: for every lagging KPI on the page, ask \"what would warn me two weeks earlier?\" and put that next to it."
+        },
+        {
+          "heading": "Define the SLA so nobody can argue with it",
+          "body": "Most SLA disputes are definition disputes. Write these down before you build a chart. Everything below is a **practice template**; the team's real definitions come from its own SLAs [verify].\n\n- **Clock start:** when the first report is received in the system, not when someone triages it. Otherwise slow triage is invisible.\n- **Clock stop:** when the fix is verified (photo, vendor completion note checked, listing confirmed live), not when a vendor says \"done\". A separate response SLA can measure time to acknowledgment.\n- **Pauses:** whether the clock stops while waiting on something outside your control, such as host access, a permit or a back-ordered part. Pauses are legitimate but easy to abuse, so require a reason code and report paused hours separately.\n- **Calendar vs business hours:** a safety issue at 10 pm on Saturday cannot wait for Monday, so urgent categories usually run on calendar hours, while cosmetic work may run on business days. Which applies is set by each agreement [verify].\n- **Reopens:** a ticket reopened within a set window (often 7 to 30 days [verify]) counts as the original ticket's miss, not a fresh ticket with a new clock.\n- **Denominator:** attainment counts tickets that closed in the period; open tickets past target show up in backlog aging."
+        },
+        {
+          "heading": "Normalize, and avoid vanity metrics",
+          "body": "Module 3 introduced tickets per 1,000 sessions. Use it as the default unit for any site comparison: rate = tickets / sessions x 1,000. Three refinements make it trustworthy:\n\n- **Set a minimum volume.** Fictional: a new site with 2 tickets and 400 sessions shows 5.0 per 1,000, above an older site at 18 tickets and 7,200 sessions (2.5 per 1,000). With 400 sessions, one ticket moves the rate by 2.5. Rank only sites above a floor, such as 1,000 sessions in the period, and list the rest separately.\n- **Match the period.** Tickets and sessions must cover the same dates and the same site list.\n- **Normalize the right thing.** Lighting tickets may be better normalized by night-time sessions, and amenity tickets by sessions at sites that have that amenity.\n\n**Vanity metrics** look good and change nothing:\n\n- *Tickets closed* rises when volume rises, which may mean the market is getting worse.\n- *Percent acknowledged* is near 100% if acknowledgment is an automatic email.\n- *Average resolution time* alone hides a tail of tickets open for weeks; show median and 90th percentile.\n- *Raw ticket counts by site* mostly measure how busy a site is.\n\nTest any metric with one question: if this number moved, what would I do differently on Monday?"
+        },
+        {
+          "heading": "Data quality checks before you publish",
+          "body": "Run these every week before the dashboard goes out. Each one is a query or a filter:\n\n1. Resolved earlier than opened, or resolution under 5 minutes (likely bulk closes or test tickets).\n2. Blank or retired category values, and tickets with no site or an unknown site ID.\n3. Duplicates: same site, same category, opened within an hour, near-identical text. Merge them, so one dark lot is not five tickets.\n4. Sessions missing for any site in the period, which would make its rate look like zero or infinity.\n5. Week-over-week totals that jump more than, say, 50% with no known cause, which usually signals a definition or export change.\n\nAdd a short **data notes** line to every dashboard (\"2 duplicate tickets merged; Site 14 sessions missing, excluded from rates\"). It costs one sentence and protects your credibility the first time someone challenges a number."
+        },
+        {
+          "heading": "A sample weekly market dashboard (fictional layout)",
+          "body": "Designed for one phone screen or one slide, top to bottom:\n\n- **Header:** market, week dates, data cut time, owner.\n- **Five KPI tiles with target and arrow vs last week:** SLA attainment, median hours to resolution, open tickets past target, tickets per 1,000 sessions, 30-day repeat rate.\n- **Leading row:** tickets due within 12 hours, PM tasks overdue, vendor acknowledgment median, host renewals due in 180 days.\n- **8 to 12 week trend line** of attainment and rate, with the target as a flat line.\n- **Pareto bar** of this week's categories with cumulative percent.\n- **Site watchlist:** top 5 sites by rate above the volume floor, with the main category and next action.\n- **Vendor scorecard:** tickets, attainment and repeat rate per vendor.\n- **Actions:** three decisions or asks, each with an owner and date.\n- **Data notes:** exclusions and definition changes.\n\nIf a reader can only look for 30 seconds, the tiles and the actions should tell them everything."
+        }
+      ],
+      "experienceMap": "You have lived the definition problem: when you cut Sun Life turnaround from 72 hours to 24-48 hours, the result only meant something because start and stop points were clear. Your census and claims trend work across 30+ accounts taught you to compare like with like, which is normalization. At Samuels, tracking 150+ vendor agreements and renewals is a leading indicator habit: you watched expiry dates before they became problems. The gap is physical-site KPIs, so memorize the five tiles above and be ready to define each one precisely.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "Which of these is a leading indicator for next month's lighting tickets?",
+          "options": [
+            "Last month's lighting SLA attainment",
+            "Number of lighting tickets closed last week",
+            "Percent of scheduled lighting PM inspections completed this month",
+            "Median lighting resolution time last quarter"
+          ],
+          "answer": 2,
+          "explanation": "PM completion happens before failures and can still be acted on. The other three describe results that already happened."
+        },
+        {
+          "type": "order",
+          "prompt": "Put the steps for publishing a weekly dashboard in order.",
+          "items": [
+            "Write down SLA definitions: clock start, stop, pauses and hours basis",
+            "Pull tickets and sessions for the same period and site list",
+            "Run data quality checks and merge duplicates",
+            "Calculate KPIs and normalized rates above the volume floor",
+            "Publish with actions, owners and data notes"
+          ],
+          "explanation": "Definitions come first, then consistent data, then cleaning, then math, then a page that ends in decisions."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: your attainment jumps from 71% to 94% in one week. Nothing operational changed, but a vendor started closing tickets in the system when their crew is dispatched. What do you do?",
+          "options": [
+            "Celebrate and report 94%",
+            "Flag the change in data notes, restate the week using verified fix time as the clock stop, and align with the vendor on the closing rule",
+            "Drop the vendor's tickets from the dashboard",
+            "Switch the SLA to business days to keep the number high"
+          ],
+          "answer": 1,
+          "explanation": "The clock stop is when the fix is verified. A definition change that inflates a KPI must be corrected and disclosed, then fixed at the source."
+        }
+      ],
+      "interviewNote": "Interviewers often ask \"What metrics would you track?\" Avoid a long list. A line you could use: \"I'd track five numbers each week: SLA attainment, median time to resolution, open tickets past target, tickets per 1,000 sessions, and repeat rate. Then I'd pair them with leading indicators like overdue PM and tickets about to breach, and I'd define the SLA clock in writing before I built any chart.\""
+    },
+    {
+      "id": "m8-l4",
+      "title": "The weekly operating rhythm of a market asset manager",
+      "minutes": 9,
+      "competencies": [
+        "stakeholderComms",
+        "propertyMgmt",
+        "hostRelations",
+        "siteIssues"
+      ],
+      "summary": "Run a predictable week of queue reviews, vendor calls, host check-ins, site visits and reporting, and make up to 25% travel productive.",
+      "sections": [
+        {
+          "heading": "Why rhythm beats heroics",
+          "body": "A market with dozens of sites produces a steady stream of tickets, vendor updates, host questions and data requests. If you only react, the loudest issue wins and quiet problems (an aging gate, a renewal 6 months out, a vendor slowly slipping) get missed. A fixed weekly rhythm makes the important-but-not-urgent work happen automatically and gives stakeholders a reliable time to hear from you.\n\nThe week below is a **fictional illustration**, not any team's actual schedule. Real cadences depend on the team, the market and the volume of issues [verify in the interview by asking how the team runs its week]."
+        },
+        {
+          "heading": "A sample week",
+          "body": "- **Daily, first 30 to 45 minutes:** queue review. Sort open tickets by time to breach, check anything P1 overnight, confirm each ticket has an owner and a dated next step, and chase vendors whose acknowledgment is late. Repeat briefly mid-afternoon.\n- **Monday:** pull last week's numbers, run the data quality checks, and publish the market dashboard by midday with three actions. Plan the week's site visits.\n- **Tuesday:** vendor calls. A standing 30-minute call per major vendor covering open work orders, aging tickets, upcoming PM, quotes pending and invoice questions. Send written notes with owners and dates the same day.\n- **Wednesday:** site visits (or a travel day). Batch them by geography.\n- **Thursday:** host check-ins (a rotating subset so every host hears from you on a set cadence, for example monthly for the largest and quarterly for the rest), plus renewals pipeline review and purchase order and invoice approvals.\n- **Friday:** visit write-ups that are still open, PM calendar review for the next 4 weeks, cross-team sync with service, deployment and digital teams on shared issues, and a short weekly update to your manager.\n\nProtect two blocks a week for project work, such as a PM campaign or a vendor RFP. Otherwise the queue eats them."
+        },
+        {
+          "heading": "Managing up to 25% travel across North America",
+          "body": "Up to 25% travel is roughly one week in four, or 5 of about 20 working days a month. Treat each trip as a mini project.\n\n**Route planning and batching:**\n\n- Cluster visits by area: three to five sites in one metro or along one highway corridor in a day, ordered to avoid backtracking.\n- Mix purposes on each trip: a problem site, a site due for a routine walk, a host meeting and a vendor walk-through.\n- Schedule at least one visit after dark when lighting, access or security is on the list. Daytime visits miss night-time problems.\n- Leave slack for a Sev 1 that appears while you are on the road, and make sure someone covers your queue.\n\n**Pre-visit prep (the day before):**\n\n1. Pull each site's open and recent tickets, repeat issues, PM status and last visit notes.\n2. Confirm access and host contacts, and tell the host when you will arrive.\n3. Book vendors to meet you on site for open work so you can agree scope face to face.\n4. Bring a checklist, a charged phone for timestamped photos, and safety gear appropriate to the site [verify team requirements].\n\n**Post-visit write-up within 24 hours:** findings with photos, new tickets created and linked, decisions made with the host or vendor, follow-ups with owners and dates, and anything that changes the site's data (hours, amenities, signage). Notes written a week later lose the detail that made the visit worth the trip."
+        },
+        {
+          "heading": "Tools of the trade (generic categories)",
+          "body": "Every organization uses its own systems, and you should not assume or name a particular company's internal tools. The categories, however, are common across facilities and property management:\n\n- **CMMS or work-order system** (computerized maintenance management system): the asset register, work orders, PM schedules, vendor assignment and completion records.\n- **Ticketing or case management:** intake from customers, hosts and internal teams, with categories, priorities and SLA clocks.\n- **ERP and procurement:** budgets, purchase requisitions and POs, goods receipt, and invoice matching. A common control is the three-way match: PO, proof of work received, and invoice agree before payment.\n- **BI and reporting:** dashboards built on the ticket and work-order data, often querying a database with SQL.\n- **The everyday layer:** spreadsheets, shared photo folders, maps for route planning, calendar and messaging.\n\nIn an interview, describe what you would do in each category rather than claiming tool names, and ask which systems the team uses."
+        }
+      ],
+      "experienceMap": "At Sun Life you already run a cadence across a 30+ account portfolio and 15+ broker partners in Houston, Austin and San Antonio: recurring check-ins, renewal cycles and SLA-driven turnaround you cut from 72 hours to 24-48 hours. That rhythm maps to hosts and vendors. At Samuels & Associates you ran annual vendor RFPs and renewals across 20+ properties, reviewed 120+ invoices in TimeSolv (the invoice-review habit behind a three-way match), and joined property management on site visits. The gap is owning the visits yourself and travelling on a schedule, so practise writing a 24-hour post-visit note after any building you walk through.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "Roughly how much time does \"up to 25% travel\" represent in a typical month?",
+          "options": [
+            "About 1 day",
+            "About 5 working days",
+            "About 10 working days",
+            "Every Friday plus weekends"
+          ],
+          "answer": 1,
+          "explanation": "25% of about 20 working days is about 5 days, roughly one week in four."
+        },
+        {
+          "type": "order",
+          "prompt": "Put the site visit workflow in order.",
+          "items": [
+            "Cluster sites by geography and set the route",
+            "Pull tickets, PM status and last visit notes for each site",
+            "Confirm access and arrival time with the host and book vendors to meet on site",
+            "Walk the site, including after dark where relevant, and take timestamped photos",
+            "Send the write-up with tickets, owners and dates within 24 hours"
+          ],
+          "explanation": "Plan the route, prepare, coordinate, inspect, then document fast while details are fresh."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: you are on a planned Wednesday visit day 200 miles from home when a Sev 1 access ticket (gate locked during posted hours) comes in at a site in your home metro. What is the best move?",
+          "options": [
+            "Abandon the trip and drive back",
+            "Handle it remotely: call the host's on-call contact to open the gate, dispatch the access vendor if needed, update the queue owner covering for you, and keep your visits",
+            "Wait until you are back on Friday",
+            "Email the host and continue without follow-up"
+          ],
+          "answer": 1,
+          "explanation": "Most Sev 1 access issues are resolved by phone: the host contact and vendor act, you coordinate and follow up. Travel plans should include queue coverage for exactly this."
+        }
+      ],
+      "interviewNote": "Expect \"How would you organize your week?\" or \"How do you handle travel and a live queue at once?\" A line you could use: \"I'd run a fixed rhythm: daily queue review sorted by time to breach, a standing call per major vendor, rotating host check-ins, batched site visits by geography, and a write-up within 24 hours of every visit, so travel never means the queue goes dark.\""
+    },
+    {
+      "id": "m8-l5",
+      "title": "Your first 30/60/90 days in the role",
+      "minutes": 9,
+      "competencies": [
+        "interview",
+        "hostRelations",
+        "propertyMgmt",
+        "vendorMgmt",
+        "dataAnalysis"
+      ],
+      "summary": "Plan the first 90 days: learn the portfolio, meet every host and key vendor, baseline the metrics, ship quick wins, and build the PM calendar and renewal pipeline.",
+      "sections": [
+        {
+          "heading": "The shape of a 90-day plan",
+          "body": "A 30/60/90 plan shows a hiring team that you will learn before you change things, and that you will change things. A simple structure:\n\n- **Days 1 to 30, learn:** the portfolio, the people, the systems, and the current numbers.\n- **Days 31 to 60, stabilize:** fix the obvious, set your operating rhythm, and agree definitions and targets.\n- **Days 61 to 90, improve:** launch one or two structural fixes and the forward calendars that prevent the next wave of issues.\n\nEverything below is a **practice plan for a fictional market**. In the real role, your manager's priorities and the team's existing processes come first. Ask what success at 90 days looks like to them, and adapt [verify in the interview]."
+        },
+        {
+          "heading": "Days 1 to 30: learn the portfolio and the people",
+          "body": "- **Build a site register:** for every site, host, host contact, amenities, access rules and hours, vendors by trade, agreement dates, last visit, and open issues. Many fields may already exist in a system; your job is to know them cold.\n- **Meet every host,** in person for the largest and by phone for the rest. Ask what is working, what frustrates them, how they prefer to be contacted, and what is coming (renovations, ownership changes, new tenants).\n- **Meet each key vendor,** review open work orders, agreed SLAs and recent invoices, and learn how they dispatch.\n- **Baseline the metrics:** pull the last 3 to 6 months and record SLA attainment, median time to resolution, backlog past target, tickets per 1,000 sessions, repeat rate and the category Pareto. Note data quality gaps.\n- **Visit the worst sites first,** by rate and repeat tickets, including at night where lighting or access is a theme.\n\nWrite a one-page \"state of the market\" at day 30 with the baseline, top 3 problems and your proposed priorities. Review it with your manager.\n\nResist fixing everything you see in month one. Log it, size it and sort it. Some problems you spot will already have a plan or an owner you have not met yet, and a new manager who reverses decisions without context loses hosts and vendors quickly."
+        },
+        {
+          "heading": "Days 31 to 90: quick wins, then structural fixes",
+          "body": "**Quick wins** are cheap, fast and visible. They build trust with hosts and your team:\n\n- Clear the backlog of tickets past target, starting with safety and access.\n- Correct wrong listing data found on visits (hours, amenities, access notes).\n- Fix vendor contact and escalation paths so P1 dispatch never stalls.\n- Set up the weekly dashboard and the daily queue review.\n\n**Structural fixes** remove the cause and take longer:\n\n- A PM campaign for the top Pareto category at the sites where it concentrates.\n- Vendor SLA terms or a re-bid where a vendor drives most misses.\n- Standard arrival and opening validation checklists for new sites.\n\nTwo forward-looking tools anchor days 61 to 90:\n\n1. **PM calendar:** every recurring task by site and month (lighting checks, cleaning frequency, signage and paint refresh, seasonal work), with the responsible vendor and expected cost, so PM becomes a budget line rather than a surprise.\n2. **Renewal pipeline:** every host agreement and vendor contract with expiry date, notice window, relationship health and next action, sorted by date. Start host conversations well ahead of notice windows, often 6 to 12 months for an important site [verify typical terms]."
+        },
+        {
+          "heading": "Presenting a 90-day plan in the interview",
+          "body": "Keep it to one slide or a two-minute answer. A structure that works:\n\n1. **Principle:** \"Listen and baseline first, then stabilize, then improve.\"\n2. **Three phases** with two or three concrete actions each, as above.\n3. **Measures at day 90:** for example baseline documented and agreed, every host and key vendor met, backlog past target cleared, PM calendar and renewal pipeline live, and one campaign launched with a before-and-after measurement plan.\n4. **Your edge:** why your background speeds this up.\n5. **A question back:** \"What would make you say the first 90 days went well?\"\n\nAvoid promising specific percentage improvements before you have seen the data. Promise a baseline, a method and a date. Name your gaps (EV hardware, construction, hands-on POs) and show how the plan closes them: shadowing service techs on visits, and learning the procurement flow from finance partners in month one."
+        }
+      ],
+      "experienceMap": "You have done a version of this at Sun Life: taking on a 30+ account portfolio (about $18M in annualized premium) across Houston, Austin and San Antonio meant learning every account and broker relationship, then improving the process, which is where you cut SLA turnaround from 72 hours to 24-48 hours. At Samuels & Associates you built a contract and renewal tracker for building-service vendors across 20+ properties, which is the renewal pipeline in this lesson, and you reviewed 120+ invoices in TimeSolv. Use those as proof points in each phase of your plan, and name the physical-site gaps you will close in the first 30 days.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "Which is the best day-90 success measure to commit to in an interview, before you have seen the data?",
+          "options": [
+            "Cut ticket volume by 40%",
+            "Baseline documented and agreed, every host and key vendor met, PM calendar and renewal pipeline live, and one campaign launched with a measurement plan",
+            "Visit every site twice",
+            "Replace underperforming vendors"
+          ],
+          "answer": 1,
+          "explanation": "Commit to outputs you control and a method. Specific improvement percentages before a baseline sound like guessing, and vendor replacement is a conclusion, not a plan."
+        },
+        {
+          "type": "order",
+          "prompt": "Put these first-90-day actions in a sensible order.",
+          "items": [
+            "Build the site register and meet every host and key vendor",
+            "Baseline 3 to 6 months of ticket metrics and visit the worst sites",
+            "Clear the past-target backlog and fix wrong listing data",
+            "Launch the weekly dashboard and operating rhythm",
+            "Build the PM calendar and renewal pipeline and launch one campaign"
+          ],
+          "explanation": "Learn and baseline first, then quick wins, then rhythm, then structural, forward-looking work."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: in week 2 you find that the busiest site's host agreement expires in 5 months, and the host contact you inherited has left the company. What do you do first?",
+          "options": [
+            "Wait until your 60-day phase to start renewals",
+            "Escalate it to your manager and the internal partners who own agreements now, identify the new host decision-maker, and book a relationship meeting, while keeping your other 30-day work going",
+            "Email the old contact's address and hope it forwards",
+            "Start looking for a replacement site"
+          ],
+          "answer": 1,
+          "explanation": "A plan is a default, not a cage. A near-term renewal at the busiest site with a broken relationship is a priority interrupt. Re-establish the relationship and loop in whoever owns the agreement."
+        }
+      ],
+      "interviewNote": "\"What would you do in your first 90 days?\" is a near-certain question, and it may be part of the case presentation. A line you could use: \"In the first 30 days I'd meet every host and key vendor and baseline the numbers; by 60 I'd have cleared the past-target backlog and set a weekly rhythm; by 90 I'd have a PM calendar, a renewal pipeline and one campaign aimed at the biggest category, measured before and after.\""
+    }
+  ]
+}

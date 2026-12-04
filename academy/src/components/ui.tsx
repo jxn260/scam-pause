@@ -1,11 +1,12 @@
-import { Fragment, type ReactNode } from 'react';
+import { link } from '../store';
+import { Fragment, useEffect, useState, type ReactNode } from 'react';
 
 export function Page({ title, back, children, right }: { title: string; back?: string; children: ReactNode; right?: ReactNode }) {
   return (
-    <div className="mx-auto max-w-xl px-4 pb-28 pt-3">
-      <header className="safe-top sticky top-0 z-20 -mx-4 mb-3 flex items-center gap-2 border-b border-slate-200 bg-slate-50/95 px-4 py-3 backdrop-blur">
+    <div className="mx-auto max-w-xl px-4 pb-28 pt-3 lg:max-w-3xl lg:px-8 lg:pb-12">
+      <header className="safe-top sticky top-0 z-20 -mx-4 mb-3 flex items-center gap-2 border-b border-slate-200 bg-slate-50/95 px-4 py-3 lg:-mx-8 lg:px-8 backdrop-blur">
         {back !== undefined && (
-          <a href={`#${back}`} className="-ml-2 flex h-11 w-11 items-center justify-center rounded-full text-2xl text-slate-600 active:bg-slate-200" aria-label="Back">
+          <a href={link(back)} className="-ml-2 flex h-11 w-11 items-center justify-center rounded-full text-2xl text-slate-600 active:bg-slate-200" aria-label="Back">
             ‹
           </a>
         )}
@@ -27,7 +28,7 @@ export function Card({ children, className = '', onClick }: { children: ReactNod
 
 export function LinkCard({ href, children, className = '' }: { href: string; children: ReactNode; className?: string }) {
   return (
-    <a href={`#${href}`} className={`block rounded-2xl border border-slate-200 bg-white p-4 shadow-sm active:bg-slate-50 ${className}`}>
+    <a href={link(href)} className={`block rounded-2xl border border-slate-200 bg-white p-4 shadow-sm active:bg-slate-50 ${className}`}>
       {children}
     </a>
   );
@@ -60,6 +61,28 @@ export function Button({
     <button type={type} disabled={disabled} onClick={onClick} className={`min-h-11 rounded-xl px-4 py-2.5 text-base font-medium transition ${VARIANTS[variant]} ${className}`}>
       {children}
     </button>
+  );
+}
+
+/** Two-tap confirm (the claude.ai viewer blocks window.confirm). The first tap arms it; tap again within 4 s to run. */
+export function ConfirmButton({ children, confirmText = 'Tap again to confirm', onConfirm, variant = 'ghost', className = '', plain }: { children: ReactNode; confirmText?: string; onConfirm: () => void; variant?: Variant; className?: string; plain?: boolean }) {
+  const [armed, setArmed] = useState(false);
+  useEffect(() => {
+    if (!armed) return;
+    const t = window.setTimeout(() => setArmed(false), 4000);
+    return () => window.clearTimeout(t);
+  }, [armed]);
+  const click = () => (armed ? (setArmed(false), onConfirm()) : setArmed(true));
+  if (plain)
+    return (
+      <button type="button" onClick={click} className={`min-h-11 text-sm ${armed ? 'font-semibold text-rose-700' : 'text-slate-500'} ${className}`}>
+        {armed ? confirmText : children}
+      </button>
+    );
+  return (
+    <Button variant={armed ? 'danger' : variant} className={className} onClick={click}>
+      {armed ? confirmText : children}
+    </Button>
   );
 }
 

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "q601",
+    "type": "technical",
+    "question": "You don't have an EV charging background. How would you handle a report that a site's chargers are down?",
+    "competencies": [
+      "chargingFundamentals",
+      "siteIssues",
+      "interview"
+    ],
+    "strongAnswer": "I'd be clear about my lane. I'm not a qualified electrical worker, so I don't open equipment or reset anything. First I'd ask whether anything is unsafe: a crushed cable, smoke, or equipment in standing water. If so, I'd get it coned off from a distance, call 911 for immediate danger, and escalate to field service. Then I'd work out the pattern. One dark post points to that post. Posts and site lights both dark points upstream, so I'd check the utility's outage map before dispatching anyone. Meanwhile I'd make sure the site status is accurate and let the host know. At Samuels & Associates I managed the vendors behind fire safety inspections and HVAC across 20+ properties the same way: qualified people do the technical work, and my job is to scope it, route it correctly, and verify it's done. I'd also close my knowledge gap fast by shadowing a field technician early on.",
+    "lookFor": [
+      "Clear safety boundary and no hands-on electrical work",
+      "A diagnostic pattern: one post vs whole site vs utility",
+      "Driver and host communication alongside the escalation"
+    ]
+  },
+  {
+    "id": "q602",
+    "type": "situational",
+    "question": "A contractor building a canopy at one of your sites asks for verbal approval of an $8,000 change on the phone. What do you do?",
+    "competencies": [
+      "financials",
+      "vendorMgmt",
+      "propertyMgmt"
+    ],
+    "strongAnswer": "I'd thank them for flagging it quickly, then ask for a written, priced change order: what caused it, labor and materials broken out, and whether it moves the schedule's critical path. I'd check whether the condition was foreseeable or already covered by the contract, and whether the amount is within my approval authority. If it is, I approve in writing before the work happens; if not, I escalate the same day so the crew isn't sitting idle. Verbal approvals are how budgets drift and disputes start. I learned the value of paper at Samuels & Associates, where I drafted and executed 150+ vendor agreements and reviewed 120+ legal invoices; the cleanest invoices were always the ones tied to a clear written scope. I'd also log the change in my project tracker so the final invoice matches what was approved.",
+    "lookFor": [
+      "Written, priced change order before work proceeds",
+      "Respect for approval authority and schedule impact",
+      "Speed: not holding up the crew unnecessarily"
+    ]
+  },
+  {
+    "id": "q603",
+    "type": "property",
+    "question": "How would you validate a new site before it opens to drivers?",
+    "competencies": [
+      "customerExperience",
+      "siteIssues",
+      "stakeholderComms"
+    ],
+    "strongAnswer": "I treat 'commissioned' and 'open' as separate gates. Deployment and field teams confirm the equipment works; I confirm the customer experience works. I'd walk the site in daylight and again after dark with a checklist: posted hours vs the app, gate and garage access, the map pin and arrival notes, signage and stall numbers, lighting on stalls and walkways, restroom and amenity access, the accessible path, the host staff briefing, and listing fields and routing flags. Each item gets a named owner and a due date in one shared tracker, and we agree in advance which items block opening. Then I run hypercare at day 1, week 1 and month 1. That's the same approach I used at Sun Life when I automated a pricing and reporting workflow and cut turnaround from 72 hours to 24-48: build a repeatable process that catches problems before the customer does.",
+    "lookFor": [
+      "Distinguishes commissioning from customer-experience validation",
+      "A concrete checklist including after-dark and app accuracy",
+      "Owners, go-live criteria and a hypercare cadence"
+    ]
+  },
+  {
+    "id": "q604",
+    "type": "situational",
+    "question": "A winter storm knocks out utility power across part of Houston, including two of your sites. Walk me through the next 24 hours.",
+    "competencies": [
+      "stakeholderComms",
+      "siteIssues",
+      "hostRelations"
+    ],
+    "strongAnswer": "First I'd confirm it's the utility, not site equipment, using CenterPoint's public outage map, and check with field service whether anything at the sites looks unsafe. Then I'd make sure both sites show as unavailable so drivers are routed elsewhere, and I'd send each host a short note: what's happening, that our chargers are offline until power returns, and when I'll update them next. I'd keep those updates on a fixed rhythm even if nothing changes. When power is restored, I wouldn't just mark the sites open. I'd have field service confirm equipment status and get eyes on lighting, signage, ice and access before reopening, then tell the hosts. Afterward I'd log what happened for our freeze-prep plan. Covering Houston, Austin and San Antonio for Sun Life, I'm used to keeping 15+ broker partners informed when things go wrong, and calm, scheduled updates matter more than perfect information.",
+    "lookFor": [
+      "Confirms utility vs site-side cause",
+      "Driver status accuracy and host updates with a next-update time",
+      "Verification before reopening"
+    ]
+  },
+  {
+    "id": "q605",
+    "type": "property",
+    "question": "How would you prepare a portfolio of sites for hurricane season or winter?",
+    "competencies": [
+      "propertyMgmt",
+      "vendorMgmt",
+      "dataAnalysis"
+    ],
+    "strongAnswer": "I'd run it off a seasonal preventive maintenance calendar so contracts and checklists are ready before the season, not during it. For winter in snowy markets, that means a plow scope that says where snow goes, keeps stalls, accessible routes and equipment clear, requires hand-shoveling near posts, and asks for timestamped photos. For Texas, it means a freeze plan with hosts for restrooms and pipes and a de-icing vendor lined up early. For hurricane season, a pre-storm checklist by June: vendors confirmed, loose items secured, before photos, and a post-storm inspection with field service before reopening. I'd use last season's ticket data to decide where to focus. At Samuels & Associates I ran the annual RFP and renewal cycle for building-service vendors across 20+ properties, and at Sun Life I do trend analysis on claims data, so planning the season from last year's data is a natural fit.",
+    "lookFor": [
+      "Planning ahead with a PM calendar",
+      "Specific scope requirements, not just 'hire a vendor'",
+      "Use of data from past seasons"
+    ]
+  },
+  {
+    "id": "q606",
+    "type": "technical",
+    "question": "What should an owner insist on at the end of a construction project, before calling it done?",
+    "competencies": [
+      "propertyMgmt",
+      "vendorMgmt",
+      "financials"
+    ],
+    "strongAnswer": "I'd separate substantial completion from final completion. Substantial completion means we can use the asset, but I'd still walk the site with the contractor and build a punch list, and I wouldn't let customer-facing items like lighting or accessible signage wait. For final completion and final payment, including retainage, I'd want the closeout package: as-built drawings showing where conduits really run, warranties with start dates and contacts, O&M manuals, final inspection sign-offs from the AHJ, and lien waivers where required. Then I'd load warranty dates into my tracker so a failed fixture in month ten becomes a warranty claim rather than a new purchase order. I haven't run a build myself, but at Samuels & Associates I built the contract and renewal tracker for 150+ vendor agreements, so keeping a clean file and tracking dates is something I've done.",
+    "lookFor": [
+      "Knows substantial vs final completion and punch lists",
+      "Specific closeout documents, especially as-builts and warranties",
+      "Honest about the gap with a transferable strength"
+    ]
+  }
+]

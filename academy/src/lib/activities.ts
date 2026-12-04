@@ -63,3 +63,8 @@ export function buildActivities(
   acts.push({ id: 'stories', kind: 'stories', label: 'STAR story bank', route: '/interview/stories', competencies: ['interview'], weight: 1.5, score: p.stories ? storyScore : null });
   return acts;
 }
+
+/** The job simulation: each competency it tests becomes a heavy activity (the closest thing to doing the real job). */
+export function jobActivities(byCompetency: { id: CompetencyId; score: number; done: number }[]): Activity[] {
+  return byCompetency.map((c) => ({ id: `job:${c.id}`, kind: 'sim' as const, label: 'First week on the job', route: '/job', competencies: [c.id], weight: 4, score: c.done ? c.score : null }));
+}

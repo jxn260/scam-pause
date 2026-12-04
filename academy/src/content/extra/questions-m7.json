@@ -1,0 +1,131 @@
+[
+  {
+    "id": "q701",
+    "type": "property",
+    "question": "A host agreement comes up for renewal in your market. How would you prepare?",
+    "competencies": [
+      "hostRelations",
+      "propertyMgmt",
+      "interview"
+    ],
+    "strongAnswer": "I'd start with the document and the dates. I'd abstract the agreement: expiration and notice window, renewal options, how rent resets, termination and relocation rights, exclusivity, access hours, the maintenance split, insurance, and assignment and restoration. At Samuels & Associates I drafted and executed 150+ vendor agreements and built the contract and renewal tracker, so pulling out those terms is familiar. Then I'd pull the site's data: tickets by category, how fast we resolved them, and whether issues landed on the side the agreement says they should. Before proposing anything, I'd meet the host and ask what's changing for them. At Sun Life I renew 30+ accounts a year, and the renewals that go well are the ones where I listened first and brought data second. Anything legally unclear I'd send to legal or real estate in writing before the call.",
+    "lookFor": [
+      "Knows the notice date, not the expiration date, is the real deadline",
+      "Names specific clauses, not just 'the contract'",
+      "Listens to the host before proposing",
+      "Knows when to involve legal"
+    ]
+  },
+  {
+    "id": "q702",
+    "type": "property",
+    "question": "We are moving toward sites with lounges, restrooms and food. How would you make sure those amenities stay good?",
+    "competencies": [
+      "propertyMgmt",
+      "customerExperience",
+      "vendorMgmt"
+    ],
+    "strongAnswer": "Every amenity needs an owner, a standard, a frequency and a way to know it failed. I'd write a one-page responsibility card per site covering who cleans and stocks the restrooms and lounge, how often based on traffic, par levels for consumables, and who to call. If a vendor does the work, those standards go in the scope of work so they're priced and measurable. At Samuels & Associates I ran the annual RFPs and renewals for cleaning, maintenance and HVAC vendors across 20+ properties, so I've built scopes like that. To measure it, I'd track amenity tickets per 1,000 sessions so busy and quiet sites are comparable, checklist pass rates and periodic mystery-shopper audits. I haven't run a staffed lounge myself, so I'd also learn from the hosts and site teams who have.",
+    "lookFor": [
+      "Clear ownership and written standards",
+      "Normalized metrics, not raw complaint counts",
+      "Honest about the gap"
+    ]
+  },
+  {
+    "id": "q703",
+    "type": "situational",
+    "question": "A car hits a charging post at 10 pm and the host texts you a photo. What do you do?",
+    "competencies": [
+      "siteIssues",
+      "stakeholderComms",
+      "propertyMgmt"
+    ],
+    "strongAnswer": "Safety first. I'd ask the host to keep people away from the post, because exposed equipment is an electrical hazard, and call 911 if anyone is hurt. Then make safe: get the stalls out of service through the right team so drivers aren't routed there, and get a qualified technician dispatched. While that's moving, I'd ask the host to request, not force, the driver's insurance and plate details and get a police report number, and I'd ask for camera footage to be preserved before it overwrites. I'd notify my manager and the required internal teams, then write a factual incident report within 24 hours. Those details are what make cost recovery through subrogation possible. I work in insurance at Sun Life, and claims depend on what's documented on day one. Afterward I'd look at why it happened, say a missing wheel stop, and check similar stalls.",
+    "lookFor": [
+      "Safety and make-safe before anything else",
+      "Evidence capture for recovery",
+      "Root cause and portfolio-wide prevention"
+    ]
+  },
+  {
+    "id": "q704",
+    "type": "property",
+    "question": "How would you make a charging site feel safe at night?",
+    "competencies": [
+      "propertyMgmt",
+      "customerExperience",
+      "hostRelations"
+    ],
+    "strongAnswer": "I'd start with environmental design, because it works around the clock without staff. That means even lighting with no dark gaps between poles, sightlines open between the stalls and the host's storefront, clear paths to restrooms and the lounge, and fast fixes on graffiti and broken lights so the site looks owned. Then I'd size cameras, signage and patrols to the real risk, using incident data by time and location, and coordinate with the host's security team rather than duplicate them. I'd walk the site at night myself; complaints about night safety don't show up on a daytime visit. When I joined the property management team on site visits at Samuels, the lesson was that the walk shows you things the tickets don't. Anything involving camera privacy or enforcement rules I'd take to legal and the host.",
+    "lookFor": [
+      "CPTED basics: lighting, sightlines, maintenance",
+      "Risk-based layering, coordinated with host security",
+      "Night-time site visits"
+    ]
+  },
+  {
+    "id": "q705",
+    "type": "situational",
+    "question": "A host GM has skipped your last quarterly review and their site's scores are slipping. The notice date is 10 months out. What do you do?",
+    "competencies": [
+      "hostRelations",
+      "dataAnalysis",
+      "stakeholderComms"
+    ],
+    "strongAnswer": "I'd treat that as an at-risk renewal now, not in nine months. I'd ask for a short meeting with the GM, and go in to listen: write down every grievance without defending. Then I'd own what's ours and fix one visible thing within two weeks, so they see action rather than promises. Next, a written recovery plan with dates on both sides, weekly updates for a while, and a QBR where I show the data moving. I'd also put the site at the top of my renewal pipeline. At Sun Life I've held accounts through renewal when the relationship had friction, and the pattern is the same: listen, fix something concrete quickly, and keep showing up. I'd also be honest internally if the host's needs mean we should consider relocating.",
+    "lookFor": [
+      "Recognizes early-warning signals",
+      "Listen, quick visible win, written plan",
+      "Uses the renewal timeline"
+    ]
+  },
+  {
+    "id": "q706",
+    "type": "property",
+    "question": "What would you put on a site health scorecard, and how would you use it?",
+    "competencies": [
+      "dataAnalysis",
+      "hostRelations",
+      "propertyMgmt"
+    ],
+    "strongAnswer": "I'd score five areas, each 1 to 5 with fixed definitions: driver experience, such as ratings and amenity tickets per 1,000 sessions; asset condition, such as open tickets and overdue maintenance; operations, such as time to resolution and vendor SLA attainment; host relationship, such as responsiveness and open asks; and commercial health, such as utilization trend and months to the notice date. Then I'd weight and total them, tier the portfolio and spend my time on low scores at high-tier sites. At Sun Life I do trend analysis on census and claims data across a 30+ account book, and I automated a reporting workflow that cut turnaround from 72 hours to 24-48 hours, so I'd want this scorecard to refresh automatically. I'd also bring a one-page version to host QBRs.",
+    "lookFor": [
+      "Balanced inputs, not just one metric",
+      "Normalized data and consistent definitions",
+      "Ties the score to action: tiering and QBRs"
+    ]
+  },
+  {
+    "id": "q707",
+    "type": "situational",
+    "question": "A driver posts a viral video of a filthy restroom at one of our host sites. What do you do?",
+    "competencies": [
+      "siteIssues",
+      "customerExperience",
+      "hostRelations"
+    ],
+    "strongAnswer": "The first job is fixing the restroom, not the post. I'd call the host contact right away, share the video, and agree on an immediate clean and restock, with photos back to me. I'd loop in our communications team and let them decide on any public response; I wouldn't argue online. Then I'd find the cause: check the cleaning frequency against traffic, the consumables par levels and who covers weekends. If it's a gap in the host's routine, I'd agree a specific standard with them and audit it in 30 days. If it's recurring, I'd propose a hybrid model where a vendor adds checks. At Samuels I managed cleaning vendor renewals, so I'd look at whether the scope matches actual traffic. Finally I'd look at similar sites before the same video happens there.",
+    "lookFor": [
+      "Fix first, comms through the right team",
+      "Root cause with the host, not blame",
+      "Prevention across the portfolio"
+    ]
+  },
+  {
+    "id": "q708",
+    "type": "property",
+    "question": "When would you recommend exiting or relocating a site rather than renewing?",
+    "competencies": [
+      "hostRelations",
+      "financials",
+      "propertyMgmt"
+    ],
+    "strongAnswer": "Only after I'd tried to keep it, and never on my own; it's a decision with leadership, real estate and finance. Signals would be a host redevelopment where the relocation option is worse than a nearby alternative, renewal terms that make the site uneconomic, chronic security or access problems that design and patrols haven't fixed, or amenities drivers need that the host won't invest in or let us invest in. I'd compare renew, relocate and exit on driver impact, total cost including restoration and new construction, timeline and coverage, so drivers don't face a gap. I'd start early: my renewal pipeline would look 18 months out. At Samuels I ran renew-or-replace decisions on building-service vendors across 20+ properties, and at Sun Life I run a renewal book. The same discipline applies.",
+    "lookFor": [
+      "Retention first, exit as a reasoned option",
+      "Total cost including restoration",
+      "Protects drivers from coverage gaps"
+    ]
+  }
+]

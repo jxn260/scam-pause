@@ -1,21 +1,28 @@
 // Validates every content file, so you can edit JSON under src/content/ and catch mistakes with `npm test`.
 import { describe, expect, it } from 'vitest';
 import competencies from './competencies.json';
-import flashcards from './flashcards.json';
-import questions from './questions.json';
+import baseCards from './flashcards.json';
+import baseQuestions from './questions.json';
 import stories from './stories.json';
 import plan from './plan.json';
 import spanish from './spanish.json';
-import type { Module } from '../types';
+import type { Flashcard, InterviewQuestion, JobSim, Module } from '../types';
 import { roleplayScore } from '../lib/quiz';
 
+const extraCards = Object.values(import.meta.glob<Flashcard[]>('./extra/flashcards-*.json', { eager: true, import: 'default' })).flat();
+const extraQs = Object.values(import.meta.glob<InterviewQuestion[]>('./extra/questions-*.json', { eager: true, import: 'default' })).flat();
+const flashcards = [...(baseCards as Flashcard[]), ...extraCards];
+const questions = [...(baseQuestions as InterviewQuestion[]), ...extraQs];
+const jobFiles = Object.values(import.meta.glob<JobSim>('./jobsim.json', { eager: true, import: 'default' }));
 const modules: Module[] = Object.values(import.meta.glob<Module>('./modules/*.json', { eager: true, import: 'default' }));
 const compIds = new Set(competencies.map((c) => c.id));
 const lessonIds = new Set(modules.flatMap((m) => m.lessons.map((l) => l.id)));
 
 describe('modules and lessons', () => {
-  it('has modules 1 to 5 with lessons', () => {
-    expect(modules.map((m) => m.number).sort()).toEqual([1, 2, 3, 4, 5]);
+  it('has numbered modules starting at 1 with no gaps', () => {
+    const nums = modules.map((m) => m.number).sort((a, b) => a - b);
+    expect(nums.slice(0, 5)).toEqual([1, 2, 3, 4, 5]);
+    nums.forEach((n, i) => expect(n).toBe(i + 1));
     for (const m of modules) {
       expect(m.title && m.description, m.id).toBeTruthy();
       expect(m.lessons.length, m.id).toBeGreaterThan(0);
@@ -77,5 +84,43 @@ describe('interview, cards, plan, spanish', () => {
     expect(spanish.glossary.length).toBeGreaterThanOrEqual(50);
     expect(roleplayScore([{ firstTry: true }, { firstTry: false }])).toBe(50);
     expect(roleplayScore([])).toBe(0);
+  });
+});
+
+describe('job simulation', () => {
+  it('every task is gradable and well-formed', () => {
+    for (const sim of jobFiles) {
+      const ids = sim.tasks.map((t) => t.id);
+      expect(new Set(ids).size).toBe(ids.length);
+      const days = new Set(sim.days.map((d) => d.day));
+      expect(sim.tasks.length).toBeGreaterThanOrEqual(20);
+      for (const t of sim.tasks) {
+        expect(days.has(t.day), t.id).toBe(true);
+        expect(t.brief && t.title, t.id).toBeTruthy();
+        t.competencies.forEach((c) => expect(compIds.has(c), `${t.id} ${c}`).toBe(true));
+        if (t.kind === 'decision') expect(Math.max(...t.options.map((o) => o.points)), t.id).toBeGreaterThan(0);
+        if (t.kind === 'multi') expect(t.options.some((o) => o.correct), t.id).toBe(true);
+        if (t.kind === 'rank') expect(new Set(t.items).size, t.id).toBe(t.items.length);
+        if (t.kind === 'calc') expect(Number.isFinite(t.answer) && t.tolerance >= 0, t.id).toBe(true);
+        if (t.kind === 'write') {
+          expect(t.rubric.length, t.id).toBeGreaterThan(0);
+          expect(t.localChecks.length, t.id).toBeGreaterThan(0);
+          expect(t.minWords < t.maxWords, t.id).toBe(true);
+          expect(t.modelAnswer.length, t.id).toBeGreaterThan(50);
+        }
+      }
+    }
+  });
+});
+
+import coverage from './coverage.json';
+describe('coverage map', () => {
+  it('references real lessons, sims and competencies', () => {
+    const simIds = new Set(['tickets', 'sitevisit', 'rfp', 'budget', 'portfolio', 'case']);
+    for (const i of coverage.items) {
+      i.lessons.forEach((l) => expect(lessonIds.has(l), l).toBe(true));
+      i.sims.forEach((s) => expect(simIds.has(s), s).toBe(true));
+      i.competencies.forEach((c) => expect(compIds.has(c), c).toBe(true));
+    }
   });
 });

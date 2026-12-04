@@ -1,9 +1,10 @@
 import { Bar, Card, LinkCard, Page, Pill, Section, scoreTone } from '../components/ui';
 import { useReadiness } from '../hooks';
-import { useStore } from '../store';
+import { useStore, link } from '../store';
 import { competencies, plan } from '../content';
 import { displayStreak, today } from '../lib/progress';
 import { currentPlanDay } from '../lib/plan';
+import { VERDICT_TEXT } from '../lib/jobsim';
 
 function Ring({ value }: { value: number }) {
   const r = 52;
@@ -11,7 +12,7 @@ function Ring({ value }: { value: number }) {
   return (
     <svg viewBox="0 0 120 120" className="h-32 w-32 shrink-0" role="img" aria-label={`Overall readiness ${value} of 100`}>
       <circle cx="60" cy="60" r={r} fill="none" stroke="#e2e8f0" strokeWidth="12" />
-      <circle cx="60" cy="60" r={r} fill="none" stroke="#0d9488" strokeWidth="12" strokeLinecap="round" strokeDasharray={`${(value / 100) * c} ${c}`} transform="rotate(-90 60 60)" />
+      {value > 0 && <circle cx="60" cy="60" r={r} fill="none" stroke="#0d9488" strokeWidth="12" strokeLinecap="round" strokeDasharray={`${(value / 100) * c} ${c}`} transform="rotate(-90 60 60)" />}
       <text x="60" y="58" textAnchor="middle" className="fill-slate-900" fontSize="30" fontWeight="700">
         {value}
       </text>
@@ -42,10 +43,32 @@ export default function Dashboard() {
               <Pill tone="brand">⚡ {progress.xp} XP</Pill>
               <Pill tone={streak ? 'amber' : 'slate'}>🔥 {streak}-day streak</Pill>
             </div>
-            <p className="mt-2 text-xs text-slate-500">Scores are the weighted average of your best results on every activity mapped to each job competency.</p>
+            <p className="mt-2 text-xs text-slate-500">Weighted average of your best results on every activity mapped to each competency. The job simulation counts most.</p>
           </div>
         </div>
       </Card>
+
+      {r.job && (
+        <Section title="Can you do the job?">
+          <LinkCard href="/job" className={r.job.verdict === 'ready' ? 'border-emerald-500 bg-emerald-50' : r.job.verdict === 'almost' ? 'border-amber-500 bg-amber-50' : r.job.verdict === 'not_yet' ? 'border-rose-500 bg-rose-50' : 'border-brand-500'}>
+            <div className="flex items-center justify-between gap-3">
+              <div>
+                <div className="font-semibold">💼 {VERDICT_TEXT[r.job.verdict].label}</div>
+                <div className="mt-0.5 text-sm text-slate-600">
+                  {r.job.completed === 0
+                    ? `First week on the job: ${r.job.total} real tasks graded like a manager would. This is the truest test of readiness.`
+                    : r.job.verdict === 'incomplete'
+                      ? `${r.job.completed} of ${r.job.total} tasks done. Finish the week for your verdict.`
+                      : r.job.gaps.length
+                        ? `Below the bar: ${r.job.gaps.map((g) => competencies.find((c) => c.id === g)?.name ?? g).join(', ')}.`
+                        : 'Every competency is at or above the hire bar.'}
+                </div>
+              </div>
+              {r.job.completed > 0 && <div className="shrink-0 text-2xl font-bold tabular-nums">{r.job.overall}</div>}
+            </div>
+          </LinkCard>
+        </Section>
+      )}
 
       {r.next && (
         <Section title="What to study next">
@@ -57,7 +80,7 @@ export default function Dashboard() {
         </Section>
       )}
 
-      <Section title="Today's plan" right={<a href="#/plan" className="text-sm text-brand-700">Open plan ›</a>}>
+      <Section title="Today's plan" right={<a href={link('/plan')} className="text-sm text-brand-700">Open plan ›</a>}>
         {planDay ? (
           <LinkCard href="/plan">
             <div className="text-sm text-slate-500">Day {planDay.day} of {plan.length}</div>

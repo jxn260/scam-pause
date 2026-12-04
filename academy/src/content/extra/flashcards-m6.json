@@ -1,0 +1,107 @@
+[
+  {
+    "id": "f601",
+    "front": "AHJ (Authority Having Jurisdiction)",
+    "back": "The government body, often the city or county building department or fire marshal, that issues permits, interprets codes and performs inspections.",
+    "competency": "propertyMgmt",
+    "tag": "term"
+  },
+  {
+    "id": "f602",
+    "front": "RFI (Request for Information)",
+    "back": "A formal question from the contractor when drawings are unclear or conflict with field conditions. Slow RFI answers delay the job.",
+    "competency": "propertyMgmt",
+    "tag": "term"
+  },
+  {
+    "id": "f603",
+    "front": "Submittal",
+    "back": "Product data, shop drawings or samples the contractor sends for approval before buying or installing, to confirm they meet the design intent.",
+    "competency": "propertyMgmt",
+    "tag": "term"
+  },
+  {
+    "id": "f604",
+    "front": "Change order",
+    "back": "A signed change to a construction contract's scope, price or time. Approve in writing, with cause and schedule impact, before the work happens.",
+    "competency": "financials",
+    "tag": "term"
+  },
+  {
+    "id": "f605",
+    "front": "Punch list",
+    "back": "The list of small items left to finish or fix near the end of a project, built during a walk by the owner and contractor.",
+    "competency": "propertyMgmt",
+    "tag": "term"
+  },
+  {
+    "id": "f606",
+    "front": "Substantial completion",
+    "back": "The point where work is complete enough for the owner to use it as intended, even if punch items remain. Often starts warranty periods [verify against the contract].",
+    "competency": "propertyMgmt",
+    "tag": "term"
+  },
+  {
+    "id": "f607",
+    "front": "As-builts",
+    "back": "Drawings marked up to show what was actually built, including real locations of conduits and underground lines. Essential for future work.",
+    "competency": "propertyMgmt",
+    "tag": "term"
+  },
+  {
+    "id": "f608",
+    "front": "LOTO (lockout/tagout)",
+    "back": "The OSHA-required practice (29 CFR 1910.147) of isolating energy and placing locks and tags so equipment cannot be re-energized during work. Never remove or bypass a lock or tag.",
+    "competency": "propertyMgmt",
+    "tag": "term"
+  },
+  {
+    "id": "f609",
+    "front": "Switchgear",
+    "back": "The site's main electrical distribution equipment: breakers, disconnects and metering that protect and split incoming power before it reaches the power cabinets.",
+    "competency": "chargingFundamentals",
+    "tag": "term"
+  },
+  {
+    "id": "f610",
+    "front": "SAE J3400 (NACS)",
+    "back": "The SAE standard based on Tesla's North American Charging Standard connector. Many automakers have announced NACS ports on new vehicles [verify by brand]; adapters bridge to CCS1.",
+    "competency": "chargingFundamentals",
+    "tag": "term"
+  },
+  {
+    "id": "f611",
+    "front": "Demand charge [verify]",
+    "back": "A utility charge per kW of the highest power draw in the billing period, often over a 15- or 30-minute interval, separate from the per-kWh energy charge [verify by tariff].",
+    "competency": "financials",
+    "tag": "formula"
+  },
+  {
+    "id": "f612",
+    "front": "Commissioning",
+    "back": "Testing and verifying that installed equipment works as designed before handover. It is not the same as opening validation of the customer experience.",
+    "competency": "chargingFundamentals",
+    "tag": "term"
+  },
+  {
+    "id": "f613",
+    "front": "Hypercare",
+    "back": "A period of heightened monitoring right after launch, for example a day-1, week-1, month-1 cadence of visits, feedback review and fixes.",
+    "competency": "customerExperience",
+    "tag": "term"
+  },
+  {
+    "id": "f614",
+    "front": "Retainage",
+    "back": "A portion of each construction payment held back until completion and closeout, then released with final payment [verify percentage in the contract].",
+    "competency": "financials",
+    "tag": "term"
+  },
+  {
+    "id": "f615",
+    "front": "Heat derating",
+    "back": "Charging equipment reducing output to protect its power electronics at high temperatures, so sessions can be slower on very hot days [verify by equipment].",
+    "competency": "chargingFundamentals",
+    "tag": "term"
+  }
+]

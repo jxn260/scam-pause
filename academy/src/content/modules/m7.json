@@ -1,0 +1,359 @@
+{
+  "id": "m7",
+  "number": 7,
+  "title": "Amenity-rich sites & host agreements",
+  "description": "Going deeper on where the team is heading: sites with lounges, restrooms, food, shade and security. Read a host agreement clause by clause, operate and secure amenities, respond to incidents, and manage a host portfolio with scorecards, QBRs and an 18-month renewal pipeline. Each lesson maps to your Samuels & Associates and Sun Life experience.",
+  "lessons": [
+    {
+      "id": "m7-l1",
+      "title": "Anatomy of a host agreement",
+      "minutes": 10,
+      "competencies": [
+        "hostRelations",
+        "propertyMgmt"
+      ],
+      "summary": "A clause-by-clause tour of a generic host agreement, a fast way to read one, and the 10 clauses an asset manager checks before a renewal call.",
+      "sections": [
+        {
+          "heading": "Parties, premises and the license area",
+          "body": "This is a **generic, illustrative** host agreement, not any company's template; real agreements are drafted and interpreted by legal and real estate teams. Your job is to know where things live and what they mean for operations.\n\n- **Parties:** the operator and the host entity that actually controls the land. Check that the signer is the owner or has authority from the owner. A tenant (for example a restaurant in a shopping center) may not be able to grant rights without landlord consent [verify per agreement].\n- **Premises vs license area:** the *premises* is often the whole property; the *license area* (or leased premises) is the specific stalls, equipment pads, conduit paths and sign locations, usually shown on an exhibit site plan. Many daily disputes come down to whether something sits inside the license area or in **common areas**.\n- **Access rights:** ingress and egress for drivers, vendors and the utility, and often a separate right for construction and maintenance crews.\n- **Relocation clause:** some agreements let the host move the license area, for example during redevelopment, usually at the host's cost and with notice [verify per agreement]. This is one of the most important clauses to know on an amenity-rich site where the host may be renovating.\n\nDeeper than the license vs lease basics: a lease is more likely to be **recorded** (often by a short *memorandum of lease*) and paired with an **SNDA** (subordination, non-disturbance and attornment agreement) so the tenant's rights survive if the host's lender forecloses [verify]. A license is generally personal and revocable on the terms written, which is why its termination and notice language matters so much."
+        },
+        {
+          "heading": "Term, renewal, termination and exclusivity",
+          "body": "- **Initial term and renewal options:** for example a 10-year initial term with two 5-year renewal options (fictional). Note whether renewals are **automatic** unless someone gives notice, or must be **exercised** in writing within a window.\n- **Rent reset on renewal:** fixed escalators (for example 2% per year), CPI adjustment, or a fair-market reset. A fair-market reset opens a negotiation, so plan for it.\n- **Termination rights:** for default after a cure period, for casualty or condemnation, for **convenience** (one side can leave with notice, sometimes with a fee), and for redevelopment. Know who holds each right.\n- **Holdover:** if the term ends unsigned, some agreements run month to month, sometimes at a premium [verify per agreement].\n- **Exclusivity:** the host agrees not to let a competing charging provider install on the property (sometimes within a radius). Hosts often ask for something in return. Read the scope: all EV charging, only DC fast charging, or only on the license area?\n- **Access hours:** 24/7 or limited. This must match the app listing and any gate, garage or store hours."
+        },
+        {
+          "heading": "Who does what: maintenance, utilities, insurance and signage",
+          "body": "The **responsibility split** is where the agreement touches your daily queue. A typical illustrative matrix, written as bullets:\n\n- **Charging equipment, cabinets, cables:** operator.\n- **Stall striping, wheel stops, bollards in the license area:** often operator [verify per agreement].\n- **Paving, drive aisles, snow and ice removal, landscaping:** often host, as part of common area maintenance.\n- **Site lighting:** frequently split; operator-installed lights in the stall area vs host pole lights in the lot.\n- **Restrooms, lounge, food service:** host, unless the operator built and runs a dedicated amenity.\n- **Trash and litter:** often shared, which is exactly why it causes friction. Write down who does what, how often.\n\n**Utilities:** whether the operator has its own utility service and meter, or reimburses the host through a submeter. Mixed arrangements need a clear reading schedule.\n\n**Insurance and indemnity:** each side typically carries commercial general liability at stated limits, names the other as **additional insured**, and may waive subrogation. **Indemnity** says who covers losses caused by whose acts; mutual indemnity is common, often excluding the other side's negligence [verify with counsel].\n\n**Signage rights:** pylon or monument sign panels, wayfinding signs, stall signs and branding, often subject to host approval and local code."
+        },
+        {
+          "heading": "Money, assignment and the end of the term",
+          "body": "**Revenue or rent structures** (illustrative, not any company's terms):\n\n- **No rent:** the host values foot traffic and amenity value enough.\n- **Fixed rent:** per stall or per site, per month or year, often with escalators.\n- **Revenue share:** a percentage of charging revenue or a per-kWh amount [verify common structures].\n- **Hybrid:** a small base plus a share, or rent credits in exchange for operator-paid improvements.\n\n**Assignment and change of control:** can either side transfer the agreement, for example if the host sells the property? Many agreements say they bind **successors and assigns**, so a new owner inherits the deal. When a property sells, the buyer or lender may ask for an **estoppel certificate** confirming the agreement is in force and no one is in default [verify]. Treat that request as urgent and route it to legal.\n\n**Restoration at end of term:** what the operator must remove (equipment, signs), what may stay (below-grade conduit is sometimes allowed to be abandoned in place), and the standard the site must be returned to, usually with reasonable wear and tear excepted [verify per agreement]. Restoration can be expensive, so it shapes the exit-or-renew decision."
+        },
+        {
+          "heading": "Reading one fast, and the 10 pre-renewal checks",
+          "body": "A fast read, in order: **definitions and exhibits first** (the site plan tells you what is in scope), then the **term and notice sections**, then the **responsibilities** section, then **amendments** (later amendments override the original). Keep a one-page abstract per site.\n\nThe 10 clauses to check before a renewal call:\n\n1. **Expiration date and notice window,** and who must act.\n2. **Renewal options** and whether they are automatic or must be exercised.\n3. **Rent or revenue reset** mechanism on renewal.\n4. **Termination rights,** especially for convenience or redevelopment.\n5. **Relocation rights** and any planned host construction.\n6. **Exclusivity** scope and whether the host has asked to change it.\n7. **Access hours** vs the app listing and real gate or store hours.\n8. **Maintenance split,** compared with where tickets actually land.\n9. **Insurance, indemnity and COIs:** limits current, certificates on file.\n10. **Assignment and restoration:** pending sale, and what leaving would cost.\n\nSend anything unclear to legal or real estate in writing before the call."
+        }
+      ],
+      "experienceMap": "At Samuels & Associates you drafted and executed 150+ vendor agreements and built a contract and renewal tracker. That is the same muscle as a host agreement abstract: pull out the term, notice window, responsibilities, insurance requirements and renewal mechanics, and put the dates where nobody can miss them. You also saw, from inside a 20+ property developer, how an owner thinks about who maintains what in common areas.\n\nAt Sun Life you manage renewals across 30+ accounts, so you know that the renewal mechanics (dates, rate resets, notice) decide how much leverage you have.\n\n**Gap:** your agreements were vendor service contracts, not real estate licenses or leases, and you were an intern supporting the legal team. Say that plainly, and position yourself as someone who abstracts agreements accurately and knows when to hand a clause to counsel.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "A host plans a remodel and says they can move your stalls to the back of the lot. Which clause do you check first?",
+          "options": [
+            "Exclusivity",
+            "Relocation",
+            "Signage rights",
+            "Assignment"
+          ],
+          "answer": 1,
+          "explanation": "A relocation clause, if there is one, sets whether the host can move the license area, with how much notice and at whose cost. Exclusivity, signage and assignment matter, but they do not govern a move."
+        },
+        {
+          "type": "order",
+          "prompt": "Put the fast-read sequence for an unfamiliar host agreement in order.",
+          "items": [
+            "Definitions and exhibits, including the site plan",
+            "Term, renewal and notice sections",
+            "Responsibilities: maintenance, utilities, insurance",
+            "Amendments, which can override the original terms",
+            "Write a one-page abstract and send open questions to legal"
+          ],
+          "explanation": "The exhibits tell you what is in scope, the term section tells you your deadlines, the responsibilities tell you who fixes what, and amendments may change all of it. Then capture it so nobody re-reads 40 pages."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: Four months before a renewal call you learn the host's shopping center is being sold. The buyer's lender has sent a form asking you to confirm the agreement's status.",
+          "options": [
+            "Ignore it; the sale is the host's business",
+            "Fill it out yourself from memory so it does not delay the sale",
+            "Route it to legal or real estate right away as a likely estoppel request, check the assignment clause, and plan to meet the new owner early",
+            "Tell the host you will only sign if they agree to a rent cut"
+          ],
+          "answer": 2,
+          "explanation": "An estoppel-type request has legal effect and deadlines, so it goes to counsel promptly. The assignment clause tells you whether the deal binds the buyer, and a new owner is a new relationship to build well before the renewal."
+        }
+      ],
+      "interviewNote": "Expect \"How would you prepare for a host renewal?\" or a case with an agreement summary. A strong line: \"Before the call I check ten clauses: dates and notice window, renewal options, rent reset, termination and relocation rights, exclusivity, access hours, the maintenance split against where our tickets actually land, insurance, and assignment and restoration. At Samuels I abstracted 150+ vendor agreements into a renewal tracker, so I'd keep a one-page abstract per site and send anything unclear to legal before the call.\""
+    },
+    {
+      "id": "m7-l2",
+      "title": "Operating amenity-rich sites",
+      "minutes": 10,
+      "competencies": [
+        "propertyMgmt",
+        "customerExperience",
+        "vendorMgmt"
+      ],
+      "summary": "How to run lounges, restrooms, food partners and other amenities day to day: service standards, staffing models and how to measure the amenity experience.",
+      "sections": [
+        {
+          "heading": "From parking lot to destination",
+          "body": "A basic charging site has stalls and maybe a nearby store. An **amenity-rich site** is closer to a small hospitality property: a lounge or indoor seating, restrooms, food and beverage partners, Wi-Fi, shaded seating, pet relief areas and vending. Each amenity is a promise, and every promise needs an operating routine behind it.\n\nThink in three layers:\n\n- **Space:** lounge, restrooms, outdoor seating, shade structures, pet area, vending alcove.\n- **Services:** cleaning, consumables restocking, food service, Wi-Fi, trash, landscaping.\n- **Systems:** access control and hours, HVAC, lighting, plumbing, network equipment, cameras.\n\nEvery item needs a clear **owner** (operator, host or vendor), a **standard** (what good looks like), a **frequency** and a **way to know it failed**. The lesson on amenity strategy covered *which* amenities to add; this one covers how to *run* them once they exist.\n\nAmenities fail quietly: a broken soap dispenser, a Wi-Fi password that changed, a vending machine that eats cards. Drivers notice in minutes, and they post about it. Operating routines exist to catch those failures before drivers do."
+        },
+        {
+          "heading": "Service standards and routines",
+          "body": "**Cleaning frequency by traffic.** Set frequency from usage, not habit. An illustrative ladder (fictional, adjust to real data):\n\n- **Low traffic:** restroom and lounge check and clean twice a day.\n- **Medium traffic:** every 2 to 4 hours during open hours.\n- **High traffic or peak travel days:** hourly checks with a sign-off log, plus a deep clean on a schedule [verify against cleaning industry guidance such as ISSA].\n\n**Consumables:** toilet paper, paper towels or dryers, soap, sanitizer, trash liners, pet waste bags, cups and napkins. Set **par levels** (the minimum on hand) and a reorder trigger so a busy holiday weekend does not run the site dry.\n\n**Inspection checklists** should be short, binary and photo-backed: \"soap dispensers working (Y/N)\", \"floor dry and clean (Y/N)\", \"Wi-Fi tested from lounge (Y/N)\", \"shade fabric intact (Y/N)\".\n\n**Opening and closing routines** for staffed or access-controlled spaces:\n\n1. Open: unlock, lights and HVAC on, quick walk of restrooms and lounge, test Wi-Fi and vending, check overnight camera or incident notes.\n2. During the day: timed checks per the frequency above.\n3. Close: sweep for people and belongings, lock, lights to night mode, log issues for the next shift.\n\nPost hours where drivers can see them, and keep them identical to the app listing."
+        },
+        {
+          "heading": "Staffing models: host-run, vendor-run, hybrid",
+          "body": "Who actually does the work? Three common models:\n\n- **Host-run:** the host's staff (for example a hotel or travel center) cleans and stocks restrooms and lounge as part of their own operation. *Pros:* low cost, staff already on site. *Cons:* you depend on the host's priorities and staffing; your influence is the agreement and the relationship.\n- **Vendor-run:** the operator contracts janitorial, F&B or facilities vendors. *Pros:* direct control through the SOW and SLA, clear invoices. *Cons:* cost, and vendors may not be on site at 2 am when the problem happens.\n- **Hybrid:** the host covers daily checks and consumables, a vendor does scheduled deep cleans, repairs and specialist work (plumbing, HVAC, network), and the operator audits both.\n\n**Food and beverage partners** are a special case: often an independent tenant or franchise on the host's property. You usually cannot direct them, so align on hours, seating, trash and what happens when they close early. Food safety is regulated locally; leave it to the partner and the health department [verify local requirements].\n\nWhatever the model, write a one-page **responsibility card** per site that lists each amenity, owner, frequency and escalation contact, and share it with the host and vendors."
+        },
+        {
+          "heading": "Measuring the amenity experience",
+          "body": "You cannot manage what you only hear about through complaints. Combine three kinds of data:\n\n- **Ratings and feedback:** in-app or survey ratings tagged by amenity, and themes in written comments and social posts.\n- **Audits:** scheduled inspections plus periodic **mystery-shopper audits**, where an independent visitor scores the site against a fixed checklist without warning. They show what a normal driver sees, not what staff prepare for a planned visit.\n- **Ticket rate per 1,000 sessions:** amenity tickets ÷ charging sessions × 1,000. Normalizing by sessions lets you compare a busy site with a quiet one.\n\n*Fictional example:* Site A had 42 restroom tickets on 28,000 sessions in a quarter: 42 ÷ 28,000 × 1,000 = **1.5 per 1,000**. Site B had 18 tickets on 6,000 sessions: **3.0 per 1,000**. Site B has fewer tickets but twice the rate, so it is the bigger problem.\n\nTrack a few amenity KPIs per site monthly: ticket rate by category, checklist pass rate, mystery-shop score, time to resolve amenity tickets, and the share of hours the amenity was actually open vs promised. Review the worst sites with the responsible party, not just internally."
+        }
+      ],
+      "experienceMap": "At Samuels & Associates you ran annual RFPs and renewals for building-service vendors, including **cleaning, maintenance and HVAC**, across a 20+ property portfolio, and you joined the property management team on site visits. That is the vendor-run side of amenity operations: scopes with frequencies, standards and renewal decisions.\n\nAt Sun Life you track SLAs and cut turnaround from 72 hours to 24-48 hours by changing the workflow, which is the same thinking behind service standards and normalized metrics like ticket rate per 1,000 sessions. Your census and claims trend work maps to spotting which sites are drifting.\n\n**Gap:** you have not personally run a staffed lounge, restroom program or F&B partnership. Say so, and lean on your ability to write clear standards, put them into vendor and host agreements, and measure whether they are met.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "Site A: 30 restroom tickets on 20,000 sessions. Site B: 12 tickets on 4,000 sessions. Which is true?",
+          "options": [
+            "Site A is worse because it has more tickets",
+            "Site B is worse: 3.0 per 1,000 sessions vs 1.5 for Site A",
+            "They are the same",
+            "You cannot compare sites with different traffic"
+          ],
+          "answer": 1,
+          "explanation": "Normalize by traffic: 30 ÷ 20,000 × 1,000 = 1.5 and 12 ÷ 4,000 × 1,000 = 3.0. Raw counts favor quiet sites; rates make sites comparable."
+        },
+        {
+          "type": "order",
+          "prompt": "Order a lounge opening routine.",
+          "items": [
+            "Unlock and turn on lights and HVAC",
+            "Walk the restrooms and lounge for cleanliness and stock",
+            "Test Wi-Fi and vending",
+            "Review overnight camera or incident notes and log anything open"
+          ],
+          "explanation": "Get the space usable, check what drivers will touch first, test the services, then catch anything from overnight that needs follow-up. Exact routines vary by site."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: A travel center host's staff cleans the restrooms. Ratings mentioning restrooms have dropped for six weeks, and mystery-shop scores show empty soap dispensers on weekends.",
+          "options": [
+            "Immediately hire a janitorial vendor and bill the host",
+            "Remove restrooms from the app listing",
+            "Share the data with the host, ask about weekend staffing, agree on a weekend check frequency and par levels, and re-audit in 30 days; propose a hybrid model if it does not improve",
+            "Do nothing; restrooms are the host's responsibility"
+          ],
+          "answer": 2,
+          "explanation": "The host owns it, but you own the driver experience. Lead with data, find the cause (weekend staffing), agree on a specific standard, measure again, and have a fallback such as a hybrid model."
+        }
+      ],
+      "interviewNote": "With the team moving to amenity-rich sites, expect \"How would you run a site with a lounge and restrooms?\" A strong line: \"I'd give every amenity an owner, a standard, a frequency and a way to know it failed. Cleaning frequency follows traffic, consumables have par levels, and I'd measure with ticket rate per 1,000 sessions plus mystery-shop audits. At Samuels I ran the RFPs for cleaning and maintenance vendors across 20+ properties, so I've written those standards into contracts.\""
+    },
+    {
+      "id": "m7-l3",
+      "title": "Security programs for charging sites",
+      "minutes": 9,
+      "competencies": [
+        "propertyMgmt",
+        "siteIssues",
+        "hostRelations"
+      ],
+      "summary": "CPTED basics, cameras, signage and patrols, working with host security, handling loitering humanely, vandalism and cable theft, and general privacy considerations for cameras.",
+      "sections": [
+        {
+          "heading": "CPTED: design the site so it feels and is safer",
+          "body": "**CPTED** (Crime Prevention Through Environmental Design) is a widely used approach that reduces opportunities for crime through the design and upkeep of a space. It is the cheapest security layer because it works all day without staff. Commonly cited principles:\n\n- **Natural surveillance:** people can see and be seen. Keep sightlines open between stalls, the host's storefront and the road. Trim shrubs (a common rule of thumb is below about 3 feet) and raise tree canopies (above about 6 to 8 feet) [verify]. Avoid tall walls or dumpsters that create hidden corners.\n- **Lighting:** even, glare-free light across stalls, paths and amenities, with no dark gaps between poles. The Illuminating Engineering Society publishes guidance on parking lot lighting levels [verify current IES recommended practice]. Uniformity matters as much as brightness.\n- **Natural access control:** clear entries and exits, defined paths to restrooms and lounges, fencing or planting that guides people.\n- **Territorial reinforcement:** the space looks owned: clear signs, branding, defined edges.\n- **Maintenance (image):** graffiti removed fast, broken lights fixed fast. Neglect signals that nobody is watching.\n\nOn your site visits, walk the site at night and ask: where could someone hide, and where would a driver feel alone?"
+        },
+        {
+          "heading": "Cameras, signage, patrols and the host's security team",
+          "body": "Layer security tools based on the site's actual risk, not a blanket standard:\n\n- **Cameras:** useful for deterrence and for evidence after the fact. They rarely stop an incident in progress unless someone is monitoring live. Check coverage of stalls, cabinets, entrances and amenity doors, plus night image quality.\n- **Signage:** \"video surveillance in use\" notices, posted hours, emergency numbers and the site's support contact. Signage supports deterrence and sets expectations.\n- **Emergency call points or help buttons** at larger sites, if there is a clear plan for who answers.\n- **Patrols:** host security, contracted guards, or scheduled drive-bys at higher-risk times. Patrols should have a route, a log and a clear scope of what guards may and may not do.\n\nMany amenity-rich hosts (malls, hotels, travel centers) already run security. **Coordinate rather than duplicate:**\n\n- Meet the host's security lead and exchange contacts and escalation paths.\n- Agree on what they cover in the charging area and lounge, and when they call you.\n- Share incident trends by time and location so patrols go where the problems are.\n- Clarify camera ownership and how footage is requested."
+        },
+        {
+          "heading": "Loitering and people experiencing homelessness",
+          "body": "Lounges, restrooms and shade attract people who are not charging. Most of them pose no threat. Handle this **humanely and safely**:\n\n- **Separate behavior from status.** Being unhoused is not a security incident. Blocking stalls, aggressive behavior, drug use or damaging equipment are behaviors you can address.\n- **Do not confront.** You and your vendors are not security. Vendors should be trained to disengage, leave and report, not argue or physically intervene.\n- **Use the right channel:** emergencies go to 911; non-emergency concerns to host security or the local non-emergency line; and many cities have **homeless outreach** teams or nonprofit partners who can offer services [verify local programs].\n- **Design and operations first:** good lighting, clear posted hours for lounges and restrooms, closing routines that check for people inside, and amenities kept clean and maintained.\n- **Be careful with rules and signage.** Local laws on loitering and trespass vary, and some practices raise legal and reputational issues. Work with the host and legal before posting rules or asking for enforcement [verify locally].\n\nDocument patterns (time, location, behavior), not descriptions of individuals."
+        },
+        {
+          "heading": "Vandalism, cable theft and camera privacy",
+          "body": "**Vandalism and cable theft:** public news reports in 2023 and 2024 described a rise in thieves cutting charging cables at sites in several U.S. cities, apparently for the copper inside, across multiple networks [verify current trends and figures]. Cut cables take stalls out of service and are costly to replace. General responses include better lighting and camera coverage of cables, patrols at the hours when thefts happen, quick repair to avoid signaling an easy target, and sharing patterns with law enforcement and the host. Hardware countermeasures are decided by engineering teams, not the asset manager.\n\n**Cameras and privacy (general, not legal advice):**\n\n- **No cameras** in restrooms or other places where people expect privacy.\n- **Video, not audio:** recording conversations can trigger wiretap or eavesdropping laws, and some states require all-party consent [verify].\n- **Notice:** post signs where cameras are in use.\n- **Biometrics:** facial recognition and similar tools are regulated in some places, for example Illinois' Biometric Information Privacy Act [verify].\n- **Retention and access:** keep footage only as long as policy allows, limit who can view it, and log requests from police or insurers. Preserve footage immediately after an incident, because systems overwrite."
+        }
+      ],
+      "experienceMap": "At Samuels & Associates you managed building-service vendors across a 20+ property portfolio, including **fire safety inspections and equipment replacement**, and you joined the property management team on site visits. You saw how an owner layers safety into vendor scopes and inspections, which is the operating side of a security program: lighting repairs, patrol contracts and inspection logs.\n\nAt Sun Life you work in insurance and do trend analysis on claims data, which maps to looking at incidents by time and location to target patrols and lighting.\n\n**Gap:** you have no security management or law enforcement background. Say so. Position yourself as someone who walks sites at night, fixes the environmental basics fast, coordinates with host security, and routes legal and privacy questions to experts.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "Which CPTED principle is mainly served by trimming shrubs and removing visual barriers between the stalls and the host's storefront?",
+          "options": [
+            "Territorial reinforcement",
+            "Natural surveillance",
+            "Access control",
+            "Target hardening"
+          ],
+          "answer": 1,
+          "explanation": "Natural surveillance means people can see and be seen. Open sightlines put passive observers (staff, other drivers) on the site at all hours."
+        },
+        {
+          "type": "order",
+          "prompt": "Order the response to a cluster of night-time cable cuts at one site.",
+          "items": [
+            "Preserve camera footage and file reports with police and internally",
+            "Restore service and take damaged stalls out of the app until repaired",
+            "Review lighting, camera coverage and the times of each incident",
+            "Agree on patrol timing with host security and adjust lighting or cameras",
+            "Track incidents for 60 days to see whether the measures worked"
+          ],
+          "explanation": "Evidence first, because systems overwrite. Then protect drivers from broken stalls, diagnose the pattern, act with the host and measure the result."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: A host manager asks you to install cameras with audio inside the lounge and one facing the restroom doors to deter people sleeping there.",
+          "options": [
+            "Agree; more coverage is always better",
+            "Install audio only, since it is cheaper",
+            "Explain that audio recording and anything that looks into private areas raise legal issues, route the request to legal, and propose lighting, posted hours, a closing sweep and host security checks instead",
+            "Refuse and end the conversation"
+          ],
+          "answer": 2,
+          "explanation": "Audio and privacy-sensitive placement carry legal risk, so legal reviews it. Meanwhile, solve the host's real problem with operational and design measures that work and keep the relationship."
+        }
+      ],
+      "interviewNote": "Security comes up in amenity questions: \"How would you make a site feel safe at night?\" A strong line: \"I start with CPTED: lighting with no dark gaps, open sightlines, clear paths and fast fixes so the site looks owned. Then cameras and patrols sized to the real risk, coordinated with the host's security team. I'd treat people who aren't charging with respect and address behavior, not status, through the right channels. I'd walk the site at night, the way I joined site visits at Samuels.\""
+    },
+    {
+      "id": "m7-l4",
+      "title": "Incident and emergency response",
+      "minutes": 10,
+      "competencies": [
+        "siteIssues",
+        "stakeholderComms",
+        "propertyMgmt"
+      ],
+      "summary": "A first-hour playbook for serious incidents, from vehicle strikes and fires to viral posts, plus incident reports, insurance claims and subrogation, and root cause.",
+      "sections": [
+        {
+          "heading": "The first-hour playbook",
+          "body": "Serious incidents are rare but define your reputation with hosts and leadership. Use the same five steps every time, in this order:\n\n1. **Safety:** people first. If anyone is hurt or in danger, call 911. Keep yourself, staff and vendors out of harm's way.\n2. **Make safe:** stop the hazard from spreading, but only within your training: cone off stalls, ask the host to block an area, take stalls out of service remotely through the right internal team, and dispatch a qualified vendor or the responsible service team.\n3. **Notify:** your manager and the internal teams your company requires for that incident type, the host contact, and the vendor. Follow your company's escalation policy; this lesson does not describe any company's internal process.\n4. **Document:** time-stamped facts, photos, witnesses, police report numbers, and a request to preserve camera footage.\n5. **Communicate:** short, factual updates to stakeholders on a set rhythm (\"next update at 3 pm\"), and customer-facing status in the app or support channels as appropriate.\n\nWrite these steps on a card. Under stress people skip step 4, and that is what makes claims and root-cause work fail later.\n\nThe remote asset manager's role is mostly coordination: you are often hundreds of miles away, so your value is getting the right people moving and keeping the record straight."
+        },
+        {
+          "heading": "Seven common incidents",
+          "body": "Fictional practice guidance; always follow your company's procedures and emergency services' directions.\n\n- **Vehicle strike on equipment:** if there is exposed wiring, fluid or a tilted cabinet, treat it as electrical: keep people away, take the stalls out of service, get a qualified technician. Get the driver's details, insurance and plate if possible, plus a police report number.\n- **Fire:** call 911, evacuate, do not attempt to fight a vehicle or equipment fire. Lithium-ion vehicle fires can reignite and may need large volumes of water and long monitoring [verify]. Afterward, no one restarts equipment until it is inspected.\n- **Flooding:** keep people out of standing water near electrical equipment. Take stalls offline, and inspect before re-energizing.\n- **Injury on site:** help through 911 if needed, do not admit fault or speculate, record facts and witnesses, notify per policy.\n- **Aggressive person:** do not engage. Staff and vendors leave the area and call 911 or host security.\n- **Power outage at night:** a dark site is a safety issue. Confirm whether the utility, the host or site equipment caused it, update the app status, check lighting, and consider temporary lighting or security if it lasts.\n- **Media or viral post:** do not argue online. Fix the problem, tell your communications team, and let them decide on any public response."
+        },
+        {
+          "heading": "Incident reports",
+          "body": "An incident report is the single record everyone will use: the claims adjuster, legal, the host, and you in six months. Write it within 24 hours while memories are fresh, and keep it factual.\n\nA solid report includes:\n\n- **Who, what, where, when:** site, stall or area, date and time, people involved (by role), and how you learned of it.\n- **Sequence of events:** what happened, in order, without opinions or blame. \"Vehicle contacted post 4 at about 9:40 pm\" rather than \"careless driver smashed into post\".\n- **Evidence:** photos (wide and close), video preservation request, police report number, witness contacts, driver and insurance details.\n- **Response:** actions taken and when, who was notified.\n- **Impact:** stalls out of service and for how long, injuries, damage to host property.\n- **Follow-ups:** owners and due dates.\n\nAvoid admissions of fault and guesses about cause in the report; mark unknowns as unknown. Store it where legal and claims teams can find it, and link it to the related tickets."
+        },
+        {
+          "heading": "Insurance claims and subrogation (high level)",
+          "body": "Claims work is usually handled by risk or insurance teams, but the asset manager supplies the facts. At a high level:\n\n- **First-party property claims** cover your own damaged equipment under your company's property coverage, subject to deductibles.\n- **Third-party liability claims** arise when someone says the site caused them harm, for example a trip and fall. These go to the liability carrier and legal; never discuss fault with the claimant.\n- **Subrogation** is the insurer's right, after paying a claim, to recover the money from the party that caused the loss. If a driver hits a charger, the operator (or its insurer) may pursue the driver's auto insurer. Subrogation only works if you captured the driver's details, insurance, a police report, photos and preserved video.\n- **Waivers of subrogation** in host or vendor agreements can limit recovery between the parties, which is why those clauses matter [verify per agreement].\n- **Host property:** if host paving or a canopy was damaged, coordinate so the host knows who is claiming what.\n\nMany operators self-fund small losses below a deductible, so cost recovery may run directly against the at-fault party [verify company practice]."
+        },
+        {
+          "heading": "Root cause and prevention",
+          "body": "Closing the incident is not the end. Within a couple of weeks, ask **why it happened** and **where else it could happen**.\n\n- **5 Whys:** \"Why was the post hit?\" Drivers reversed into it. \"Why?\" The stall is short and has no wheel stop. \"Why?\" The layout changed when the host restriped. Now you have a fixable cause.\n- **Look across the portfolio:** other sites with the same layout, equipment generation or lighting design.\n- **Choose controls:** bollards or wheel stops, better lighting, signage, a vendor SOW change, a patrol schedule, or an agreement change with the host.\n- **Track it:** add the incident type to your site health data so trends show up before the next serious event.\n\n*Fictional example:* Three vehicle strikes in a year at different sites all happened at stalls without wheel stops on the end of a row. A small campaign to add wheel stops and bollard sleeves at 12 similar stalls costs less than one repair plus downtime."
+        }
+      ],
+      "experienceMap": "At Samuels & Associates you managed fire safety inspection and equipment replacement vendors across 20+ properties and reviewed 120+ legal invoices, so you have seen the paper trail that follows when something goes wrong on a property, and why vendor agreements spell out insurance and responsibility.\n\nAt Sun Life you work in **group** insurance (benefits), and you analyze claims data for trends. That gives you comfort with claims documentation, coverage language and using claims patterns to prevent repeats. Be precise: property and liability claims and subrogation work differently from group benefits.\n\n**Gap:** you have not personally run an emergency response or a property damage claim. Say so, and show that you know the order of operations, document precisely, and know when to hand off to emergency services, risk and legal.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "What does subrogation mean in the context of a driver hitting a charger?",
+          "options": [
+            "After paying for the damage, the insurer (or self-insured operator) seeks recovery from the at-fault party, such as the driver's auto insurer",
+            "The driver must pay a fine to the host",
+            "The host's insurer automatically pays for all equipment",
+            "The operator cancels the host agreement"
+          ],
+          "answer": 0,
+          "explanation": "Subrogation lets the party that paid the loss step into the shoes of the injured party and recover from whoever caused it. Good evidence at the scene makes it possible."
+        },
+        {
+          "type": "order",
+          "prompt": "Put the first-hour playbook in order.",
+          "items": [
+            "Safety: people first, call 911 if needed",
+            "Make safe: cone off, take stalls out of service, dispatch qualified help",
+            "Notify: manager, required internal teams, host and vendor",
+            "Document: time-stamped facts, photos, witnesses, preserve video",
+            "Communicate: short factual updates on a set rhythm"
+          ],
+          "explanation": "People before property, contain the hazard, get the right people moving, lock in the evidence, then keep everyone informed. In practice steps overlap, but the priority order holds."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: At 10 pm a host texts you a photo: a car has knocked a charging post off its base, cables are on the ground, and the driver is about to leave.",
+          "options": [
+            "Ask the host to plug the post back in",
+            "Tell the host to keep people away and ask (not force) the driver to stay or share insurance and plate details, ask for a police report, take the stalls out of service through the right team, dispatch a qualified technician, request footage preservation, then file the report",
+            "Wait until morning and send a vendor",
+            "Post on social media asking for witnesses"
+          ],
+          "answer": 1,
+          "explanation": "Exposed equipment is an electrical hazard, so keep people away and get qualified help. Capturing driver details, a police report and video now is what makes cost recovery possible later. Nobody should confront or detain the driver."
+        }
+      ],
+      "interviewNote": "Expect \"A car hit a charger at night. Walk me through it.\" A strong line: \"First safety and make safe: keep people away, take the stalls out of service, get a qualified tech. Then notify, and lock in the evidence, driver and insurance details, police report and video, because that's what makes recovery through subrogation possible. Afterward I'd ask why it happened and check other stalls with the same layout. I work in insurance at Sun Life, so I know how much a claim depends on documentation captured on day one.\""
+    },
+    {
+      "id": "m7-l5",
+      "title": "Portfolio strategy and host QBRs",
+      "minutes": 10,
+      "competencies": [
+        "hostRelations",
+        "dataAnalysis",
+        "propertyMgmt"
+      ],
+      "summary": "Site health scorecards, tiering sites, running quarterly business reviews with hosts, an 18-month renewal pipeline, winning back unhappy hosts and deciding when to exit or relocate.",
+      "sections": [
+        {
+          "heading": "Site health scorecards and tiers",
+          "body": "A **site health scorecard** turns scattered data into one view per site, so you can compare a portfolio at a glance. Building on the host health score idea from the retention lesson, a fuller illustrative scorecard has five areas (fictional weights):\n\n- **Driver experience (30%):** ratings, amenity ticket rate per 1,000 sessions, mystery-shop score.\n- **Asset condition (20%):** open non-charging tickets, overdue PM, age of key assets like lighting and shade.\n- **Operations (15%):** time to resolution, repeat issues, vendor SLA attainment at the site.\n- **Host relationship (20%):** responsiveness, open host asks, sentiment from the last QBR, host-sourced complaints.\n- **Commercial (15%):** utilization trend, months to notice date, cost to serve vs plan.\n\nScore each 1 to 5, weight and total. Keep definitions written down so the score means the same thing every month.\n\nThen **tier** sites to decide where your time goes:\n\n- **Tier 1:** strategic or high-volume sites and flagship amenity sites. Quarterly QBRs, monthly check-ins, visits each quarter or more.\n- **Tier 2:** solid sites. Semiannual reviews, visits as needed.\n- **Tier 3:** small or stable sites. Annual review, data-driven monitoring.\n\nA low health score on a Tier 1 site is your top priority."
+        },
+        {
+          "heading": "Running a host QBR",
+          "body": "A **quarterly business review (QBR)** is a structured meeting with the host's decision makers, not just the daily contact. It turns the relationship from reactive tickets into a shared plan.\n\nA 45-minute agenda:\n\n1. **Their priorities first (10 min):** what is changing for them: renovations, new management, traffic goals, complaints.\n2. **Scorecard review (10 min):** sessions and trends, driver feedback on their amenities, issues resolved and how fast.\n3. **What we fixed and what is open (10 min):** owned, dated actions on both sides.\n4. **Opportunities (10 min):** cost-sharing ideas, amenity upgrades, events, cross-promotion.\n5. **Asks and next steps (5 min):** specific, written, with owners.\n\n**Data to bring:** a one-page scorecard, a few driver comments (good and bad), a before and after on something you fixed, and a simple trend chart. Bring data the host values, like peak charging times that line up with their store hours.\n\n**Asks to make:** restroom hours that match the site, a named security contact, approval for a sign, early notice of construction. Make one or two clear asks rather than ten vague ones, and send a written summary within 48 hours."
+        },
+        {
+          "heading": "The renewal pipeline and early-warning signals",
+          "body": "The retention lesson walked through a single renewal starting 12 months out. At portfolio level, run a **pipeline** that looks **18 months ahead**, because notice windows can fall 6 to 12 months before expiration [verify per agreement], and large or amenity-rich sites need time for capital plans.\n\nPipeline stages (illustrative):\n\n- **18 months:** list all agreements expiring or with notice dates in the window. Abstract key clauses.\n- **15 months:** score each site, decide the intent: renew as is, renegotiate, relocate or exit.\n- **12 months:** host conversation on goals; align internally on budget and terms.\n- **9 to 6 months:** proposals and negotiation through legal or real estate.\n- **Before the notice date:** signed or a decision made, never a missed deadline.\n\nReview the pipeline monthly with columns for site, tier, health score, notice date, intent, next step and owner.\n\n**Early-warning signals** at portfolio level: a falling health score two quarters in a row, a host decision maker who skips QBRs, a property listed for sale, redevelopment permits, a competing charger appearing nearby, and the host asking for an agreement copy out of the blue."
+        },
+        {
+          "heading": "Win-back, exit or relocate",
+          "body": "**Winning back an unhappy host:**\n\n1. **Listen fully** and write down every grievance, without defending.\n2. **Own what is yours** and fix one visible thing fast, ideally within two weeks.\n3. **Agree on a written recovery plan** with dates on both sides.\n4. **Raise the cadence:** weekly updates until trust returns.\n5. **Close the loop** at the next QBR with data showing the change.\n\n**When to exit or relocate** (a decision made with leadership, real estate and finance, not alone):\n\n- The host plans redevelopment and the relocation option is worse than a nearby alternative.\n- Renewal terms would make the site uneconomic, considering restoration cost if you leave.\n- Chronic security or access problems that design and patrols have not fixed.\n- Amenities no longer meet driver needs and the host will not invest or let you invest.\n\nCompare **renew** vs **relocate** vs **exit** on driver impact, total cost (including restoration and new construction), timeline and network coverage. A planned exit with notice and a nearby replacement protects drivers; a surprise exit does not.\n\n*Fictional example:* A host's lounge closes permanently and the host declines a shared rebuild. A site two miles away offers 24/7 restrooms and food. Relocation may serve drivers better, if the timeline avoids a coverage gap."
+        }
+      ],
+      "experienceMap": "At Samuels & Associates you built a **contract and renewal tracker** and ran annual vendor RFPs and renewals across a 20+ property portfolio. A host renewal pipeline is the same tool pointed at hosts: dates, intent, owner and next step for every agreement, reviewed on a schedule.\n\nAt Sun Life you own renewals for 30+ accounts with about $18M in annualized premium and are the point of contact for 15+ broker partners. You know how to prepare for a renewal with data, read early signs that an account is at risk, and hold a relationship through a tough year. Your census and claims trend analysis maps to building a site health scorecard.\n\n**Gap:** you have not run QBRs with property owners or made a site exit decision. Say so, and show that you already run a renewal book and that the method transfers.",
+      "check": [
+        {
+          "type": "mc",
+          "prompt": "Why look 18 months ahead in a host renewal pipeline rather than 12?",
+          "options": [
+            "Because agreements always expire after 18 months",
+            "Because notice windows can fall months before expiration and amenity-rich sites may need time for capital plans and negotiation",
+            "Because hosts prefer early calls",
+            "There is no reason; 12 months is always enough"
+          ],
+          "answer": 1,
+          "explanation": "The effective deadline is the notice date, not the expiration date. Starting earlier leaves time to score, decide intent, align budgets and negotiate."
+        },
+        {
+          "type": "order",
+          "prompt": "Order the QBR agenda.",
+          "items": [
+            "The host's priorities and changes",
+            "Scorecard review: sessions, feedback, resolution",
+            "What we fixed and what is open, with owners",
+            "Opportunities: upgrades and cost sharing",
+            "Asks and next steps, with a written summary after"
+          ],
+          "explanation": "Start with the host so the meeting is about their goals, then show data, then accountability, then opportunities, then concrete asks."
+        },
+        {
+          "type": "scenario",
+          "prompt": "Fictional: A Tier 1 hotel host's health score fell two quarters in a row, the GM skipped the last QBR, and the notice date is 10 months away.",
+          "options": [
+            "Wait for the GM to reach out",
+            "Send the renewal paperwork early to lock it in",
+            "Start planning an exit immediately",
+            "Treat it as at risk: request a meeting with the GM, listen to grievances, fix one visible issue within two weeks, agree on a written recovery plan, and move the site to the top of the renewal pipeline"
+          ],
+          "answer": 3,
+          "explanation": "Two declining quarters plus a disengaged decision maker are early-warning signals. A structured win-back gives the best chance to keep the host, with enough time left before the notice date."
+        }
+      ],
+      "interviewNote": "The insider note says the team wants people who keep hosts in the portfolio long term, so expect \"How would you manage a portfolio of hosts?\" A strong line: \"I'd score every site on driver experience, asset condition, operations, host relationship and commercials, tier them, and run QBRs with Tier 1 hosts. I'd keep an 18-month renewal pipeline so a notice date never surprises us. At Sun Life I run a 30+ account renewal book, and at Samuels I built the renewal tracker for a 20+ property portfolio, so this is a method I already use.\""
+    }
+  ]
+}

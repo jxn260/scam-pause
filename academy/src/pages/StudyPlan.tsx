@@ -1,8 +1,8 @@
-import { Button, Card, Page, Pill } from '../components/ui';
+import { Button, Card, ConfirmButton, Page, Pill } from '../components/ui';
 import { plan, sims } from '../content';
 import { currentPlanDay, taskKey } from '../lib/plan';
 import { addXp, today } from '../lib/progress';
-import { useStore } from '../store';
+import { useStore, link } from '../store';
 import type { PlanTask } from '../types';
 
 function routeFor(t: PlanTask): string {
@@ -55,7 +55,7 @@ export default function StudyPlan() {
     );
 
   return (
-    <Page title="14-day study plan" back="/more" right={<button className="text-sm text-slate-500" onClick={() => confirm('Restart the plan from today?') && update((p) => ({ ...p, plan: { startDate: day, done: [] } }))}>Restart</button>}>
+    <Page title="14-day study plan" back="/more" right={<ConfirmButton plain confirmText="Restart?" onConfirm={() => update((p) => ({ ...p, plan: { startDate: day, done: [] } }))}>Restart</ConfirmButton>}>
       <p className="mb-3 text-sm text-slate-600">Today is day {current}. Tap a task to open it, and tick it when done. You can work ahead or catch up on any day.</p>
       <div className="space-y-3">
         {plan.map((d) => {
@@ -80,7 +80,7 @@ export default function StudyPlan() {
                         <button onClick={() => toggle(k)} aria-label={done.has(k) ? 'Mark not done' : 'Mark done'} className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border text-lg ${done.has(k) ? 'border-emerald-500 bg-emerald-500 text-white' : 'border-slate-300 bg-white'}`}>
                           {done.has(k) ? '✓' : ''}
                         </button>
-                        <a href={`#${routeFor(t)}`} className={`flex min-h-11 flex-1 items-center justify-between rounded-xl bg-slate-50 px-3 py-2 text-sm ${done.has(k) ? 'text-slate-400 line-through' : ''}`}>
+                        <a href={link(routeFor(t))} className={`flex min-h-11 flex-1 items-center justify-between rounded-xl bg-slate-50 px-3 py-2 text-sm ${done.has(k) ? 'text-slate-400 line-through' : ''}`}>
                           <span>{ICON[t.kind]} {t.label}</span>
                           <span className="shrink-0 pl-2 text-xs text-slate-500">{t.minutes}m</span>
                         </a>
