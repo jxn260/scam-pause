@@ -1,0 +1,2222 @@
+{
+  "disclaimer": "Fictional practice data. Every site, host, vendor, person, ticket, price, SLA target and number in this simulation is invented for training. None of it reflects any real company's tools, policies, org structure or figures. \"Practice target\" and \"practice assumption\" mark invented values used only for scoring.",
+  "role": "Market Asset Manager, Charging (North America Charging Operations), practice simulation",
+  "market": "Central Texas (fictional practice submarket)",
+  "days": [
+    {
+      "day": 1,
+      "title": "Inherit the market",
+      "intro": "You start Monday with a laptop, a ticket queue and a handover note from the previous manager, who left three weeks ago. Before you fix anything, read the data, sort what is urgent from what is loud, and set up the rhythms that will keep eight sites and their hosts from slipping."
+    },
+    {
+      "day": 2,
+      "title": "Field day",
+      "intro": "You spend the day driving the market and walking sites. What you see in person rarely matches the ticket text, so turn findings into clear work orders, brief a Spanish-speaking crew, and make the safety calls nobody else will make for you."
+    },
+    {
+      "day": 3,
+      "title": "Vendors & money",
+      "intro": "Invoices, purchase orders and vendor performance land on your desk at once. Pay only for what was ordered, received and done, hold a vendor to a standard without burning the relationship, and ask for money the right way when the budget does not fit the problem."
+    },
+    {
+      "day": 4,
+      "title": "Hosts & customers",
+      "intro": "Hosts are the reason the sites exist, and several of them are up for renewal. Today you calm an upset host, plan renewals, price a cost share, and protect drivers from bad app data at a site that just opened."
+    },
+    {
+      "day": 5,
+      "title": "Crisis & reporting",
+      "intro": "The week ends with a safety post going viral at night, a charging hardware problem that is not yours to fix but is yours to coordinate, and a preventive maintenance decision. Then you write the weekly report and set next week up to be calmer than this one."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "d1-t1",
+      "day": 1,
+      "kind": "rank",
+      "title": "Sort the inherited backlog",
+      "channel": "email",
+      "from": "Alex Moreno, Regional Charging Ops Manager (your manager, fictional)",
+      "brief": "Welcome aboard! Before you dive into the live queue, here are five items the previous manager left open. I haven't triaged them, they're in the order they came in. Tell me how you'd sequence them today and we'll compare notes at 4 pm.\n\n1. Site B: host asked for two more trash cans by the stalls.\n2. Site C: wayfinding sign from the main road is faded and leaning; about 6 tickets a month from drivers circling the lot.\n3. Site A: level 2 lights out over stalls 5 to 8 and on the stair landing for three nights. The ticket was filed as \"Lighting, P3, cosmetic\".\n4. Site D: the host's property manager emailed about the agreement renewal three weeks ago. No reply yet. Agreement expires in about 4 months.\n5. Site H (opened last month): app says open 24/7, but the hotel gate locks 11 pm to 6 am. Two drivers got stuck outside the gate this week.",
+      "competencies": [
+        "siteIssues",
+        "customerExperience"
+      ],
+      "weight": 1.5,
+      "targetMinutes": 4,
+      "question": "Rank the five items from first to act on to last.",
+      "items": [
+        "Site A: dark level 2 stalls and stair landing at night (re-prioritize from P3; personal safety)",
+        "Site H: app says 24/7 but the gate locks at 11 pm, drivers stranded (customer stranding, wrong data)",
+        "Site D: renewal email unanswered for 3 weeks, 4 months to expiry (host retention risk with a deadline)",
+        "Site C: faded, leaning wayfinding sign driving repeat tickets (recurring experience friction)",
+        "Site B: host request for two more trash cans (low-risk request)"
+      ],
+      "explanation": "Safety first: a dark garage level and stairwell at night is a personal-safety hazard, whatever the ticket label says. Mislabeled \"cosmetic\" tickets are a classic trap. Next is active customer harm: drivers are being sent to a locked gate every night until the data is fixed. The Site D renewal is not an emergency today, but three weeks of silence with four months left is a real retention risk, so it gets a same-day call. The Site C sign creates repeat friction and should be scheduled. The trash can request matters for the host relationship but is low risk; acknowledge it and batch it."
+    },
+    {
+      "id": "d1-t2",
+      "day": 1,
+      "kind": "calc",
+      "title": "What is the real SLA rate?",
+      "channel": "report",
+      "from": "Market dashboard export (fictional practice data)",
+      "brief": "The dashboard headline says the market hit \"69% on time\" over the last 30 days, and your manager will ask you about it on Friday. You pull the raw export to check. The handover note says the practice definition is: a ticket counts as on time only if it was resolved within its practice target and was not reopened within 7 days (a reopen means the fix did not hold). Duplicate tickets that were merged into another ticket are excluded from the count.",
+      "facts": [
+        {
+          "label": "Tickets closed, last 30 days (raw)",
+          "value": "51"
+        },
+        {
+          "label": "Of those, duplicates merged into another ticket",
+          "value": "3"
+        },
+        {
+          "label": "Non-duplicate tickets closed within practice target",
+          "value": "33"
+        },
+        {
+          "label": "Of those 33, reopened within 7 days",
+          "value": "5"
+        },
+        {
+          "label": "Practice target",
+          "value": "90% on time"
+        }
+      ],
+      "competencies": [
+        "dataAnalysis",
+        "siteIssues"
+      ],
+      "weight": 1,
+      "targetMinutes": 4,
+      "question": "What is the market SLA rate under the practice definition? (percent, one decimal)",
+      "answer": 58.3,
+      "unit": "%",
+      "tolerance": 0.5,
+      "workings": "Remove duplicates from the denominator: 51 - 3 = 48 tickets.\nRemove reopened tickets from the on-time count: 33 - 5 = 28 tickets.\nSLA rate = 28 / 48 = 0.5833, so 58.3%.\nThe dashboard's 69% is 33 / 48 = 68.75%, which ignores reopens. Against a 90% practice target the market is about 32 points short, and repeat fixes are a quality-of-resolution problem worth calling out."
+    },
+    {
+      "id": "d1-t3",
+      "day": 1,
+      "kind": "multi",
+      "title": "Set your operating rhythm",
+      "channel": "meeting",
+      "from": "Alex Moreno, Regional Charging Ops Manager (your manager, fictional)",
+      "brief": "In our 1:1, Alex asks you to come back tomorrow with the routines you'll run from week one. \"The last person was great at firefighting but nobody heard from them until something broke. I want hosts, vendors and the queue on a rhythm.\" You have 8 sites, 6 active vendors, about 50 tickets a month, and four host agreements expiring in the next 12 months.",
+      "competencies": [
+        "stakeholderComms",
+        "propertyMgmt",
+        "hostRelations"
+      ],
+      "weight": 1,
+      "targetMinutes": 4,
+      "question": "Which of these belong in your first-two-weeks operating plan? Select all that apply.",
+      "options": [
+        {
+          "text": "A daily 15-minute review of open P1/P2 tickets and anything aging past its practice target.",
+          "correct": true,
+          "feedback": "Yes. Time to resolution is the core metric, and aging tickets are where SLA misses hide."
+        },
+        {
+          "text": "Ask each vendor to self-report its monthly response times and use those numbers as the scorecard.",
+          "correct": false,
+          "feedback": "No. A scorecard has to come from your own ticket timestamps and photo evidence. Self-reported numbers are what you check against, not your source."
+        },
+        {
+          "text": "A contract-expiry calendar with a host touchpoint cadence, starting with agreements expiring within 6 months.",
+          "correct": true,
+          "feedback": "Yes. Renewals are won months before expiry. Hosts who only hear from you when something breaks are the ones who leave."
+        },
+        {
+          "text": "Put every vendor contract out to bid in week one to show early savings.",
+          "correct": false,
+          "feedback": "No. You have no performance baseline yet, and a blanket rebid unsettles the vendors you depend on this week. Rebid selectively, with data."
+        },
+        {
+          "text": "A site visit route that covers all 8 sites in the first three weeks, starting with the most tickets and the soonest renewals.",
+          "correct": true,
+          "feedback": "Yes. You cannot own sites you have not walked, and visiting high-risk hosts first doubles as relationship repair."
+        },
+        {
+          "text": "Route all host emails into the ticket queue so hosts get the same response as drivers.",
+          "correct": false,
+          "feedback": "No. Hosts are partners with commercial agreements, not ticket submitters. Log their issues, but keep a direct, personal channel."
+        }
+      ]
+    },
+    {
+      "id": "d1-t4",
+      "day": 1,
+      "kind": "decision",
+      "title": "Pick your first root-cause project",
+      "channel": "report",
+      "from": "Market dashboard export, last 90 days (fictional practice data)",
+      "brief": "You have room for one focused improvement project this month, on top of the live queue. You pull 90 days of tickets by category. Before choosing, you check what is already in motion: the Site D gate tickets spiked after the garage changed its access process, and the previous manager filed corrected arrival instructions with the app data team two weeks ago.",
+      "facts": [
+        {
+          "label": "Lighting",
+          "value": "31 tickets; 24 of them at Sites A, D and G (repeats on the same fixtures)"
+        },
+        {
+          "label": "Access / gate",
+          "value": "22 tickets; 17 at Site D. Weekly count fell from 9 to 2 since the instructions fix"
+        },
+        {
+          "label": "Cleanliness",
+          "value": "15 tickets, spread across 7 sites, no site above 3"
+        },
+        {
+          "label": "Damage",
+          "value": "8 tickets, highest average cost per ticket ($540)"
+        },
+        {
+          "label": "App info",
+          "value": "12 tickets, almost all at new Site H"
+        }
+      ],
+      "competencies": [
+        "dataAnalysis",
+        "propertyMgmt"
+      ],
+      "weight": 1,
+      "targetMinutes": 4,
+      "question": "Which do you make your first root-cause project?",
+      "options": [
+        {
+          "text": "Cleanliness: it touches 7 of 8 sites, so a bigger cleaning contract improves the whole market at once.",
+          "points": 0.2,
+          "feedback": "Spread-out, low-count issues are the weakest place to start. No site has a pattern, and a portfolio-wide contract increase spends money without a root cause."
+        },
+        {
+          "text": "Site D gate: the biggest single-site cluster, so own it as this month's project.",
+          "points": 0.5,
+          "feedback": "It is a big cluster, but the fix is already in place and the trend is falling. Monitor it and confirm it holds rather than spending your project slot on it."
+        },
+        {
+          "text": "Lighting at Sites A, D and G: the largest category, concentrated on repeat fixtures, with a night-safety angle.",
+          "points": 1,
+          "feedback": "Best. It is the largest category, concentrated at three sites, it keeps repeating (a fix-and-fail pattern points to aging equipment), and dark sites are a safety issue. This is a preventive maintenance campaign waiting to be sized."
+        },
+        {
+          "text": "Damage: it has the highest cost per ticket, so replace the damage vendor first.",
+          "points": 0,
+          "feedback": "Eight tickets is a small base, and cost per ticket alone does not show the vendor is the root cause. Jumping to \"replace the vendor\" before diagnosing is a solution looking for a problem."
+        }
+      ]
+    },
+    {
+      "id": "d1-t5",
+      "day": 1,
+      "kind": "decision",
+      "title": "Which host do you call first?",
+      "channel": "report",
+      "from": "Host agreement tracker (fictional practice data)",
+      "brief": "Your handover includes a host tracker that has not been updated in a month. Three hosts stand out. The Site D property manager, Priya Natarajan, sent a renewal email three weeks ago that nobody answered. Her agreement expires in about 4 months, and her last line was \"Happy to keep this going if someone on your side engages.\" The Site A hotel GM has had no contact since spring; her agreement expires in 5 months. The Site G outlet mall host is happy and has asked for better signage; its agreement expires in 7 months.",
+      "competencies": [
+        "hostRelations",
+        "stakeholderComms"
+      ],
+      "weight": 1.5,
+      "targetMinutes": 3,
+      "question": "What is your first move on host relationships this week?",
+      "options": [
+        {
+          "text": "Send all three hosts the same short introduction email today, so nobody feels left out.",
+          "points": 0.5,
+          "feedback": "Better than silence, and everyone should hear from you this week. But a template to a host whose renewal email sat unanswered for three weeks reads as more of the same. Site D needs a personal call."
+        },
+        {
+          "text": "Call Site G first. A happy host is an easy early win, and the signage ask is simple.",
+          "points": 0.2,
+          "feedback": "Starting with the easiest conversation feels good, but it leaves your most time-sensitive risk waiting longer. Easy wins come after the urgent ones."
+        },
+        {
+          "text": "Call Priya at Site D today: own the silence, ask what she needs from the renewal, set a meeting date, then send a written recap.",
+          "points": 1,
+          "feedback": "Best. She has a deadline, she is willing to renew, and she is waiting on you. A same-day call that owns the gap and ends with a dated next step protects a site you can still easily keep. Then book Site A, the next highest risk."
+        },
+        {
+          "text": "Hold off on host calls until you have visited all eight sites, so you have something concrete to say.",
+          "points": 0,
+          "feedback": "Three weeks of silence turns into six. Hosts do not need you to have every answer. They need to know someone owns the relationship. Visits and calls happen in parallel."
+        }
+      ]
+    },
+    {
+      "id": "d2-t1",
+      "day": 2,
+      "kind": "multi",
+      "title": "Lounge site walkthrough",
+      "channel": "site",
+      "from": "Your site visit notes, Site F · Mueller lounge site",
+      "brief": "Site F is the market's amenity-rich site: 10 stalls, a driver lounge with restrooms and seating, and a covered walkway from the stalls. Under the agreement, you maintain the lounge and walkway; the host runs the café next door. You walk it at 7:30 am and note six findings. You can open action today on some and put the rest on the quarterly improvement list.",
+      "facts": [
+        {
+          "label": "Restroom",
+          "value": "Accessible door push-button does nothing; the door is heavy to pull"
+        },
+        {
+          "label": "Lounge",
+          "value": "Fire extinguisher inspection tag expired two months ago"
+        },
+        {
+          "label": "Lounge",
+          "value": "Two of ten chairs have small upholstery tears"
+        },
+        {
+          "label": "Walkway",
+          "value": "One of three walkway lights out, another flickering"
+        },
+        {
+          "label": "Café (host-run)",
+          "value": "Out of oat milk; a driver complained"
+        },
+        {
+          "label": "Lounge",
+          "value": "Wi-Fi sign shows last month's password"
+        }
+      ],
+      "competencies": [
+        "propertyMgmt",
+        "siteIssues"
+      ],
+      "weight": 1.5,
+      "targetMinutes": 4,
+      "question": "Which findings need a work order or action opened today? Select all that apply.",
+      "options": [
+        {
+          "text": "Accessible restroom door push-button not working",
+          "correct": true,
+          "feedback": "Yes. Accessibility failures shut some drivers out of the amenity entirely and carry compliance exposure. Open it today. (Check the exact requirements locally: verify.)"
+        },
+        {
+          "text": "Expired fire extinguisher inspection tag",
+          "correct": true,
+          "feedback": "Yes. Life-safety equipment out of inspection is a compliance gap you own as the amenity operator. Book the fire safety vendor now."
+        },
+        {
+          "text": "Two chairs with small upholstery tears",
+          "correct": false,
+          "feedback": "Cosmetic. Put it on the quarterly refresh list and keep an eye on it."
+        },
+        {
+          "text": "Walkway lights out and flickering",
+          "correct": true,
+          "feedback": "Yes. Path-of-travel lighting between the stalls and the lounge is a night-safety issue, and a flicker often means the next failure is close."
+        },
+        {
+          "text": "Café out of oat milk",
+          "correct": false,
+          "feedback": "Not yours to fix. It is the host's operation. Mention it in your visit summary if it is a pattern, but do not open a work order."
+        },
+        {
+          "text": "Wi-Fi sign with an old password",
+          "correct": false,
+          "feedback": "Worth a quick fix while you are there (ask the host for the current password), but it does not need a same-day work order."
+        }
+      ]
+    },
+    {
+      "id": "d2-t2",
+      "day": 2,
+      "kind": "write",
+      "title": "Work order: Site A garage lighting",
+      "channel": "site",
+      "from": "Your site visit notes, Site A · Riverside hotel garage",
+      "brief": "You walk Site A at 9 pm. On level 2, four ceiling fixtures over stalls 5 to 8 are out. The light on the stair B landing next to the stalls is out too. One fixture over stall 6 has a cracked lens and is hanging about 6 inches below the ceiling, held only by its wiring. The hotel's security desk is at the garage entrance (24/7); vendors check in there for a temporary pass. Lumen Facility Services is the lighting vendor under contract, and finance has issued the PO.",
+      "facts": [
+        {
+          "label": "Vendor",
+          "value": "Lumen Facility Services (lighting)"
+        },
+        {
+          "label": "PO",
+          "value": "PO-CTX-4471 (labor $185/hr, LED fixtures $240 each, one trip charge, lift rental)"
+        },
+        {
+          "label": "Practice targets",
+          "value": "P1 make safe within 4 hours; P2 resolve within 24 hours"
+        },
+        {
+          "label": "Access",
+          "value": "Check in at the hotel security desk, garage entrance on River St"
+        },
+        {
+          "label": "Host contact",
+          "value": "Marisol Vega, hotel GM"
+        }
+      ],
+      "competencies": [
+        "propertyMgmt",
+        "vendorMgmt",
+        "siteIssues"
+      ],
+      "weight": 1.5,
+      "targetMinutes": 10,
+      "prompt": "Write the work order to Lumen Facility Services. It should be specific enough that a crew who has never been to Site A can do the job right the first time, and clear enough that you can check the invoice against it later.",
+      "deliverable": "work_order",
+      "language": "en",
+      "minWords": 80,
+      "maxWords": 240,
+      "rubric": [
+        {
+          "criterion": "Exact location and scope",
+          "points": 2.5,
+          "lookFor": "Names Site A, level 2, stalls 5 to 8, the stair B landing and the hanging fixture over stall 6, and asks for the four fixtures and the landing light to be replaced and the stall 6 fixture made safe."
+        },
+        {
+          "criterion": "Priority and deadlines",
+          "points": 2,
+          "lookFor": "Treats the hanging fixture as urgent (make safe within about 4 hours, tonight) and gives a firm deadline for the full repair. Asks for a confirmed ETA."
+        },
+        {
+          "criterion": "Safety and site conditions",
+          "points": 2,
+          "lookFor": "Requires stalls under the work to be coned off, safe lift or ladder use, no blocking the ramp or exit, and keeping hands off charging equipment."
+        },
+        {
+          "criterion": "Access and contacts",
+          "points": 1.5,
+          "lookFor": "Includes the security desk check-in, the entrance, and your contact details for issues on site."
+        },
+        {
+          "criterion": "Completion evidence and billing",
+          "points": 2,
+          "lookFor": "Asks for before and after photos labeled by stall, a note of any extra findings, and quotes the PO number so the invoice can be matched."
+        }
+      ],
+      "localChecks": [
+        {
+          "label": "Names the stalls or level",
+          "anyOf": [
+            "stall",
+            "level 2",
+            "stair"
+          ],
+          "points": 2
+        },
+        {
+          "label": "Flags the hanging fixture as urgent",
+          "anyOf": [
+            "hanging",
+            "make safe",
+            "make it safe",
+            "urgent",
+            "p1",
+            "tonight"
+          ],
+          "points": 2
+        },
+        {
+          "label": "Sets a deadline or ETA",
+          "anyOf": [
+            "eta",
+            "within",
+            "/\\bby (tonight|tomorrow|\\d)/",
+            "/\\b\\d{1,2}(:\\d{2})?\\s?(am|pm)\\b/",
+            "hours"
+          ],
+          "points": 2
+        },
+        {
+          "label": "Traffic control or safety",
+          "anyOf": [
+            "cone",
+            "barricade",
+            "close off",
+            "block",
+            "lift",
+            "safety"
+          ],
+          "points": 1.5
+        },
+        {
+          "label": "Photo evidence",
+          "anyOf": [
+            "photo",
+            "picture",
+            "before and after",
+            "before/after"
+          ],
+          "points": 1.5
+        },
+        {
+          "label": "Quotes the PO",
+          "anyOf": [
+            "po-ctx-4471",
+            "4471",
+            "purchase order"
+          ],
+          "points": 1
+        }
+      ],
+      "modelAnswer": "WORK ORDER: Site A · Riverside hotel garage · Level 2 lighting · PO-CTX-4471\nPriority: P1 make-safe tonight; P2 full repair within 24 hours.\n\nScope:\n1. URGENT: Fixture over stall 6 has a cracked lens and is hanging about 6 in. below the ceiling by its wiring. Make safe within 4 hours of this notice (secure or remove and cap per code).\n2. Replace the 4 failed fixtures over stalls 5, 6, 7 and 8 with LED fixtures per the PO.\n3. Replace the failed light on the stair B landing next to stall 8.\nFull repair complete by 9 pm tomorrow.\n\nSafety: Cone off stalls 5 to 8 while working; keep the drive aisle and exit ramp open. Use the lift on the PO, not ladders in the drive aisle. Do not touch the charging posts or cables; report anything that looks damaged to me.\n\nAccess: Check in at the hotel security desk at the River St garage entrance (24/7) for a vendor pass. Host contact: Marisol Vega, GM.\n\nCompletion: Before and after photos of each fixture labeled by stall, a photo of the stair B landing lit, and a note of anything else you see. Reply with your ETA within 30 minutes. Invoice against PO-CTX-4471 only; anything outside this scope needs my written approval first.\nContact: me, mobile 512-555-0148."
+    },
+    {
+      "id": "d2-t3",
+      "day": 2,
+      "kind": "write",
+      "title": "Mensaje al jefe de cuadrilla (Spanish)",
+      "channel": "text",
+      "from": "Rogelio Méndez, crew lead, Lumen Facility Services (prefers Spanish)",
+      "brief": "Lumen confirmed tonight's Site A job, and the crew lead, Rogelio, texts you: \"Buenas, mañana... digo, hoy en la noche vamos al garaje del hotel. ¿Algo que debamos saber?\" He works mostly in Spanish, and his crew reads the job details from his phone. You want him to have everything in one message: arrival time, check-in, what to fix first, safety, photos, and when to call you.",
+      "facts": [
+        {
+          "label": "Arrival",
+          "value": "9:00 pm tonight, check in at the hotel security desk (River St entrance)"
+        },
+        {
+          "label": "First priority",
+          "value": "Make safe the hanging fixture over stall 6"
+        },
+        {
+          "label": "Then",
+          "value": "Replace 4 fixtures over stalls 5 to 8 and the stair B landing light"
+        },
+        {
+          "label": "Safety",
+          "value": "Cone off stalls 5 to 8, keep the exit ramp clear, do not touch the chargers"
+        },
+        {
+          "label": "Evidence",
+          "value": "Before and after photos of each fixture with the stall number"
+        }
+      ],
+      "competencies": [
+        "spanish",
+        "stakeholderComms",
+        "propertyMgmt"
+      ],
+      "weight": 1.5,
+      "targetMinutes": 8,
+      "prompt": "Reply to Rogelio by text, in Spanish. Be clear, friendly and practical. A crew lead should be able to work from it without calling you.",
+      "deliverable": "spanish_message",
+      "language": "es",
+      "minWords": 50,
+      "maxWords": 170,
+      "rubric": [
+        {
+          "criterion": "Arrival and check-in",
+          "points": 2,
+          "lookFor": "Gives the 9 pm arrival time and says to check in at the hotel security desk (River St entrance)."
+        },
+        {
+          "criterion": "Order of work",
+          "points": 2,
+          "lookFor": "Makes clear the hanging fixture over stall 6 comes first, then the four fixtures over stalls 5 to 8 and the stair landing light."
+        },
+        {
+          "criterion": "Safety instructions",
+          "points": 2.5,
+          "lookFor": "Cones off stalls 5 to 8, keeps the ramp and exit clear, and says not to touch the chargers or cables."
+        },
+        {
+          "criterion": "Photos and follow-up",
+          "points": 2,
+          "lookFor": "Asks for before and after photos with the stall number and a message when done, or a call if there is a problem or delay."
+        },
+        {
+          "criterion": "Clear, respectful Spanish",
+          "points": 1.5,
+          "lookFor": "Natural, polite field Spanish (usted or a friendly tú), short sentences, correct key terms (cajón or lugar, lámpara, conos, cargadores)."
+        }
+      ],
+      "localChecks": [
+        {
+          "label": "Arrival time",
+          "anyOf": [
+            "9:00",
+            "9 pm",
+            "9pm",
+            "9 de la noche",
+            "nueve",
+            "21:00",
+            "21 h"
+          ],
+          "points": 2
+        },
+        {
+          "label": "Security desk check-in",
+          "anyOf": [
+            "seguridad",
+            "recepción",
+            "recepcion",
+            "caseta",
+            "registr"
+          ],
+          "points": 1.5
+        },
+        {
+          "label": "Cones or closing stalls",
+          "anyOf": [
+            "cono",
+            "cerrar",
+            "acordon",
+            "bloque"
+          ],
+          "points": 2
+        },
+        {
+          "label": "Don't touch the chargers",
+          "anyOf": [
+            "no toque",
+            "no toquen",
+            "cargador",
+            "no tocar"
+          ],
+          "points": 2
+        },
+        {
+          "label": "Photos",
+          "anyOf": [
+            "foto"
+          ],
+          "points": 1.5
+        },
+        {
+          "label": "Contact or report back",
+          "anyOf": [
+            "llám",
+            "llam",
+            "avís",
+            "avis",
+            "mensaje",
+            "escrib"
+          ],
+          "points": 1
+        }
+      ],
+      "modelAnswer": "Hola Rogelio, gracias por confirmar. Les comparto los detalles:\n\n1. Lleguen a las 9:00 pm y regístrense en la caseta de seguridad del hotel, entrada de River St.\n2. Primero lo urgente: la lámpara del cajón 6 está colgando de los cables. Asegúrenla o retírenla antes que nada.\n3. Después cambien las 4 lámparas sobre los cajones 5 a 8 y la luz del descanso de la escalera B.\n\nSeguridad: pongan conos en los cajones 5 a 8 y dejen libre la rampa de salida. Por favor no toquen los cargadores ni los cables; si ven algún daño, me avisan.\n\nTomen fotos de antes y después de cada lámpara con el número de cajón. Mándenme un mensaje cuando terminen, y si hay algún problema o retraso, llámenme al 512-555-0148 a cualquier hora.\n\n¡Gracias a usted y a su equipo!"
+    },
+    {
+      "id": "d2-t4",
+      "day": 2,
+      "kind": "decision",
+      "title": "The \"cosmetic\" bollard ticket",
+      "channel": "ticket",
+      "from": "Ticket #CTX-2318, submitted by a driver (fictional)",
+      "brief": "Site E · I-35 travel center · Category: Damage · Priority: P4 (cosmetic).\n\"Bollard by the big gray cabinets is scuffed and a little crooked. Not a big deal, just looks bad.\"\n\nYou open the attached photo. The steel bollard's concrete base is cracked and it leans about 20 degrees toward the cabinet behind it. The cabinet, one of the site's power cabinets about 2 feet behind the bollard, has a dented lower door panel. Tire marks lead up to the bollard. The ticket is 26 hours old.",
+      "competencies": [
+        "siteIssues",
+        "chargingFundamentals",
+        "propertyMgmt"
+      ],
+      "weight": 2,
+      "targetMinutes": 3,
+      "question": "What do you do?",
+      "options": [
+        {
+          "text": "Raise it to P2, email charging field service a heads-up about the dent, and have Patch & Pave replace the bollard within 24 hours.",
+          "points": 0.5,
+          "feedback": "Right direction but too slow and too soft. A vehicle hit near energized equipment needs field service to assess the cabinet first, not an FYI email, and the area may need to be kept clear now."
+        },
+        {
+          "text": "Keep it at P4 and add it to next month's damage batch so Patch & Pave can do several sites in one trip.",
+          "points": 0,
+          "feedback": "This is the hidden-safety trap. The driver called it cosmetic, but the photo shows a failed barrier and an impact next to power equipment. Batching it leaves the cabinet unprotected for weeks."
+        },
+        {
+          "text": "Raise it to P1. Ask the host to keep people and cars clear of the cabinet area, escalate to charging field service to inspect the cabinet now, and send Patch & Pave to restore the barrier once field service clears it. Document it with photos.",
+          "points": 1,
+          "feedback": "Best. Treat impact damage next to power equipment as safety-first. The charging hardware belongs to field service, so they inspect it and decide whether anything comes out of service. You own the barrier, the host communication and the timeline."
+        },
+        {
+          "text": "Send Patch & Pave today to straighten the bollard and pull the dent out of the cabinet door so the site looks right.",
+          "points": 0,
+          "feedback": "Harmful. A civil or damage vendor should never work on charging equipment. Straightening the bollard first also hides evidence before anyone has checked the cabinet."
+        }
+      ]
+    },
+    {
+      "id": "d2-t5",
+      "day": 2,
+      "kind": "decision",
+      "title": "The crew wants to skip the cones",
+      "channel": "text",
+      "from": "Rogelio Méndez, crew lead, Lumen Facility Services",
+      "brief": "At 4 pm Rogelio texts you:\n\"Jefe, el gerente del hotel dice que no quiere cajones cerrados en la noche porque hay boda el sábado. Podemos ir mañana al mediodía y trabajar con los carros cargando, sin conos, rapidito, para no molestar a nadie. Así también ahorramos la renta del elevador porque usamos escaleras. ¿Le parece bien?\"\n\n(The hotel's night manager also emailed you: \"Please don't close stalls tonight, we have a wedding block arriving.\")",
+      "competencies": [
+        "spanish",
+        "propertyMgmt",
+        "vendorMgmt"
+      ],
+      "weight": 2,
+      "targetMinutes": 3,
+      "question": "How do you respond?",
+      "options": [
+        {
+          "text": "Approve it. The hotel stays happy, the stalls stay open and you save the $380 lift rental.",
+          "points": 0,
+          "feedback": "Harmful. Ladders in an active drive aisle with no cones, next to charging cars, at the busiest time of day, is the corner a manager exists to refuse. Saving $380 is not worth an injury or a damaged vehicle."
+        },
+        {
+          "text": "Tell Rogelio to work out the timing directly with the hotel and do whatever they agree.",
+          "points": 0.2,
+          "feedback": "Handing off the decision puts the vendor between you and your host and leaves the safety standard to whoever pushes hardest. You own the scope, the safety conditions and the host relationship."
+        },
+        {
+          "text": "Hold the safety standard. Tell Rogelio (in Spanish) that cones and the lift stay. Call the hotel yourself to agree a closure window that works around the wedding, such as stalls 5 to 8 from 11 pm to 2 am. The hanging fixture still gets made safe tonight.",
+          "points": 1,
+          "feedback": "Best. The safety conditions are not negotiable, but the timing is. Calling the host yourself shows respect for their event and keeps the relationship with you, not the vendor. The hazard still gets made safe tonight."
+        },
+        {
+          "text": "Allow a midday job if the crew cones off only the one stall they are working on and keeps a spotter with the ladder.",
+          "points": 0.5,
+          "feedback": "A real compromise with some traffic control, but midday is peak use. A fixture hanging by its wiring should not wait until tomorrow, and the full repair is still better done with the lift during a low-traffic window."
+        }
+      ]
+    },
+    {
+      "id": "d2-t6",
+      "day": 2,
+      "kind": "rank",
+      "title": "After the visit: what happens in what order",
+      "channel": "site",
+      "from": "Your site visit notes, three sites walked today",
+      "brief": "You walked Sites A, E and F today and have 14 findings across them: one urgent hazard, several repairs, a few host items and some cosmetic notes. Your manager says the previous manager's visits \"produced great photos and nothing else.\" You want this visit to lead to closed work, not just a folder of pictures.",
+      "competencies": [
+        "propertyMgmt",
+        "stakeholderComms",
+        "hostRelations"
+      ],
+      "weight": 1,
+      "targetMinutes": 3,
+      "question": "Put the post-visit steps in the right order.",
+      "items": [
+        "Make immediate hazards safe and escalate anything life-safety before you leave the site",
+        "Log every finding the same day with photo, location, category and owner",
+        "Open work orders with a priority and due date for each actionable finding",
+        "Send each host a short visit summary: what you found, what will be fixed by when, and anything you need from them",
+        "Verify fixes with after photos or a revisit, then close the items and update the site's preventive maintenance list"
+      ],
+      "explanation": "Hazards cannot wait for paperwork. A clean same-day log is what everything after it depends on, and memory fades fast across three sites. Work orders turn findings into owned, dated actions. The host summary comes after the work orders so you can give real dates, which is what builds trust. Verification closes the loop. Without it, visits produce photos and nothing else, and patterns never reach the preventive maintenance plan."
+    },
+    {
+      "id": "d3-t1",
+      "day": 3,
+      "kind": "calc",
+      "title": "Three-way match: Lumen invoice",
+      "channel": "email",
+      "from": "Accounts payable queue (fictional)",
+      "brief": "Lumen Facility Services has invoiced the Site A lighting job, and AP needs your approval by end of day. Before approving, you match the invoice against the PO and against what was actually received. Rogelio's photo log and your night check show 11 new fixtures installed. One was back-ordered and never delivered, and the crew came once, on one night. The PO allows labor up to 10 hours.",
+      "facts": [
+        {
+          "label": "PO-CTX-4471 rates",
+          "value": "Labor $185/hr (up to 10 hrs); LED fixture $240 each (qty 12); trip charge $95 per visit; lift rental $380"
+        },
+        {
+          "label": "Invoice INV-L-2290: labor",
+          "value": "9 hrs × $205 = $1,845"
+        },
+        {
+          "label": "Invoice: fixtures",
+          "value": "12 × $240 = $2,880"
+        },
+        {
+          "label": "Invoice: trip charge",
+          "value": "2 × $95 = $190"
+        },
+        {
+          "label": "Invoice: lift rental",
+          "value": "$380"
+        },
+        {
+          "label": "Invoice total",
+          "value": "$5,295"
+        },
+        {
+          "label": "Received / verified",
+          "value": "11 fixtures installed, 1 visit, 9 labor hours on crew timesheet"
+        }
+      ],
+      "competencies": [
+        "financials",
+        "vendorMgmt"
+      ],
+      "weight": 1.5,
+      "targetMinutes": 6,
+      "question": "How much can you approve for payment under the PO and what was received? (USD)",
+      "answer": 4780,
+      "unit": "USD",
+      "tolerance": 1,
+      "workings": "Labor: the invoice quietly uses $205/hr. The PO rate is $185/hr, so 9 × $185 = $1,665.\nFixtures: pay only what was received, 11 × $240 = $2,640.\nTrip charge: one visit, so 1 × $95 = $95.\nLift rental: on the PO and used, $380.\nPayable = 1,665 + 2,640 + 95 + 380 = $4,780.\nDispute $5,295 - $4,780 = $515: rate difference $180, undelivered fixture $240, duplicate trip charge $95. Ask Lumen for a corrected invoice, and note the 12th fixture will be billed when it is installed."
+    },
+    {
+      "id": "d3-t2",
+      "day": 3,
+      "kind": "decision",
+      "title": "The gate controller PO",
+      "channel": "email",
+      "from": "Priya Natarajan, Property Manager, Site D · Downtown office garage (host)",
+      "brief": "\"The gate arm at the charging entrance stuck open twice this week and closed on a driver's car once. GateWorks says the controller is shot. I need this fixed. If it's not approved today, I'll have to lock the charging entrance until it is.\"\n\nGateWorks quoted $7,400 to replace the controller and $950 for a make-safe repair (new safety sensor, recalibration) that should hold for about 60 days. Their account rep adds: \"If your approval limit is an issue, we can split it into two POs of $3,700.\"",
+      "facts": [
+        {
+          "label": "Access category budget remaining this quarter",
+          "value": "$5,100"
+        },
+        {
+          "label": "Your PO approval limit (practice)",
+          "value": "$5,000 per PO; above that needs manager approval"
+        },
+        {
+          "label": "GateWorks controller replacement quote",
+          "value": "$7,400"
+        },
+        {
+          "label": "GateWorks make-safe repair quote",
+          "value": "$950, expected to hold about 60 days"
+        }
+      ],
+      "competencies": [
+        "financials",
+        "vendorMgmt",
+        "hostRelations"
+      ],
+      "weight": 2,
+      "targetMinutes": 4,
+      "question": "What do you do today?",
+      "options": [
+        {
+          "text": "Accept GateWorks' offer and issue two POs of $3,700 so it stays within your approval limit and gets done today.",
+          "points": 0,
+          "feedback": "Harmful. Splitting a purchase to get around an approval limit is the corner-cutting that ends careers, whoever suggests it. It also hides the spend from the people who own the budget."
+        },
+        {
+          "text": "Approve the $950 make-safe repair today so the gate is safe and the entrance stays open. Then submit a budget exception request for the $7,400 replacement with the ticket history and risk, and tell Priya the plan and dates.",
+          "points": 1,
+          "feedback": "Best. It fixes the safety problem (a gate closing on cars) today within your authority, keeps the host from closing the entrance, and takes the bigger spend through proper approval with data. Priya gets a dated plan instead of a no."
+        },
+        {
+          "text": "Get two more replacement quotes over the next two weeks and put up a sign asking drivers to use the call box if the gate sticks.",
+          "points": 0.5,
+          "feedback": "Competitive quotes are good practice for a $7,400 job, but a sign does not fix a gate that closed on a car. Fix the safety issue now and quote the replacement in parallel."
+        },
+        {
+          "text": "Approve the full $7,400 replacement now since it is urgent, and explain the overage in your month-end report.",
+          "points": 0.2,
+          "feedback": "Urgency is real, but it is above your limit and over the category budget. A make-safe option exists, so asking forgiveness instead of permission is not justified here."
+        }
+      ]
+    },
+    {
+      "id": "d3-t3",
+      "day": 3,
+      "kind": "decision",
+      "title": "Renew, renegotiate or replace?",
+      "channel": "report",
+      "from": "Vendor scorecard you built from ticket timestamps (fictional practice data)",
+      "brief": "Patch & Pave handles damage repairs (bollards, curbs, wheel stops, striping). Their contract renews automatically in 45 days unless you give notice. The contract has no response-time SLA. Your only other option for this work is QuickFix LLC, a general maintenance vendor that is already near capacity. Hosts at Sites E and G have complained about repeat visits.",
+      "facts": [
+        {
+          "label": "Jobs, last 90 days",
+          "value": "14"
+        },
+        {
+          "label": "Responded within 48 hours (practice target)",
+          "value": "6 of 14"
+        },
+        {
+          "label": "Jobs needing a return visit",
+          "value": "4 of 14"
+        },
+        {
+          "label": "Contract",
+          "value": "Auto-renews for 12 months in 45 days; no SLA clause"
+        },
+        {
+          "label": "Alternative",
+          "value": "QuickFix LLC: general maintenance, limited capacity"
+        }
+      ],
+      "competencies": [
+        "vendorMgmt",
+        "financials"
+      ],
+      "weight": 1.5,
+      "targetMinutes": 4,
+      "question": "What is your plan for Patch & Pave?",
+      "options": [
+        {
+          "text": "Let it auto-renew. They are the only damage specialist, and switching now is too risky.",
+          "points": 0,
+          "feedback": "An auto-renewal locks in 12 more months of 43% on-time with no SLA to enforce. Being scared to switch is a reason to build an alternative, not to accept the performance."
+        },
+        {
+          "text": "Renew for 12 months but add an SLA amendment and a monthly scorecard review.",
+          "points": 0.5,
+          "feedback": "Adding the SLA is the right instinct. But a full 12-month term gives away your leverage before they have shown they can meet it, and you still have no alternative."
+        },
+        {
+          "text": "Give notice now and move all damage work to QuickFix LLC.",
+          "points": 0.2,
+          "feedback": "Decisive, but QuickFix is near capacity and is not a damage specialist. You could swap a slow vendor for no vendor. Without an SLA in the contract, you also have little to point to."
+        },
+        {
+          "text": "Give notice of non-renewal to stop the auto-renewal. Offer a short-term (e.g. 90-day) agreement with a written response SLA, a scorecard and a cure period, and run an RFP in parallel so you have a real alternative when it ends.",
+          "points": 1,
+          "feedback": "Best. Stopping the auto-renewal keeps your leverage. The short term with a written SLA tells them exactly what \"good\" looks like, and the RFP means the decision at day 90 is a real choice. This is fair to the vendor and protects the sites."
+        }
+      ]
+    },
+    {
+      "id": "d3-t4",
+      "day": 3,
+      "kind": "write",
+      "title": "Performance email to Patch & Pave",
+      "channel": "email",
+      "from": "Dale Fischer, Account Manager, Patch & Pave (vendor)",
+      "brief": "Dale emails: \"Hi! Saw a renewal reminder come through, so I assume we're all set for another year? Let me know if you need anything.\" You have decided not to let the contract auto-renew. You will offer a 90-day agreement with a written 48-hour response SLA (practice target), a repeat-visit limit and a monthly scorecard. In parallel you will run an RFP, which you do not need to mention unless you choose to. You want to keep Dale engaged, not defensive.",
+      "facts": [
+        {
+          "label": "On-time response, last 90 days",
+          "value": "6 of 14 jobs within 48 hours (43%)"
+        },
+        {
+          "label": "Return visits",
+          "value": "4 of 14 jobs needed a second visit"
+        },
+        {
+          "label": "Host complaints",
+          "value": "Sites E and G, about repeat visits"
+        },
+        {
+          "label": "Contract",
+          "value": "Auto-renews in 45 days; you are giving notice"
+        }
+      ],
+      "competencies": [
+        "vendorMgmt",
+        "stakeholderComms"
+      ],
+      "weight": 1.5,
+      "targetMinutes": 10,
+      "prompt": "Reply to Dale. Share the performance data, explain the change to the renewal, set clear expectations for the next 90 days, and propose a next step.",
+      "deliverable": "vendor_email",
+      "language": "en",
+      "minWords": 90,
+      "maxWords": 230,
+      "rubric": [
+        {
+          "criterion": "Facts, not feelings",
+          "points": 2.5,
+          "lookFor": "States 6 of 14 within 48 hours, 4 return visits and the host complaints at Sites E and G, without blame or exaggeration."
+        },
+        {
+          "criterion": "Clear decision on the renewal",
+          "points": 2,
+          "lookFor": "Says plainly that the contract will not auto-renew for 12 months and that a 90-day agreement is offered instead."
+        },
+        {
+          "criterion": "Specific expectations",
+          "points": 2.5,
+          "lookFor": "Defines success: response within 48 hours, a target for first-time fixes or return visits, photo completion evidence, and a monthly scorecard. Says what happens at day 90."
+        },
+        {
+          "criterion": "Collaborative tone and ask",
+          "points": 1.5,
+          "lookFor": "Professional and respectful. Asks Dale for his improvement plan, such as crew capacity or root causes."
+        },
+        {
+          "criterion": "Dated next step",
+          "points": 1.5,
+          "lookFor": "Proposes a call or meeting with a date or window and names who will send the amended terms."
+        }
+      ],
+      "localChecks": [
+        {
+          "label": "Uses the response data",
+          "anyOf": [
+            "6 of 14",
+            "43%",
+            "/\\b6\\s*\\/\\s*14\\b/",
+            "six of"
+          ],
+          "points": 2.5
+        },
+        {
+          "label": "Mentions return visits",
+          "anyOf": [
+            "return visit",
+            "repeat",
+            "second visit",
+            "first-time",
+            "first time"
+          ],
+          "points": 1.5
+        },
+        {
+          "label": "Says 48-hour expectation",
+          "anyOf": [
+            "48"
+          ],
+          "points": 2
+        },
+        {
+          "label": "States the renewal change",
+          "anyOf": [
+            "not renew",
+            "will not auto",
+            "won't auto",
+            "90-day",
+            "90 day",
+            "non-renewal"
+          ],
+          "points": 2
+        },
+        {
+          "label": "Proposes a meeting or call",
+          "anyOf": [
+            "call",
+            "meet",
+            "sit down",
+            "review"
+          ],
+          "points": 1
+        },
+        {
+          "label": "Scorecard or monthly review",
+          "anyOf": [
+            "scorecard",
+            "monthly",
+            "track"
+          ],
+          "points": 1
+        }
+      ],
+      "modelAnswer": "Hi Dale,\n\nThanks for reaching out. I want to be direct with you about the renewal, because I'd like this to work.\n\nI pulled the last 90 days from our ticket timestamps. Patch & Pave responded within 48 hours on 6 of 14 jobs (43%), and 4 of the 14 needed a second visit. The hosts at Sites E and G have both raised the repeat visits with me.\n\nSo we won't be letting the contract auto-renew for 12 months. Instead I'd like to offer a 90-day agreement with clear terms:\n- Response on site within 48 hours of a work order (our practice target)\n- No more than 1 return visit in 14 jobs\n- Before and after photos with every completion\n- A monthly scorecard we review together\n\nIf we hit those numbers, I'll be glad to talk about a longer term at day 90.\n\nCould we get 30 minutes on Tuesday or Wednesday next week? I'd like to hear what's driving the delays (crew capacity, parts, scheduling) and what you'd change. I'll send the amended terms in writing before the call.\n\nThanks,\n[Name]\nMarket Asset Manager, Charging · Central Texas"
+    },
+    {
+      "id": "d3-t5",
+      "day": 3,
+      "kind": "calc",
+      "title": "Will you land the quarter?",
+      "channel": "report",
+      "from": "Quarterly budget tracker (fictional practice data)",
+      "brief": "Your manager asks: \"Are we going to finish the quarter over or under the $40,000 non-charging maintenance budget, and by how much?\" Nine weeks are done and four remain. Finance's open-PO list shows $6,200 committed, but one of those POs, a $1,100 Lumen job, was invoiced and paid last week. That amount is already in \"spent\", and finance just hasn't closed the PO yet. Your run rate for new reactive work is $1,450 a week.",
+      "facts": [
+        {
+          "label": "Quarterly budget",
+          "value": "$40,000"
+        },
+        {
+          "label": "Spent to date (paid invoices)",
+          "value": "$29,800"
+        },
+        {
+          "label": "Open POs per finance list",
+          "value": "$6,200 (includes a $1,100 PO already paid)"
+        },
+        {
+          "label": "Forecast new reactive spend",
+          "value": "$1,450 per week × 4 remaining weeks"
+        }
+      ],
+      "competencies": [
+        "financials",
+        "dataAnalysis"
+      ],
+      "weight": 1,
+      "targetMinutes": 5,
+      "question": "What is the projected variance against budget at quarter end? (USD, positive = over budget)",
+      "answer": 700,
+      "unit": "USD",
+      "tolerance": 10,
+      "workings": "Remove the double count: real open commitments = 6,200 - 1,100 = $5,100.\nForecast new spend = 4 × 1,450 = $5,800.\nProjected quarter-end spend = 29,800 + 5,100 + 5,800 = $40,700.\nVariance = 40,700 - 40,000 = $700 over budget (about 1.75%).\nWithout catching the double count you would report $1,800 over and might cut needed work, or ask for more money than you need."
+    },
+    {
+      "id": "d3-t6",
+      "day": 3,
+      "kind": "write",
+      "title": "Budget exception: Site D gate controller",
+      "channel": "email",
+      "from": "Alex Moreno, Regional Charging Ops Manager (your manager, fictional)",
+      "brief": "You approved the $950 make-safe repair at Site D, which should hold about 60 days. Now you need approval for the $7,400 controller replacement. Alex says: \"Send me a short exception request I can forward up. Tell me what you need, why now, and what happens if we say no.\"",
+      "facts": [
+        {
+          "label": "Access budget remaining after the $950 make-safe",
+          "value": "$4,150"
+        },
+        {
+          "label": "Replacement quote (GateWorks)",
+          "value": "$7,400; controller is 11 years old and parts are discontinued (per vendor)"
+        },
+        {
+          "label": "Shortfall",
+          "value": "$3,250"
+        },
+        {
+          "label": "Signage category",
+          "value": "Forecast $1,200 under budget this quarter"
+        },
+        {
+          "label": "Site D access tickets, 90 days",
+          "value": "17; 6 GateWorks service calls costing $2,520 total"
+        },
+        {
+          "label": "Host",
+          "value": "Property manager has threatened to lock the charging entrance; agreement renewal in about 4 months"
+        },
+        {
+          "label": "Site D volume",
+          "value": "About 3,900 sessions per month"
+        }
+      ],
+      "competencies": [
+        "financials",
+        "stakeholderComms",
+        "hostRelations"
+      ],
+      "weight": 1.5,
+      "targetMinutes": 12,
+      "prompt": "Write the budget exception request to Alex. Make the ask unmistakable and the case easy to forward.",
+      "deliverable": "budget_request",
+      "language": "en",
+      "minWords": 90,
+      "maxWords": 260,
+      "rubric": [
+        {
+          "criterion": "Clear ask up front",
+          "points": 2.5,
+          "lookFor": "States the exact amount (a $3,250 exception, or $2,050 net if $1,200 is moved from signage) for the $7,400 replacement, and the decision date needed."
+        },
+        {
+          "criterion": "Why now: risk and evidence",
+          "points": 2.5,
+          "lookFor": "Uses the data: the gate closed on a car, 17 tickets, the $2,520 in service calls, discontinued parts, and the make-safe only holding about 60 days."
+        },
+        {
+          "criterion": "Business case",
+          "points": 2,
+          "lookFor": "Shows payback: about $840 a month in service calls avoided, so payback in about 9 months. Connects to the 3,900 sessions a month and the host renewal."
+        },
+        {
+          "criterion": "Options considered",
+          "points": 1.5,
+          "lookFor": "Mentions alternatives (reallocate from signage, defer, more quotes) and why the recommendation wins."
+        },
+        {
+          "criterion": "Consequence of no",
+          "points": 1.5,
+          "lookFor": "Says plainly what happens if denied: the make-safe expires, the host may lock the entrance, renewal risk, and more service-call spend."
+        }
+      ],
+      "localChecks": [
+        {
+          "label": "States the dollar ask",
+          "anyOf": [
+            "3,250",
+            "3250",
+            "2,050",
+            "2050",
+            "7,400",
+            "7400"
+          ],
+          "points": 2.5
+        },
+        {
+          "label": "Uses ticket or cost history",
+          "anyOf": [
+            "17",
+            "2,520",
+            "2520",
+            "service call"
+          ],
+          "points": 2
+        },
+        {
+          "label": "Payback or savings logic",
+          "anyOf": [
+            "payback",
+            "pays for itself",
+            "/\\b(8|9)(\\.\\d)?\\s*months?\\b/",
+            "840",
+            "per month"
+          ],
+          "points": 2
+        },
+        {
+          "label": "Option to reallocate",
+          "anyOf": [
+            "signage",
+            "realloc",
+            "offset",
+            "move"
+          ],
+          "points": 1.5
+        },
+        {
+          "label": "Consequence or risk if denied",
+          "anyOf": [
+            "if we",
+            "if denied",
+            "if not",
+            "risk",
+            "renewal",
+            "lock"
+          ],
+          "points": 2
+        }
+      ],
+      "modelAnswer": "Subject: Budget exception: Site D gate controller, $3,250 ($2,050 net), decision needed by Friday\n\nAlex,\n\nAsk: Approve a $3,250 exception to the access budget so we can replace the Site D gate controller ($7,400 GateWorks quote; $4,150 remains in the category). I can offset $1,200 from the signage forecast underspend, so the net new money is $2,050.\n\nWhy now: The controller is 11 years old and the vendor says parts are discontinued. This week the arm stuck open twice and closed on a driver's car once. I approved a $950 make-safe repair (new sensor, recalibration) that should hold about 60 days. Site D has 17 access tickets and 6 service calls ($2,520) in the last 90 days.\n\nBusiness case: Service calls are running about $840 a month, so the replacement pays back in about 9 months, before counting tickets and driver time. Site D carries about 3,900 sessions a month.\n\nOptions considered: (1) Defer to next quarter: the make-safe runs out first and we keep paying for service calls. (2) More quotes: I'll get one more comparison quote this week, which won't delay the order. (3) Replace now: recommended.\n\nIf we say no: The host has said she will lock the charging entrance if the gate fails again, and her renewal is about 4 months out. That is a site and a relationship at risk over $2,050.\n\nI need a decision by Friday to install before the make-safe window closes."
+    },
+    {
+      "id": "d4-t1",
+      "day": 4,
+      "kind": "multi",
+      "title": "What is the host really upset about?",
+      "channel": "call",
+      "from": "Marisol Vega, General Manager, Site A · Riverside hotel (host)",
+      "brief": "Your call notes, 8:15 am:\n- \"Your drivers are using my lobby restrooms and leaving trash by the stalls. It looks like a junkyard out there.\"\n- Says twice: \"Nobody from your company has been here since spring.\"\n- \"My ownership group asked me last month what the hotel actually gets out of those stalls.\"\n- \"Last Saturday we had a wedding, and guests couldn't park near the door because the charging stalls are the closest spots.\"\n- The lights you fixed Tuesday: \"Fine, that was quick, thank you.\"\n- Agreement expires in 5 months.",
+      "competencies": [
+        "hostRelations",
+        "propertyMgmt"
+      ],
+      "weight": 1.5,
+      "targetMinutes": 4,
+      "question": "Which of these are likely the real issues under the surface? Select all that apply.",
+      "options": [
+        {
+          "text": "She feels ignored. Nobody has visited or checked in since the previous manager left.",
+          "correct": true,
+          "feedback": "Yes. She said it twice. Neglect is the most common reason hosts stop renewing, and it is the easiest to fix."
+        },
+        {
+          "text": "Her ownership group is questioning the value of the agreement ahead of renewal.",
+          "correct": true,
+          "feedback": "Yes. This is the commercial risk. She needs a value story she can take to her owners: guest traffic, dwell time, amenity appeal."
+        },
+        {
+          "text": "Stall placement competes with guest parking during events.",
+          "correct": true,
+          "feedback": "Yes. An operational conflict like this can be solved, for example with an event-day plan, and solving it shows you are a partner."
+        },
+        {
+          "text": "EV drivers are less respectful guests than other visitors.",
+          "correct": false,
+          "feedback": "There is nothing to support this, and repeating it would put her against your customers. The trash is a facilities problem, not a character problem."
+        },
+        {
+          "text": "She wants the stalls removed now.",
+          "correct": false,
+          "feedback": "She has not said that. She is venting and testing whether anyone is listening. Treating venting as a demand to leave escalates for no reason."
+        },
+        {
+          "text": "The trash is the whole problem, and one extra cleaning visit a week will fix it.",
+          "correct": false,
+          "feedback": "Fix the trash, but taking the surface complaint at face value misses the neglect and value concerns that will decide the renewal."
+        }
+      ]
+    },
+    {
+      "id": "d4-t2",
+      "day": 4,
+      "kind": "write",
+      "title": "De-escalate with the hotel GM",
+      "channel": "email",
+      "from": "Marisol Vega, General Manager, Site A · Riverside hotel (host)",
+      "brief": "After the call, Marisol emails: \"Following up on our call. I need to see a plan, not promises. I have an ownership meeting in two weeks and I need to tell them something.\"\n\nWhat you can commit to: add a second weekly cleaning visit at the stalls starting Monday (SparkleCo, within budget), add two trash cans, visit in person this Thursday at 10 am or Friday at 2 pm, and build an event-day plan with her. You can also pull fictional practice data on driver visits: about 4,600 sessions a month, average dwell about 35 minutes. You cannot promise payments, rent changes or moving the stalls.",
+      "competencies": [
+        "hostRelations",
+        "stakeholderComms",
+        "propertyMgmt"
+      ],
+      "weight": 2,
+      "targetMinutes": 12,
+      "prompt": "Reply to Marisol. De-escalate, own the gap, give her a dated plan, and help her with her ownership meeting without over-promising.",
+      "deliverable": "host_email",
+      "language": "en",
+      "minWords": 100,
+      "maxWords": 240,
+      "rubric": [
+        {
+          "criterion": "Acknowledges and owns",
+          "points": 2,
+          "lookFor": "Owns the lack of contact since spring without excuses or blaming the previous manager, and thanks her for raising it."
+        },
+        {
+          "criterion": "Concrete, dated actions",
+          "points": 2.5,
+          "lookFor": "Second weekly cleaning visit starting Monday, two more trash cans, and the lighting already fixed, each with a date."
+        },
+        {
+          "criterion": "Addresses the real issues",
+          "points": 2.5,
+          "lookFor": "Proposes an event-day plan for weddings and offers data (sessions, dwell time) she can use with her ownership group: the value story."
+        },
+        {
+          "criterion": "In-person follow-up",
+          "points": 1.5,
+          "lookFor": "Offers the Thursday 10 am or Friday 2 pm visit and a regular check-in cadence going forward."
+        },
+        {
+          "criterion": "No over-promising, right tone",
+          "points": 1.5,
+          "lookFor": "Makes no commitments on rent, payments or moving stalls. Warm, professional and concise."
+        }
+      ],
+      "localChecks": [
+        {
+          "label": "Owns the gap",
+          "anyOf": [
+            "sorry",
+            "apolog",
+            "should have",
+            "on us",
+            "my fault",
+            "you're right",
+            "you are right"
+          ],
+          "points": 1.5
+        },
+        {
+          "label": "Cleaning or trash action",
+          "anyOf": [
+            "clean",
+            "trash",
+            "garbage",
+            "bins"
+          ],
+          "points": 2
+        },
+        {
+          "label": "Gives dates",
+          "anyOf": [
+            "monday",
+            "thursday",
+            "friday",
+            "/\\b\\d{1,2}(:\\d{2})?\\s?(am|pm)\\b/"
+          ],
+          "points": 2
+        },
+        {
+          "label": "Offers an in-person visit",
+          "anyOf": [
+            "visit",
+            "meet",
+            "walk",
+            "in person",
+            "stop by"
+          ],
+          "points": 1.5
+        },
+        {
+          "label": "Event or wedding plan",
+          "anyOf": [
+            "event",
+            "wedding",
+            "guest"
+          ],
+          "points": 1.5
+        },
+        {
+          "label": "Value data for ownership",
+          "anyOf": [
+            "4,600",
+            "4600",
+            "sessions",
+            "dwell",
+            "owner",
+            "data"
+          ],
+          "points": 1.5
+        }
+      ],
+      "modelAnswer": "Hi Marisol,\n\nThank you for being so direct on the call. You're right that nobody from our side has been out since spring, and I'm sorry. That's on us, and I'm fixing it starting now.\n\nHere's the plan:\n- Cleaning: Starting Monday, SparkleCo adds a second weekly visit at the charging stalls, and we'll put in two more trash cans the same day.\n- Lighting: The level 2 fixtures and stair light were replaced Tuesday night. I'll check them on every visit.\n- Event days: Let's build a simple plan for weddings and large events, such as which stalls stay open, signage and timing, so your guests aren't competing for the closest spaces.\n- Staying in touch: I'd like to walk the site with you Thursday at 10 am or Friday at 2 pm, then check in with you monthly.\n\nFor your ownership meeting, I'll bring a one-page summary on Thursday. Driver visits average about 4,600 a month, with a typical stay of about 35 minutes, a lot of time near your lobby, restaurant and bar. If there's anything your owners usually look at, tell me and I'll try to include it.\n\nWhich time works better for you?\n\nBest,\n[Name]\nMarket Asset Manager, Charging · Central Texas"
+    },
+    {
+      "id": "d4-t3",
+      "day": 4,
+      "kind": "rank",
+      "title": "Where does renewal effort go first?",
+      "channel": "report",
+      "from": "Host agreement tracker, updated by you (fictional practice data)",
+      "brief": "You can give real attention to about two renewals at a time. Your manager asks you to rank where renewal effort goes, weighing time to expiry, site volume and how likely the host is to leave. \"Attention\" here means proactive work: visits, value packs and offers, not just answering emails.",
+      "facts": [
+        {
+          "label": "Site G · Round Rock outlet mall",
+          "value": "Expires in 3 months; 5,200 sessions/mo; new leasing director \"reviewing all tenant agreements\" and asking about \"market rent\""
+        },
+        {
+          "label": "Site A · Riverside hotel",
+          "value": "Expires in 5 months; 4,600 sessions/mo; GM upset, ownership questioning value"
+        },
+        {
+          "label": "Site D · Downtown office garage",
+          "value": "Expires in 4 months; 3,900 sessions/mo; host wants to renew, draft agreement in review, gate issue being fixed"
+        },
+        {
+          "label": "Site B · Northgate grocery",
+          "value": "Expires in 10 months; 6,100 sessions/mo; host happy, small requests"
+        },
+        {
+          "label": "Site C · Lakeway retail center",
+          "value": "Expires in 14 months; 1,200 sessions/mo; neutral"
+        }
+      ],
+      "competencies": [
+        "hostRelations",
+        "dataAnalysis"
+      ],
+      "weight": 1.5,
+      "targetMinutes": 4,
+      "question": "Rank the sites from most to least renewal attention right now.",
+      "items": [
+        "Site G · Round Rock outlet mall",
+        "Site A · Riverside hotel",
+        "Site D · Downtown office garage",
+        "Site B · Northgate grocery",
+        "Site C · Lakeway retail center"
+      ],
+      "explanation": "Think of it as risk × value × time. Site G is soonest, high volume and high risk, since a new decision-maker is reopening terms. Site A is high risk with an upset host and doubting owners, and it is high volume. Five months is barely enough to rebuild trust, so it gets active effort now too. Site D is sooner than A, but the host wants to renew and a draft is moving, so keep it on track by fixing the gate and staying responsive. Site B is your biggest site but happy and 10 months out. Keep up the relationship cadence and do not take it for granted. Site C is low volume, neutral and 14 months out."
+    },
+    {
+      "id": "d4-t4",
+      "day": 4,
+      "kind": "decision",
+      "title": "The outlet mall wants more",
+      "channel": "meeting",
+      "from": "Renee Holt, Leasing Director, Site G · Round Rock outlet mall (host)",
+      "brief": "Renee is new and reviewing every agreement. In your first meeting she says: \"Charging takes 14 of our best spaces near the main entrance. At renewal, I need a 35% higher license fee, or we move the stalls to the far east lot.\" The east lot has no lighting and is a 6-minute walk from the shops. You know from practice data that drivers at Site G stay about 40 minutes on average, and the mall's own marketing calls the stalls an amenity. You do not have authority to agree commercial terms alone.",
+      "competencies": [
+        "hostRelations",
+        "financials",
+        "customerExperience"
+      ],
+      "weight": 2,
+      "targetMinutes": 4,
+      "question": "What is your best move in this meeting and right after it?",
+      "options": [
+        {
+          "text": "Agree to move the stalls to the east lot. It costs nothing in fees and keeps the site.",
+          "points": 0,
+          "feedback": "Relocation is not free: construction cost, a dark, remote lot, a worse driver experience and probably fewer sessions. You would be trading a fee discussion for a permanent loss in site quality, without authority to commit."
+        },
+        {
+          "text": "Listen for her goals, share what you know about the value (about 40-minute dwell near her shops, the stalls in her marketing), suggest options such as a longer term, an amenity cost share or shared visit data, and agree a date to come back after aligning with whoever owns commercial terms on your side.",
+          "points": 1,
+          "feedback": "Best. You turn a positional demand into a conversation about value, you give her something to take to her bosses, you stay inside your authority, and you leave with a dated next step. You are also learning what she actually needs."
+        },
+        {
+          "text": "Accept the 35% increase to protect a 5,200-session site before it gets worse.",
+          "points": 0.2,
+          "feedback": "Saying yes to the first number signals there was room to give, sets a precedent for other hosts, and is not your call to make alone. Protect the site, but negotiate from value."
+        },
+        {
+          "text": "Thank her, avoid discussing numbers, and promise to come back in two weeks with options.",
+          "points": 0.5,
+          "feedback": "Not anchoring and taking time to align is sensible. But leaving without sharing the value data or learning her real goals wastes the meeting and lets her 35% framing set in."
+        }
+      ]
+    },
+    {
+      "id": "d4-t5",
+      "day": 4,
+      "kind": "calc",
+      "title": "Canopy cost-share payback",
+      "channel": "email",
+      "from": "Tom Becker, General Manager, Site E · I-35 travel center (host)",
+      "brief": "Tom writes: \"Drivers keep telling my cashiers the stalls bake in the summer. I'd go in on a shade canopy if you would.\" You price it with fictional practice numbers. Tom offers to pay 40%. At comparable sites, shade has been associated with about a 3% lift in sessions (practice assumption). Before proposing anything, you work out how long your share takes to pay back.",
+      "facts": [
+        {
+          "label": "Canopy installed cost",
+          "value": "$30,000"
+        },
+        {
+          "label": "Host share",
+          "value": "40%"
+        },
+        {
+          "label": "Current sessions at Site E",
+          "value": "10,500 per month"
+        },
+        {
+          "label": "Expected session lift (practice assumption)",
+          "value": "3%"
+        },
+        {
+          "label": "Contribution per incremental session (practice assumption)",
+          "value": "$5"
+        }
+      ],
+      "competencies": [
+        "financials",
+        "hostRelations",
+        "dataAnalysis"
+      ],
+      "weight": 1,
+      "targetMinutes": 5,
+      "question": "How many months until your share of the canopy pays back? (one decimal)",
+      "answer": 11.4,
+      "unit": "months",
+      "tolerance": 0.3,
+      "workings": "Your share = 60% × $30,000 = $18,000.\nIncremental sessions = 3% × 10,500 = 315 per month.\nIncremental contribution = 315 × $5 = $1,575 per month.\nPayback = 18,000 / 1,575 = 11.43, about 11.4 months.\nThe financial case is solid on its own, and it also strengthens a renewal with a host whose agreement expires in 7 months. Tie the cost share to a renewal term so the payback period falls inside the agreement."
+    },
+    {
+      "id": "d4-t6",
+      "day": 4,
+      "kind": "write",
+      "title": "Cost-share and renewal proposal",
+      "channel": "email",
+      "from": "Tom Becker, General Manager, Site E · I-35 travel center (host)",
+      "brief": "Your manager approved putting a proposal to Tom: a $30,000 shade canopy over the 20 stalls, split 60% you ($18,000) and 40% host ($12,000), installed before May, tied to renewing the agreement (expiring in 7 months) for a 5-year term. You would own canopy maintenance and insurance under the charging area agreement. Tom cares about store traffic: drivers who stop at Site E stay about 30 minutes (fictional practice data).",
+      "facts": [
+        {
+          "label": "Canopy",
+          "value": "$30,000 for 20 stalls; install before May"
+        },
+        {
+          "label": "Split",
+          "value": "60% you ($18,000) / 40% host ($12,000)"
+        },
+        {
+          "label": "Tied to",
+          "value": "5-year renewal of the agreement (expires in 7 months)"
+        },
+        {
+          "label": "Maintenance",
+          "value": "You maintain and insure the canopy"
+        },
+        {
+          "label": "Site E volume",
+          "value": "10,500 sessions per month, about 30-minute average stay"
+        }
+      ],
+      "competencies": [
+        "hostRelations",
+        "financials",
+        "stakeholderComms"
+      ],
+      "weight": 1.5,
+      "targetMinutes": 12,
+      "prompt": "Write the proposal email to Tom. Make it easy to say yes to, clear on who pays and owns what, and specific about next steps.",
+      "deliverable": "host_email",
+      "language": "en",
+      "minWords": 100,
+      "maxWords": 230,
+      "rubric": [
+        {
+          "criterion": "Leads with the host's interest",
+          "points": 2,
+          "lookFor": "Connects shade to his goals: driver comfort, longer stays and store traffic, and cites the 10,500 sessions and about 30-minute stays."
+        },
+        {
+          "criterion": "Clear commercial terms",
+          "points": 2.5,
+          "lookFor": "States $30,000 total, the 60/40 split with dollar amounts, the 5-year renewal tied to it, and who maintains and insures."
+        },
+        {
+          "criterion": "Timeline",
+          "points": 2,
+          "lookFor": "Install before May, with the steps to get there (agreement, design and permits, install). Notes the renewal timing."
+        },
+        {
+          "criterion": "Specific next step",
+          "points": 2,
+          "lookFor": "Asks for a meeting or decision by a date and offers to send a site sketch or draft terms."
+        },
+        {
+          "criterion": "Partnership tone, no over-promising",
+          "points": 1.5,
+          "lookFor": "Warm and confident. Does not guarantee sales lifts. Uses \"expected\" or \"practice\" language for numbers."
+        }
+      ],
+      "localChecks": [
+        {
+          "label": "Cost split",
+          "anyOf": [
+            "60%",
+            "60/40",
+            "18,000",
+            "18000",
+            "12,000",
+            "12000",
+            "40%"
+          ],
+          "points": 2.5
+        },
+        {
+          "label": "Renewal term",
+          "anyOf": [
+            "renew",
+            "term",
+            "extension",
+            "5-year",
+            "five-year",
+            "5 year"
+          ],
+          "points": 2
+        },
+        {
+          "label": "Shade or canopy benefit",
+          "anyOf": [
+            "shade",
+            "canopy",
+            "heat",
+            "summer"
+          ],
+          "points": 1.5
+        },
+        {
+          "label": "Timeline",
+          "anyOf": [
+            "may",
+            "april",
+            "spring",
+            "before summer",
+            "install",
+            "/\\b(january|february|march)\\b/"
+          ],
+          "points": 1.5
+        },
+        {
+          "label": "Maintenance ownership",
+          "anyOf": [
+            "maintain",
+            "maintenance",
+            "insur"
+          ],
+          "points": 1.5
+        },
+        {
+          "label": "Next step",
+          "anyOf": [
+            "meet",
+            "call",
+            "next step",
+            "sketch",
+            "draft"
+          ],
+          "points": 1
+        }
+      ],
+      "modelAnswer": "Hi Tom,\n\nThanks for raising the shade question. Your cashiers are hearing what our drivers tell us too. Here's a proposal I think works for both of us.\n\nThe idea: A shade canopy over all 20 stalls, installed before May so it's up for the hot months. Site E sees about 10,500 charging sessions a month, and drivers stay around 30 minutes. A cooler, more comfortable stop should mean more of them come back and spend that time in your store. We'd treat any traffic lift as an expectation, not a guarantee.\n\nTerms:\n- Total installed cost: $30,000\n- We fund 60% ($18,000); the travel center funds 40% ($12,000)\n- We maintain and insure the canopy for the life of the agreement\n- Tied to renewing our agreement for 5 years (the current one ends in 7 months)\n\nTimeline: Sign the renewal and cost-share by end of January, then design and permits in February and March, then install in April.\n\nNext step: Could we meet at the site next week, Tuesday or Wednesday morning? I'll bring a layout sketch and draft terms so you can review them with your team.\n\nBest,\n[Name]\nMarket Asset Manager, Charging · Central Texas"
+    },
+    {
+      "id": "d4-t7",
+      "day": 4,
+      "kind": "multi",
+      "title": "Can Site H be marked validated?",
+      "channel": "site",
+      "from": "Your opening-validation walk, Site H · South Congress hotel (new)",
+      "brief": "Site H opened last month and was never fully validated. You walk it at 6 pm against the practice site-opening checklist. The app listing says: open 24/7, 12 stalls, entrance on South Congress Ave. Here is what you find. Marking it validated tells everyone downstream that the listing can be trusted.",
+      "facts": [
+        {
+          "label": "Stalls",
+          "value": "8 stalls open; 4 more behind barriers, not yet energized"
+        },
+        {
+          "label": "Hours",
+          "value": "Hotel gate locks 11 pm to 6 am; after 11 pm only guests are let in"
+        },
+        {
+          "label": "Entrance",
+          "value": "Charging entrance is on the side street (Elm St), not South Congress Ave"
+        },
+        {
+          "label": "Stall numbering",
+          "value": "Painted numbers match the post labels"
+        },
+        {
+          "label": "Night lighting check",
+          "value": "Not done yet (you leave before dark)"
+        },
+        {
+          "label": "Host after-hours contact",
+          "value": "None on file"
+        }
+      ],
+      "competencies": [
+        "customerExperience",
+        "chargingFundamentals"
+      ],
+      "weight": 1.5,
+      "targetMinutes": 4,
+      "question": "Which items block marking Site H as validated? Select all that apply.",
+      "options": [
+        {
+          "text": "App hours (24/7) do not match the gate hours",
+          "correct": true,
+          "feedback": "Yes. Drivers are being sent to a locked gate at night. That is a stranding risk and the top data fix."
+        },
+        {
+          "text": "App stall count and entrance do not match the site",
+          "correct": true,
+          "feedback": "Yes. Wrong stall count misleads drivers about capacity, and a wrong entrance sends them around the block. Both are arrival-experience failures."
+        },
+        {
+          "text": "Stall numbering",
+          "correct": false,
+          "feedback": "This passed. Painted numbers match the posts, which matters for drivers reporting issues and for field service."
+        },
+        {
+          "text": "Night lighting check not completed",
+          "correct": true,
+          "feedback": "Yes. You cannot validate a site's night experience in daylight. Come back after dark."
+        },
+        {
+          "text": "No host after-hours emergency contact on file",
+          "correct": true,
+          "feedback": "Yes. When a gate traps a driver at midnight, you need someone on the host side who can open it."
+        },
+        {
+          "text": "The hotel café closes at 9 pm",
+          "correct": false,
+          "feedback": "Worth updating in the amenity info, but host amenity hours do not block validation."
+        }
+      ]
+    },
+    {
+      "id": "d4-t8",
+      "day": 4,
+      "kind": "write",
+      "title": "Bug report: Site H app and Trip Planner data",
+      "channel": "ticket",
+      "from": "App / map data team intake (fictional)",
+      "brief": "Two drivers were stranded at Site H's locked gate this week (tickets #CTX-2291, #CTX-2304), and there are 12 app-info tickets in 90 days. Trip Planner keeps routing overnight trips through Site H. The hotel has confirmed in writing that the gate locks 11 pm to 6 am and that non-guests cannot get in after 11 pm. The data team handles a lot of requests, so a vague report will sit in the backlog.",
+      "facts": [
+        {
+          "label": "Listing shows",
+          "value": "Open 24/7 · 12 stalls · entrance on South Congress Ave"
+        },
+        {
+          "label": "Actual",
+          "value": "Accessible 6 am to 11 pm (non-guests) · 8 stalls energized (4 pending) · entrance on Elm St"
+        },
+        {
+          "label": "Evidence",
+          "value": "Host email confirming hours; your photos of gate signage and stalls; 2 stranding tickets"
+        },
+        {
+          "label": "Impact",
+          "value": "Drivers routed overnight to a locked site; 12 app-info tickets in 90 days"
+        }
+      ],
+      "competencies": [
+        "customerExperience",
+        "dataAnalysis",
+        "stakeholderComms"
+      ],
+      "weight": 2,
+      "targetMinutes": 10,
+      "prompt": "Write the bug report for the app / map data team. Structure it so someone who has never heard of Site H can understand, reproduce and fix it, and say what interim protection you need tonight.",
+      "deliverable": "bug_report",
+      "language": "en",
+      "minWords": 90,
+      "maxWords": 250,
+      "rubric": [
+        {
+          "criterion": "Specific title and severity",
+          "points": 1.5,
+          "lookFor": "A title naming Site H and the three wrong fields, with a severity that reflects stranding risk."
+        },
+        {
+          "criterion": "Expected vs actual, field by field",
+          "points": 3,
+          "lookFor": "Hours (24/7 vs 6 am to 11 pm for non-guests), stall count (12 vs 8 energized) and entrance (South Congress vs Elm St), each clearly separated."
+        },
+        {
+          "criterion": "Impact and evidence",
+          "points": 2,
+          "lookFor": "Two stranding tickets with IDs, 12 app-info tickets, Trip Planner routing overnight, and the host confirmation and photos attached."
+        },
+        {
+          "criterion": "Requested fix and interim action",
+          "points": 2,
+          "lookFor": "Asks for corrected hours, stall count and entrance, and an interim step tonight, such as flagging restricted hours or keeping Trip Planner from routing overnight trips there until fixed. Notes the 4 stalls will be added when energized."
+        },
+        {
+          "criterion": "Ownership and follow-up",
+          "points": 1.5,
+          "lookFor": "Gives a contact, says how you will verify the fix (check the app, night visit) and when you will follow up."
+        }
+      ],
+      "localChecks": [
+        {
+          "label": "Expected vs actual structure",
+          "anyOf": [
+            "expected",
+            "actual",
+            "should",
+            "currently shows"
+          ],
+          "points": 2
+        },
+        {
+          "label": "Correct hours",
+          "anyOf": [
+            "11 pm",
+            "11pm",
+            "23:00",
+            "6 am",
+            "6am"
+          ],
+          "points": 2
+        },
+        {
+          "label": "Wrong 24/7 listing",
+          "anyOf": [
+            "24/7",
+            "24 hours"
+          ],
+          "points": 1.5
+        },
+        {
+          "label": "Stall count",
+          "anyOf": [
+            "8 stalls",
+            "8 of 12",
+            "eight",
+            "12 stalls",
+            "stall count"
+          ],
+          "points": 1.5
+        },
+        {
+          "label": "Trip Planner impact",
+          "anyOf": [
+            "trip planner",
+            "routing",
+            "route"
+          ],
+          "points": 1.5
+        },
+        {
+          "label": "Evidence or ticket IDs",
+          "anyOf": [
+            "ctx-",
+            "ticket",
+            "photo",
+            "screenshot",
+            "evidence"
+          ],
+          "points": 1.5
+        }
+      ],
+      "modelAnswer": "Title: Site H (South Congress hotel): wrong hours, stall count and entrance; drivers stranded at locked gate\nSeverity: High (customer stranding)\n\nSummary: The Site H listing shows 24/7 access, 12 stalls and an entrance on South Congress Ave. The site is locked to non-guests from 11 pm to 6 am, has 8 energized stalls and is entered from Elm St. Trip Planner is routing overnight trips here.\n\nExpected vs actual:\n1. Hours: listing says 24/7; actual is 6 am to 11 pm for non-guests (gate locks 11 pm to 6 am).\n2. Stalls: listing says 12; actual is 8 energized. 4 are behind barriers pending energization.\n3. Entrance: listing says South Congress Ave; actual is the side street, Elm St.\n\nImpact: 2 drivers stranded at the locked gate this week (#CTX-2291, #CTX-2304). 12 app-info tickets at this site in 90 days.\n\nEvidence (attached): host's written confirmation of gate hours, photos of gate signage, entrance and stalls.\n\nRequested fix:\n- Update hours, stall count and entrance as above.\n- Interim, tonight if possible: flag restricted overnight access so Trip Planner stops routing overnight trips here until the fix is live.\n- I will tell you when the remaining 4 stalls are energized so the count can be updated.\n\nVerification: I'll check the app once you confirm, and do a night visit this week. Contact: [Name], Market Asset Manager, Central Texas. I'll follow up Monday if this is still open."
+    },
+    {
+      "id": "d5-t1",
+      "day": 5,
+      "kind": "decision",
+      "title": "10:40 pm: a safety post goes viral",
+      "channel": "text",
+      "from": "Social / comms team on-call, forwarding a public post (fictional)",
+      "brief": "Forwarded at 10:40 pm Thursday, about 38,000 views in one hour:\n\"Charging at the downtown office garage tonight (Site D). Level 2 is PITCH BLACK and some guy was walking around trying car door handles. I left at 30%. Never again. Who is responsible for this??\"\n\nYou know Site D level 2 lighting has had repeat tickets. The garage has a 24/7 security desk, and the Site D property manager gave you the night line. Your lighting vendor offers emergency dispatch.",
+      "competencies": [
+        "siteIssues",
+        "stakeholderComms",
+        "propertyMgmt"
+      ],
+      "weight": 2,
+      "targetMinutes": 3,
+      "question": "What do you do in the next 30 minutes?",
+      "options": [
+        {
+          "text": "Reply to the post from your own account to explain that the lights are on a work order and you are on it.",
+          "points": 0,
+          "feedback": "Public replies belong to the comms team, who know what can be said. Replying yourself, late at night, about a security incident can make it worse and does nothing for the person who might still be in danger on level 2."
+        },
+        {
+          "text": "Call the garage security night line now to send a guard to level 2 (and police if anyone is in danger). Emergency-dispatch the lighting vendor. Give the comms team the facts and your actions so they can handle the public response. Log the timeline.",
+          "points": 1,
+          "feedback": "Best. People first: get eyes on level 2 now. Then fix the condition that let it happen tonight, not next week. Give comms accurate facts so the public response is right, and document everything for the follow-up and the host conversation."
+        },
+        {
+          "text": "Call garage security to check level 2 now, book the lighting vendor for first thing tomorrow, and message comms with the facts.",
+          "points": 0.5,
+          "feedback": "You got the immediate safety check and the comms handoff right. But a pitch-black level with a reported prowler should not stay dark overnight. Emergency dispatch exists for this."
+        },
+        {
+          "text": "Make a note and handle it first thing in the morning. The comms team already has the post.",
+          "points": 0,
+          "feedback": "This is a live safety situation, not a PR problem. Someone may still be in the garage, and every hour it stays dark the risk and the story grow."
+        }
+      ]
+    },
+    {
+      "id": "d5-t2",
+      "day": 5,
+      "kind": "calc",
+      "title": "Revenue at risk from a closed level",
+      "channel": "report",
+      "from": "Alex Moreno, Regional Charging Ops Manager (your manager, fictional)",
+      "brief": "The electrician found a failed lighting circuit on Site D level 2. Repair means closing level 2 (4 of Site D's 12 stalls) for 3 days. Alex asks: \"What does that closure put at risk, roughly? Leadership will ask.\" You use simple practice assumptions: sessions are spread evenly across stalls, and about 25% of displaced sessions will shift to the 8 open stalls on level 1.",
+      "facts": [
+        {
+          "label": "Site D sessions",
+          "value": "3,900 per 30-day month"
+        },
+        {
+          "label": "Stalls closed",
+          "value": "4 of 12, for 3 days"
+        },
+        {
+          "label": "Recapture on level 1 (practice assumption)",
+          "value": "25%"
+        },
+        {
+          "label": "Average revenue per session (practice assumption)",
+          "value": "$14"
+        }
+      ],
+      "competencies": [
+        "dataAnalysis",
+        "financials"
+      ],
+      "weight": 1,
+      "targetMinutes": 5,
+      "question": "What is the estimated revenue at risk from the 3-day closure? (USD)",
+      "answer": 1365,
+      "unit": "USD",
+      "tolerance": 25,
+      "workings": "Daily sessions = 3,900 / 30 = 130 per day.\nSessions on the closed stalls = 130 × 4/12 = 43.33 per day.\nOver 3 days = 43.33 × 3 = 130 displaced sessions.\nNot recaptured = 130 × (1 - 0.25) = 97.5 sessions.\nRevenue at risk = 97.5 × $14 = $1,365.\nIt is small next to the cost of an unsafe garage and a viral post. Use it to show the closure is the right trade, not a reason to delay it."
+    },
+    {
+      "id": "d5-t3",
+      "day": 5,
+      "kind": "write",
+      "title": "Escalate a hardware issue to field service",
+      "channel": "email",
+      "from": "Kevin Osei, night supervisor, garage security at Site D (fictional)",
+      "brief": "At 11:25 pm the guard you sent reports: level 2 is clear, no one found. On level 1, the stall 3 charging cable has a split in its outer jacket about 8 inches from the connector, with an inner layer visible, and the post screen is dark. A driver told him earlier that the connector \"felt hot.\" The guard has put cones in front of stall 3, and nobody has touched the equipment. Charging hardware belongs to charging field service, not you. Level 2 is closing for 3 days starting tomorrow at 7 am for the lighting circuit repair, so stall 3 matters more than usual.",
+      "competencies": [
+        "stakeholderComms",
+        "chargingFundamentals",
+        "siteIssues"
+      ],
+      "weight": 2,
+      "targetMinutes": 10,
+      "prompt": "Write the escalation to the charging field service team. They need to act on it without calling you for basics, and it should coordinate with the level 2 closure.",
+      "deliverable": "escalation",
+      "language": "en",
+      "minWords": 90,
+      "maxWords": 220,
+      "rubric": [
+        {
+          "criterion": "Actionable subject and severity",
+          "points": 1.5,
+          "lookFor": "Subject names Site D, level 1, stall 3, damaged cable, and urgency (safety)."
+        },
+        {
+          "criterion": "What was observed, with evidence",
+          "points": 2.5,
+          "lookFor": "Split cable jacket about 8 inches from the connector with inner layer visible, dark screen, the driver's \"felt hot\" report, time observed, and photos attached."
+        },
+        {
+          "criterion": "What you have already done",
+          "points": 1.5,
+          "lookFor": "Stall coned off, nobody has touched the equipment, guard on site. No attempted fixes."
+        },
+        {
+          "criterion": "Clear ask with a time",
+          "points": 2.5,
+          "lookFor": "Asks field service to take stall 3 out of service or confirm it is safe, and to inspect and repair, with a requested response time."
+        },
+        {
+          "criterion": "Coordination details",
+          "points": 2,
+          "lookFor": "Explains that level 2 (4 stalls) closes for 3 days from 7 am, so capacity is tight. Gives access info (security desk), host contact, and your phone and follow-up plan."
+        }
+      ],
+      "localChecks": [
+        {
+          "label": "Identifies the stall",
+          "anyOf": [
+            "stall 3",
+            "level 1"
+          ],
+          "points": 2
+        },
+        {
+          "label": "Describes the cable damage",
+          "anyOf": [
+            "cable",
+            "jacket",
+            "split"
+          ],
+          "points": 2
+        },
+        {
+          "label": "Notes the area is secured",
+          "anyOf": [
+            "cone",
+            "barricade",
+            "blocked",
+            "not touched",
+            "nobody has touched",
+            "no one has touched"
+          ],
+          "points": 1.5
+        },
+        {
+          "label": "Asks for out-of-service or inspection",
+          "anyOf": [
+            "out of service",
+            "disable",
+            "inspect",
+            "take it offline",
+            "lock out"
+          ],
+          "points": 2
+        },
+        {
+          "label": "Coordinates with the level 2 closure",
+          "anyOf": [
+            "level 2",
+            "closure",
+            "7 am",
+            "7am",
+            "capacity"
+          ],
+          "points": 1.5
+        },
+        {
+          "label": "Access and contact",
+          "anyOf": [
+            "security desk",
+            "access",
+            "contact",
+            "call me",
+            "phone"
+          ],
+          "points": 1
+        }
+      ],
+      "modelAnswer": "Subject: URGENT (safety): Site D downtown garage, level 1 stall 3, damaged cable, please take out of service and inspect\n\nHi field service team,\n\nWhat we found (11:25 pm tonight, garage security):\n- Stall 3, level 1: the cable's outer jacket is split about 8 in. from the connector, with an inner layer visible.\n- The post screen is dark.\n- Earlier tonight a driver told security the connector \"felt hot.\"\nPhotos attached.\n\nWhat's been done: Security has coned off stall 3. Nobody has touched or tried to fix the equipment.\n\nAsk:\n1. Please take stall 3 out of service remotely if possible tonight, or confirm it is safe as is.\n2. Inspect and repair the cable as soon as you can. Please reply with an ETA by 8 am.\n\nCoordination: Level 2 (4 of 12 stalls) closes for 3 days starting tomorrow at 7 am for a lighting circuit repair, so with stall 3 down the site is at 7 of 12 stalls. Please prioritize accordingly.\n\nAccess: 24/7 security desk at the garage entrance (night supervisor: Kevin Osei). The host property manager has been told about the level 2 closure.\n\nI'm on call tonight at 512-555-0148 and will check in at 9 am for your ETA.\n\nThanks,\n[Name]\nMarket Asset Manager, Charging · Central Texas"
+    },
+    {
+      "id": "d5-t4",
+      "day": 5,
+      "kind": "decision",
+      "title": "Size the lighting PM campaign",
+      "channel": "report",
+      "from": "12-month lighting ticket analysis you built (fictional practice data)",
+      "brief": "After this week, Alex asks for a preventive maintenance proposal for lighting. You pull 12 months of lighting tickets. Sites A, D and G have older fixtures and account for 67 of 96 lighting tickets. The other five sites had LED fixtures installed within the last three years. Your practice estimate for an LED retrofit is $6,000 per site, and $20,000 of preventive maintenance budget is available next quarter.",
+      "facts": [
+        {
+          "label": "Lighting tickets, 12 months",
+          "value": "96 total; 67 at Sites A, D and G"
+        },
+        {
+          "label": "Fixture age",
+          "value": "A, D, G: older fixtures; other 5 sites: LED, under 3 years old"
+        },
+        {
+          "label": "LED retrofit (practice estimate)",
+          "value": "$6,000 per site"
+        },
+        {
+          "label": "Available PM budget next quarter",
+          "value": "$20,000"
+        }
+      ],
+      "competencies": [
+        "dataAnalysis",
+        "propertyMgmt",
+        "financials"
+      ],
+      "weight": 1.5,
+      "targetMinutes": 4,
+      "question": "What do you propose?",
+      "options": [
+        {
+          "text": "Retrofit Sites A, D and G ($18,000), record a 90-day baseline of lighting tickets and night checks, then measure results before deciding whether to expand.",
+          "points": 1,
+          "feedback": "Best. It targets the 70% of tickets that share a root cause, fits the budget, and sets up a measured test so the next proposal comes with proof."
+        },
+        {
+          "text": "Retrofit all 8 sites ($48,000) so the market is on one standard.",
+          "points": 0.2,
+          "feedback": "Standardizing sounds tidy, but five sites already have new LEDs and few tickets. It is more than twice the budget and spends most of it where there is no problem."
+        },
+        {
+          "text": "Add quarterly night lighting inspections at all 8 sites, and retrofit only Site D, the worst offender, this quarter.",
+          "points": 0.5,
+          "feedback": "Night inspections are a good habit and D is the most urgent, but the data says A and G share the same root cause. Leaving them reactive keeps paying for repeat tickets."
+        },
+        {
+          "text": "Stay reactive. Lighting tickets are getting resolved, and the money can go elsewhere.",
+          "points": 0,
+          "feedback": "Getting resolved is not the same as getting fixed. 67 repeat tickets on aging fixtures, plus a viral safety post, is exactly the pattern preventive maintenance exists for."
+        }
+      ]
+    },
+    {
+      "id": "d5-t5",
+      "day": 5,
+      "kind": "calc",
+      "title": "Campaign ROI",
+      "channel": "report",
+      "from": "Alex Moreno, Regional Charging Ops Manager (your manager, fictional)",
+      "brief": "Alex likes the targeted retrofit and asks for the return: \"Give me the 3-year ROI on the A, D, G retrofit, using our practice assumptions. Keep it simple, savings on reactive lighting tickets only. Leadership wants one number, and I want to be able to show the math behind it.\"",
+      "facts": [
+        {
+          "label": "Lighting tickets per year at A, D, G",
+          "value": "67"
+        },
+        {
+          "label": "Average reactive cost per lighting ticket (practice)",
+          "value": "$310"
+        },
+        {
+          "label": "Expected reduction after retrofit (practice estimate)",
+          "value": "80%"
+        },
+        {
+          "label": "Retrofit cost",
+          "value": "3 sites × $6,000"
+        },
+        {
+          "label": "Horizon",
+          "value": "3 years"
+        }
+      ],
+      "competencies": [
+        "dataAnalysis",
+        "financials",
+        "propertyMgmt"
+      ],
+      "weight": 1,
+      "targetMinutes": 5,
+      "question": "What is the 3-year ROI? (percent, one decimal)",
+      "answer": 176.9,
+      "unit": "%",
+      "tolerance": 0.5,
+      "workings": "Cost = 3 × $6,000 = $18,000.\nTickets avoided per year = 67 × 0.80 = 53.6.\nAnnual savings = 53.6 × $310 = $16,616.\n3-year savings = 3 × 16,616 = $49,848.\nROI = (49,848 - 18,000) / 18,000 = 1.7693, so 176.9%.\nPayback is about 13 months (18,000 / 16,616 × 12). That excludes the safety and experience benefits, which the proposal should mention but not dollarize."
+    },
+    {
+      "id": "d5-t6",
+      "day": 5,
+      "kind": "write",
+      "title": "Weekly market report",
+      "channel": "report",
+      "from": "Alex Moreno, Regional Charging Ops Manager (your manager, fictional)",
+      "brief": "Alex: \"Weekly report by 5 pm, please. I forward it to my leadership, so lead with what matters and tell me what you need from me.\"\n\nYour week (fictional practice data): 27 tickets opened, 24 closed. On-time this week was 71% under the practice definition, against 58.3% for the prior 30 days and a 90% practice target. Done: Site A lighting fixed in 24 hours; Site D gate make-safe; Site H data bug filed with an interim restriction requested; Lumen invoice corrected ($515 disputed). Open: the Site D viral post (guard dispatched, emergency lighting repair, level 2 closing 3 days from today, stall 3 cable escalated to field service); the Site G renewal (3 months left, leasing director asking +35%); Patch & Pave on a 90-day performance term. Needs: approval of the Site D gate exception ($2,050 net) and of the A, D, G LED retrofit ($18,000, 3-year ROI about 177%).",
+      "competencies": [
+        "stakeholderComms",
+        "dataAnalysis",
+        "siteIssues"
+      ],
+      "weight": 1.5,
+      "targetMinutes": 15,
+      "prompt": "Write the weekly market report for Alex. It should work for a reader who only reads the first three lines.",
+      "deliverable": "weekly_report",
+      "language": "en",
+      "minWords": 120,
+      "maxWords": 260,
+      "rubric": [
+        {
+          "criterion": "Headline first",
+          "points": 2,
+          "lookFor": "The opening lines give the state of the market: SLA trend, the main incident, and the decisions needed."
+        },
+        {
+          "criterion": "Metrics with context",
+          "points": 2,
+          "lookFor": "27 opened, 24 closed, 71% vs 58.3% vs the 90% practice target, without cherry-picking."
+        },
+        {
+          "criterion": "Risks with owners and next steps",
+          "points": 2,
+          "lookFor": "Site D safety follow-up, the Site G renewal and Patch & Pave, each with a next step and date."
+        },
+        {
+          "criterion": "Clear asks",
+          "points": 2.5,
+          "lookFor": "Two explicit approvals with amounts and by-when: the gate exception ($2,050 net) and the LED retrofit ($18,000, about 177% 3-year ROI)."
+        },
+        {
+          "criterion": "Scannable and concise",
+          "points": 1.5,
+          "lookFor": "Short sections or bullets, no narrative padding, and wins stated briefly with the money saved."
+        }
+      ],
+      "localChecks": [
+        {
+          "label": "SLA percentage",
+          "anyOf": [
+            "71%",
+            "/\\b71(\\.\\d)?\\s?%/",
+            "sla",
+            "on-time",
+            "on time"
+          ],
+          "points": 2
+        },
+        {
+          "label": "Compares to target",
+          "anyOf": [
+            "90%",
+            "target"
+          ],
+          "points": 1.5
+        },
+        {
+          "label": "Site D incident",
+          "anyOf": [
+            "site d",
+            "viral",
+            "level 2"
+          ],
+          "points": 2
+        },
+        {
+          "label": "Explicit asks",
+          "anyOf": [
+            "ask",
+            "approve",
+            "approval",
+            "need",
+            "decision"
+          ],
+          "points": 2
+        },
+        {
+          "label": "Site G renewal risk",
+          "anyOf": [
+            "site g",
+            "renewal",
+            "round rock"
+          ],
+          "points": 1.5
+        },
+        {
+          "label": "Next week",
+          "anyOf": [
+            "next week",
+            "next steps",
+            "coming week"
+          ],
+          "points": 1
+        }
+      ],
+      "modelAnswer": "Central Texas weekly market report (week 1)\n\nHeadline: On-time improved to 71% (from 58.3% over the prior 30 days; practice target 90%). The main risk is Site D night safety after Thursday's viral post; it is contained and a repair is scheduled. I need 2 approvals from you by Tuesday.\n\nAsks:\n1. Site D gate controller exception: $2,050 net ($3,250 minus $1,200 signage offset). The make-safe holds about 60 days.\n2. A/D/G LED retrofit: $18,000 from next quarter's PM budget. 67 of 96 lighting tickets; 3-year ROI about 177%, payback about 13 months.\n\nMetrics: 27 opened, 24 closed, 71% on time (counting reopens as misses).\n\nIncidents and risks:\n- Site D safety: Guard dispatched within 30 minutes; emergency lighting repair; level 2 (4 stalls) closed for 3 days from today; about $1,365 revenue at risk. Stall 3 cable escalated to field service, ETA pending. Night check Monday.\n- Site G renewal (3 months): Leasing director asking +35% or relocation. I'm preparing value-based options and will align with you before the next meeting.\n- Patch & Pave: 90-day term with a 48-hour SLA and scorecard; RFP prep under way.\n\nWins: Site A lighting fixed within 24 hours. Site D gate made safe. Site H data bug filed with an interim restriction. Lumen invoice corrected, $515 not paid.\n\nNext week: Close Site D safety items, confirm the Site H fix is live, Site G renewal prep, LED proposal."
+    },
+    {
+      "id": "d5-t7",
+      "day": 5,
+      "kind": "rank",
+      "title": "Next week's priorities",
+      "channel": "meeting",
+      "from": "Alex Moreno, Regional Charging Ops Manager (your manager, fictional)",
+      "brief": "At your Friday 1:1, Alex asks: \"If next week goes sideways and you only get through the top of your list, what's at the top?\" You have five candidate priorities from this week's work, and every one of them has someone asking about it. Rank them by what hurts most if it slips.",
+      "competencies": [
+        "siteIssues",
+        "hostRelations",
+        "propertyMgmt"
+      ],
+      "weight": 1.5,
+      "targetMinutes": 3,
+      "question": "Rank next week's priorities from first to last.",
+      "items": [
+        "Close out Site D safety: lighting circuit repair done, night verification visit, stall 3 status confirmed with field service",
+        "Confirm the Site H hours fix is live in the app and Trip Planner (drivers can still be stranded every night until it is)",
+        "Prepare and hold the Site G renewal meeting with data-backed options (3 months to expiry)",
+        "Submit the A/D/G LED retrofit proposal with a baseline for measuring results",
+        "Replace the faded wayfinding sign at Site C"
+      ],
+      "explanation": "Safety you have already been publicly called out on comes first, and it is not closed until you verify it at night. Site H is ongoing customer harm that repeats every night until confirmed fixed. Site G is the most time-sensitive retention risk and needs real preparation. The LED proposal prevents future problems but can slip a few days without harm. The Site C sign is real friction but the lowest risk. Schedule it and let the vendor run it."
+    }
+  ]
+}
