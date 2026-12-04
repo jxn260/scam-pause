@@ -1,0 +1,40 @@
+{
+  "disclaimer": "Fictional practice RFP. Vendors, prices, insurance limits and requirements are invented for training. Real insurance requirements come from your legal/risk team [verify].",
+  "service": "Parking-lot and canopy lighting maintenance (repairs plus quarterly night inspections) at 12 fictional charging sites in one metro area, for a 2-year term.",
+  "sowClauses": [
+    { "id": "c1", "text": "Site list with addresses, fixture counts and types, and access instructions for each site", "kind": "essential", "why": "Bidders can't price what they can't see." },
+    { "id": "c2", "text": "Response-time SLA by priority (e.g. make-safe within X hours for full outages, repair within Y days for partial)", "kind": "essential", "why": "Response time is what customers feel. Make it measurable." },
+    { "id": "c3", "text": "Quarterly night inspections with a photo report per site", "kind": "essential", "why": "Preventive checks catch outages before drivers do." },
+    { "id": "c4", "text": "Insurance requirements (general liability, auto, workers' comp) and a COI naming the required additional insureds", "kind": "essential", "why": "Protects you and the host. Get the limits from risk/legal [verify]." },
+    { "id": "c5", "text": "Pricing format: fixed quarterly fee for inspections plus a unit rate card for repairs (labor, lift, common parts)", "kind": "essential", "why": "A rate card makes invoices auditable and bids comparable." },
+    { "id": "c6", "text": "Invoice requirements: PO number, work order ID, site, before/after photos, itemized labor and parts", "kind": "essential", "why": "This sets up a clean three-way match." },
+    { "id": "c7", "text": "Performance reporting and a quarterly business review, with SLA credits for repeated misses", "kind": "essential", "why": "It gives you leverage at renewal time." },
+    { "id": "c8", "text": "Preference for LED retrofit proposals with energy and maintenance savings estimates", "kind": "nice", "why": "Useful, and it opens a preventive-maintenance conversation." },
+    { "id": "c9", "text": "Bilingual (English/Spanish) crew lead available for site coordination", "kind": "nice", "why": "Helps coordination in the field." },
+    { "id": "c10", "text": "Vendor will fix lighting issues as needed in a timely manner", "kind": "bad", "why": "Vague. 'Timely' can't be enforced or measured." },
+    { "id": "c11", "text": "100% of the annual contract value paid upfront on signing", "kind": "bad", "why": "It removes your leverage and adds financial risk. Pay as work is delivered." },
+    { "id": "c12", "text": "Vendor may subcontract any work without notice", "kind": "bad", "why": "You lose control of quality, insurance coverage and safety." }
+  ],
+  "requirements": { "glPerOccurrence": 1000000, "crewsNeeded": 3 },
+  "recommendedWeights": { "price": 30, "response": 30, "references": 15, "insurance": 10, "capacity": 15 },
+  "bids": [
+    { "id": "A", "name": "BrightPath Electric", "annualPrice": 96000, "responseHours": 8, "references": 3.9, "glPerOccurrence": 500000, "crews": 4, "notes": "Lowest price. References mention slow callbacks. COI shows $500k general liability per occurrence." },
+    { "id": "B", "name": "Lumen Facility Services", "annualPrice": 118000, "responseHours": 4, "references": 4.6, "glPerOccurrence": 1000000, "crews": 3, "notes": "Mid price. Strong references from two retail landlords. Bilingual crew leads." },
+    { "id": "C", "name": "Apex Site Solutions", "annualPrice": 145000, "responseHours": 3, "references": 4.8, "glPerOccurrence": 2000000, "crews": 2, "notes": "Premium. The fastest response, but only 2 crews for 12 sites. Would need to hire for coverage." }
+  ],
+  "reasons": [
+    { "text": "Meets the insurance requirement", "trueFor": ["B", "C"] },
+    { "text": "Lowest annual price", "trueFor": ["A"] },
+    { "text": "Fastest emergency response", "trueFor": ["C"] },
+    { "text": "Enough crews to cover 12 sites", "trueFor": ["A", "B"] },
+    { "text": "Best balance of price, response and capacity", "trueFor": ["B"] },
+    { "text": "Strongest references", "trueFor": ["C"] },
+    { "text": "Bilingual crew leads help with field coordination", "trueFor": ["B"] }
+  ],
+  "renewals": [
+    { "id": "r1", "vendor": "Lumen Facility Services", "story": "12 months in. SLA attainment is 74% against a 90% target. Most misses were at 2 far-out sites. There were 2 invoice errors, both corrected quickly. They were candid in the QBR and proposed adding a crew in the north end. Two qualified alternatives exist.", "slaAttainment": 0.74, "invoiceErrors": 2, "safetyIncidents": 0, "cooperative": true, "alternatives": 2 },
+    { "id": "r2", "vendor": "Lumen Facility Services", "story": "12 months in. SLA attainment is 52%. 6 invoice errors, including billing for a lift on a job with no lift. A crew left an open trench unbarricaded overnight (no injury). They push back on the data in QBRs. Three qualified alternatives exist.", "slaAttainment": 0.52, "invoiceErrors": 6, "safetyIncidents": 1, "cooperative": false, "alternatives": 3 },
+    { "id": "r3", "vendor": "Lumen Facility Services", "story": "12 months in. SLA attainment is 93%, 1 minor invoice error, and two hosts have complimented the crews. Their proposed renewal price is +4%, in line with local labor inflation [verify].", "slaAttainment": 0.93, "invoiceErrors": 1, "safetyIncidents": 0, "cooperative": true, "alternatives": 2 },
+    { "id": "r4", "vendor": "Lumen Facility Services", "story": "12 months in. SLA attainment is 58%. They're cooperative and apologetic, but the misses are spread across all sites. No other qualified vendor serves this metro yet.", "slaAttainment": 0.58, "invoiceErrors": 2, "safetyIncidents": 0, "cooperative": true, "alternatives": 0 }
+  ]
+}

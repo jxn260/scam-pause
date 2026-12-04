@@ -1,0 +1,83 @@
+{
+  "disclaimer": "Fictional practice sites. Layouts, issues and owners are invented for training.",
+  "severities": [
+    { "id": "low", "en": "Low", "es": "Baja" },
+    { "id": "medium", "en": "Medium", "es": "Media" },
+    { "id": "high", "en": "High", "es": "Alta" },
+    { "id": "critical", "en": "Critical", "es": "Crítica" }
+  ],
+  "timeframes": [
+    { "id": "now", "en": "Immediately (make safe today)", "es": "Inmediato (asegurar hoy)" },
+    { "id": "24h", "en": "Within 24 hours", "es": "En 24 horas" },
+    { "id": "week", "en": "This week", "es": "Esta semana" },
+    { "id": "pm", "en": "Next preventive maintenance cycle", "es": "Próximo ciclo preventivo" }
+  ],
+  "sites": [
+    {
+      "id": "ridgeview",
+      "name": "Site R · Ridgeview shopping center",
+      "time": "Tuesday, 9:15 pm. Clear night.",
+      "brief": "The host (a shopping center landlord) renews in 6 months. Customer feedback mentions 'dark' and 'hard to find'. Walk the site and log what you see.",
+      "shapes": [
+        { "t": "rect", "x": 0, "y": 0, "w": 360, "h": 480, "fill": "#1e293b" },
+        { "t": "rect", "x": 20, "y": 20, "w": 320, "h": 90, "fill": "#334155", "label": "Grocery anchor + restrooms" },
+        { "t": "rect", "x": 20, "y": 140, "w": 320, "h": 230, "fill": "#0f172a" },
+        { "t": "rect", "x": 40, "y": 160, "w": 280, "h": 8, "fill": "#475569" },
+        { "t": "stalls", "x": 40, "y": 170, "n": 8, "w": 35, "h": 60 },
+        { "t": "stalls", "x": 40, "y": 290, "n": 8, "w": 35, "h": 60 },
+        { "t": "rect", "x": 300, "y": 240, "w": 40, "h": 40, "fill": "#64748b", "label": "Cabinets" },
+        { "t": "rect", "x": 0, "y": 400, "w": 360, "h": 50, "fill": "#475569", "label": "Main St entrance" },
+        { "t": "glow", "x": 60, "y": 255 },
+        { "t": "glow", "x": 280, "y": 255 }
+      ],
+      "hotspots": [
+        { "id": "r1", "x": 60, "y": 248, "label": "Pole light 1", "obs": "Pole light 1 over stalls 1–4: on and bright.", "obsEs": "Poste de luz 1 sobre cajones 1–4: encendido y con buena luz.", "issue": false },
+        { "id": "r2", "x": 170, "y": 248, "label": "Pole light 2", "obs": "Pole light 2 over stalls 5–12: the fixture is dark. Stalls 6–11 are in near-darkness, and you need your phone flashlight to see the cables.", "obsEs": "Poste 2 sobre cajones 5–12: la lámpara está apagada. Casi no se ven los cables.", "issue": true, "category": ["lighting"], "severity": "high", "owner": ["lighting_vendor"], "timeframe": "24h", "keywords": ["pole", "light", "dark", "stall", "fixture", "lamp"] },
+        { "id": "r3", "x": 280, "y": 248, "label": "Pole light 3", "obs": "Pole light 3 by the cabinets: on, with a slight buzz.", "obsEs": "Poste 3 junto a los gabinetes: encendido, con un leve zumbido.", "issue": false },
+        { "id": "r4", "x": 30, "y": 425, "label": "Entrance sign", "obs": "Entrance pylon sign: the EV charging panel is cracked and half the lettering has fallen off. From the road it reads 'EV CH'.", "obsEs": "Letrero de entrada: el panel de carga está roto y faltan letras.", "issue": true, "category": ["signage", "damage"], "severity": "medium", "owner": ["maintenance_vendor"], "timeframe": "week", "keywords": ["sign", "cracked", "panel", "entrance", "letter"] },
+        { "id": "r5", "x": 120, "y": 425, "label": "Hours sign", "obs": "Posted sign at the lot entrance: 'EV charging hours 6 am to 11 pm. Lot closes at 11 pm.' (The app listing for this site says 24/7.)", "obsEs": "Letrero: 'Horario de carga 6 am a 11 pm'. La app dice 24/7.", "issue": true, "category": ["app_info", "signage"], "severity": "high", "owner": ["app_data", "host"], "timeframe": "24h", "keywords": ["hours", "24/7", "app", "11", "close", "listing"] },
+        { "id": "r6", "x": 300, "y": 60, "label": "Restroom", "obs": "Restroom door by the grocery entrance: locked, with a handwritten sign: 'Restroom for customers only. Ask at register.' The register is closed at night.", "obsEs": "Baño junto a la tienda: cerrado con un letrero 'solo clientes'. La caja ya está cerrada.", "issue": true, "category": ["amenities"], "severity": "medium", "owner": ["host"], "timeframe": "week", "keywords": ["restroom", "locked", "access", "night", "customer"] },
+        { "id": "r7", "x": 200, "y": 380, "label": "Trash can", "obs": "Trash can at the end of row 2: overflowing, with cups and food waste blowing into stalls 13–14.", "obsEs": "Bote de basura desbordado; basura volando hacia los cajones 13–14.", "issue": true, "category": ["cleanliness"], "severity": "medium", "owner": ["cleaning_vendor"], "timeframe": "24h", "keywords": ["trash", "overflow", "can", "litter", "waste"] },
+        { "id": "r8", "x": 75, "y": 360, "label": "Bollards", "obs": "Bollards protecting stalls 9–10 in row 2: one is bent at about 30 degrees, and the concrete base is cracked and loose.", "obsEs": "Bolardos de los cajones 9–10: uno está doblado y la base de concreto está suelta.", "issue": true, "category": ["damage", "safety"], "severity": "high", "owner": ["maintenance_vendor"], "timeframe": "24h", "keywords": ["bollard", "bent", "base", "concrete", "stall"] },
+        { "id": "r9", "x": 310, "y": 290, "label": "Cabinet area", "obs": "Power cabinet enclosure: doors closed, no visible damage, warning labels legible.", "obsEs": "Gabinetes de potencia: puertas cerradas, sin daños, etiquetas legibles.", "issue": false },
+        { "id": "r10", "x": 230, "y": 200, "label": "Stall paint", "obs": "Stall striping and EV-only stencils in row 1: crisp, repainted recently.", "obsEs": "Pintura de cajones fila 1: nítida, recién pintada.", "issue": false },
+        { "id": "r11", "x": 130, "y": 320, "label": "Wheel stop", "obs": "Wheel stop at stall 11: cracked into two pieces, and one piece sits in the walking path.", "obsEs": "Tope de llanta del cajón 11: partido en dos, un pedazo en el paso peatonal.", "issue": true, "category": ["damage", "safety"], "severity": "medium", "owner": ["maintenance_vendor"], "timeframe": "24h", "keywords": ["wheel stop", "trip", "cracked", "path", "stall 11"] },
+        { "id": "r12", "x": 340, "y": 160, "label": "ADA stall", "obs": "Accessible stall at the row 1 end: access aisle striped, sign posted, and the path to the sidewalk is clear.", "obsEs": "Cajón accesible: pasillo pintado, letrero visible, camino despejado.", "issue": false },
+        { "id": "r13", "x": 20, "y": 200, "label": "Wayfinding", "obs": "Wayfinding sign from the main drive aisle: points to the chargers, visible and lit.", "obsEs": "Señal de orientación desde el pasillo principal: visible e iluminada.", "issue": false },
+        { "id": "r14", "x": 330, "y": 380, "label": "Landscaping", "obs": "Landscape strip by row 2: shrubs trimmed and no debris.", "obsEs": "Jardinera junto a la fila 2: arbustos podados, sin escombros.", "issue": false },
+        { "id": "r15", "x": 250, "y": 320, "label": "Gas truck", "obs": "Two gas-powered pickups are parked in stalls 15 and 16. No EV-only enforcement signage on this row.", "obsEs": "Dos camionetas de gasolina en los cajones 15 y 16. No hay letrero de solo eléctricos en esta fila.", "issue": true, "category": ["ice", "signage"], "severity": "medium", "owner": ["host"], "timeframe": "week", "keywords": ["gas", "ice", "parked", "enforcement", "sign"] },
+        { "id": "r16", "x": 180, "y": 60, "label": "Seating", "obs": "Bench seating under the store awning: clean and in good repair.", "obsEs": "Bancas bajo el toldo de la tienda: limpias y en buen estado.", "issue": false }
+      ]
+    },
+    {
+      "id": "harbor",
+      "name": "Site G · Harbor Point hotel garage (level 1)",
+      "time": "Saturday, 2:00 pm. A new site, opened 3 weeks ago.",
+      "brief": "This is a site-opening follow-up. The app lists it as 24/7 with 10 stalls. Drivers say the arrival is confusing. Check everything a first-time visitor would hit.",
+      "shapes": [
+        { "t": "rect", "x": 0, "y": 0, "w": 360, "h": 480, "fill": "#e2e8f0" },
+        { "t": "rect", "x": 0, "y": 420, "w": 360, "h": 60, "fill": "#94a3b8", "label": "Harbor Blvd" },
+        { "t": "rect", "x": 20, "y": 360, "w": 80, "h": 60, "fill": "#cbd5e1", "label": "Gate" },
+        { "t": "rect", "x": 20, "y": 20, "w": 320, "h": 330, "fill": "#f8fafc" },
+        { "t": "stalls", "x": 120, "y": 40, "n": 5, "w": 40, "h": 70 },
+        { "t": "stalls", "x": 120, "y": 240, "n": 5, "w": 40, "h": 70 },
+        { "t": "rect", "x": 30, "y": 40, "w": 70, "h": 70, "fill": "#cbd5e1", "label": "Elevator / lobby" },
+        { "t": "rect", "x": 30, "y": 240, "w": 70, "h": 70, "fill": "#94a3b8", "label": "Cabinets" }
+      ],
+      "hotspots": [
+        { "id": "g1", "x": 60, "y": 385, "label": "Gate", "obs": "Garage gate: the posted hours plate says 'Public parking 6 am to 10 pm. Hotel guests 24 hours with key card.' Non-guests can't get in after 10 pm.", "obsEs": "Portón: 'Público 6 am a 10 pm. Huéspedes 24 h con tarjeta'. Los no huéspedes no pueden entrar después de las 10 pm.", "issue": true, "category": ["app_info", "access"], "severity": "critical", "owner": ["app_data", "host"], "timeframe": "now", "keywords": ["hours", "24/7", "10 pm", "gate", "guest", "app"] },
+        { "id": "g2", "x": 130, "y": 395, "label": "Clearance bar", "obs": "Clearance bar at the entrance: 6'8\". The app listing shows no clearance info.", "obsEs": "Barra de altura: 6'8\". La app no muestra la altura máxima.", "issue": true, "category": ["app_info"], "severity": "medium", "owner": ["app_data"], "timeframe": "week", "keywords": ["clearance", "height", "6'8", "trip planner", "app"] },
+        { "id": "g3", "x": 200, "y": 380, "label": "Wayfinding", "obs": "Inside the entrance there's no sign pointing to the chargers. They're on the far side of level 1, behind a pillar row.", "obsEs": "Al entrar no hay letrero hacia los cargadores; están al fondo detrás de columnas.", "issue": true, "category": ["signage"], "severity": "medium", "owner": ["maintenance_vendor", "host"], "timeframe": "week", "keywords": ["wayfinding", "sign", "find", "arrow", "pillar"] },
+        { "id": "g4", "x": 220, "y": 130, "label": "Stall count", "obs": "You count 10 charging stalls across both rows, which matches the app.", "obsEs": "Cuentas 10 cajones, coincide con la app.", "issue": false },
+        { "id": "g5", "x": 300, "y": 150, "label": "Ceiling lights", "obs": "Ceiling LED fixtures over both rows: all on and evenly lit.", "obsEs": "Lámparas LED del techo: todas encendidas.", "issue": false },
+        { "id": "g6", "x": 140, "y": 210, "label": "Valet cones", "obs": "Hotel valet has put cones and a 'Valet only' A-frame across stalls 1–3.", "obsEs": "El valet del hotel puso conos y un letrero 'Solo valet' en los cajones 1–3.", "issue": true, "category": ["access", "ice"], "severity": "high", "owner": ["host"], "timeframe": "24h", "keywords": ["valet", "cones", "blocked", "stalls"] },
+        { "id": "g7", "x": 60, "y": 75, "label": "Lobby restroom", "obs": "Lobby restroom: open, clean, and signed 'Restrooms' from the elevator.", "obsEs": "Baño del lobby: abierto, limpio y señalizado.", "issue": false },
+        { "id": "g8", "x": 65, "y": 275, "label": "Cabinets", "obs": "Cabinet room: the door is propped open with a wedge. No one is around.", "obsEs": "Cuarto de gabinetes: la puerta está abierta con una cuña, sin nadie.", "issue": true, "category": ["safety"], "severity": "high", "owner": ["host", "field_service"], "timeframe": "now", "keywords": ["door", "propped", "open", "cabinet", "secure"] },
+        { "id": "g9", "x": 330, "y": 300, "label": "Drainage", "obs": "Floor drain near stall 10: clear, no standing water.", "obsEs": "Coladera junto al cajón 10: limpia, sin agua.", "issue": false },
+        { "id": "g10", "x": 260, "y": 330, "label": "Pin location", "obs": "You check the app: the map pin is on Harbor Blvd at the hotel's front door, but cars have to enter from Pier St around the corner.", "obsEs": "En la app, el pin está en la entrada principal del hotel, pero los autos entran por Pier St.", "issue": true, "category": ["app_info"], "severity": "high", "owner": ["app_data"], "timeframe": "24h", "keywords": ["pin", "map", "entrance", "pier", "arrival"] },
+        { "id": "g11", "x": 300, "y": 60, "label": "Fire extinguisher", "obs": "Fire extinguisher cabinet: present, and the tag shows an inspection two months ago.", "obsEs": "Extintor: presente, etiqueta con inspección de hace dos meses.", "issue": false },
+        { "id": "g12", "x": 180, "y": 340, "label": "Pavement", "obs": "Drive aisle: smooth, with fresh arrows painted.", "obsEs": "Pasillo: liso, flechas recién pintadas.", "issue": false }
+      ]
+    }
+  ]
+}
