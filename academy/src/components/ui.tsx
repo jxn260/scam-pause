@@ -10,7 +10,7 @@ export function Page({ title, back, children, right }: { title: string; back?: s
             ‹
           </a>
         )}
-        <h1 className="flex-1 truncate text-lg font-semibold">{title}</h1>
+        <h1 className="min-w-0 flex-1 truncate text-lg font-semibold">{title}</h1>
         {right}
       </header>
       {children}

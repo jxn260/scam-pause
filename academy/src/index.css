@@ -15,6 +15,7 @@ button, a, select, input, textarea { -webkit-tap-highlight-color: transparent; }
 input, select, textarea { font-size: 16px; } /* stop iOS zoom on focus */
 .safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
 .safe-top { padding-top: env(safe-area-inset-top); }
+body { overflow-wrap: anywhere; } /* long formulas and URLs wrap instead of widening the page */
 .prose-lite p { margin: 0 0 0.75rem; line-height: 1.6; }
 .prose-lite ul, .prose-lite ol { margin: 0 0 0.75rem 1.25rem; line-height: 1.55; }
 .prose-lite ul { list-style: disc; }
