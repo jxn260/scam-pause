@@ -1,0 +1,46 @@
+{
+  "id": "houston",
+  "kind": "renewals",
+  "title": "Houston host renewals",
+  "disclaimer": "Fictional practice case. Hosts, sessions and the renewal-risk model are invented. The model assumptions are yours to challenge in the presentation.",
+  "prompt": "You own 6 Houston host sites whose agreements expire in 3 to 11 months. You have a $50,000 amenity budget and room for 4 site visits in month one. Average revenue is $14 per session. Present who you'll visit, how you'll spend the budget, and your renewal plan for each host.",
+  "revenuePerSession": 14,
+  "budget": 50000,
+  "visits": 4,
+  "model": {
+    "baseChurn": { "happy": 0.1, "mixed": 0.3, "frustrated": 0.5, "unresponsive": 0.6 },
+    "ratingPivot": 4.0,
+    "ratingFactor": 0.1,
+    "minValuePerDollar": 5,
+    "explain": "Practice assumptions: base non-renewal risk by host sentiment, plus 10 points for every star of rating below 4.0 (and minus 10 above it). Revenue at risk = annual revenue × risk. Visit priority = revenue at risk ÷ months to expiry. An upgrade's value = annual revenue × the risk reduction it buys. Fund options in order of value per dollar, while it's at least 5×, and keep the rest as contingency."
+  },
+  "sites": [
+    { "id": "galleria", "name": "Galleria hotel", "stalls": 12, "sessions": 9000, "rating": 3.4, "sentiment": "mixed", "expiresIn": 4, "notes": "No restroom access after 10 pm. The host wants guest parking validation." },
+    { "id": "katy", "name": "Katy grocery", "stalls": 16, "sessions": 11500, "rating": 4.5, "sentiment": "happy", "expiresIn": 11, "notes": "Happy. Wants more stalls." },
+    { "id": "pearland", "name": "Pearland outlet", "stalls": 10, "sessions": 5200, "rating": 3.1, "sentiment": "frustrated", "expiresIn": 3, "notes": "Dark lot, slow lighting repairs." },
+    { "id": "woodlands", "name": "The Woodlands restaurant", "stalls": 8, "sessions": 3100, "rating": 4.2, "sentiment": "happy", "expiresIn": 9, "notes": "Wants 4 more stalls." },
+    { "id": "sugarland", "name": "Sugar Land travel center", "stalls": 20, "sessions": 14800, "rating": 3.8, "sentiment": "mixed", "expiresIn": 7, "notes": "No shade. Host is open to splitting the cost of a canopy." },
+    { "id": "baytown", "name": "Baytown retail", "stalls": 8, "sessions": 1600, "rating": 3.0, "sentiment": "unresponsive", "expiresIn": 5, "notes": "Unresponsive host. Another site is 3 miles away." }
+  ],
+  "options": [
+    { "id": "o1", "site": "galleria", "name": "Restroom access agreement", "cost": 0, "deltaChurn": 0.1 },
+    { "id": "o2", "site": "galleria", "name": "Parking validation (year 1)", "cost": 4000, "deltaChurn": 0.12 },
+    { "id": "o3", "site": "galleria", "name": "Seating", "cost": 6000, "deltaChurn": 0.02 },
+    { "id": "o4", "site": "pearland", "name": "LED lighting", "cost": 8000, "deltaChurn": 0.25 },
+    { "id": "o5", "site": "pearland", "name": "Signage", "cost": 3000, "deltaChurn": 0.03 },
+    { "id": "o6", "site": "sugarland", "name": "Shade canopy (50/50 cost share)", "cost": 15000, "deltaChurn": 0.15 },
+    { "id": "o7", "site": "sugarland", "name": "Seating", "cost": 6000, "deltaChurn": 0.04 },
+    { "id": "o8", "site": "baytown", "name": "Signage", "cost": 3000, "deltaChurn": 0.05 },
+    { "id": "o9", "site": "baytown", "name": "LED lighting", "cost": 8000, "deltaChurn": 0.05 },
+    { "id": "o10", "site": "katy", "name": "Seating", "cost": 6000, "deltaChurn": 0.01 },
+    { "id": "o11", "site": "woodlands", "name": "Signage", "cost": 3000, "deltaChurn": 0.01 }
+  ],
+  "rootCauses": [
+    { "id": "k1", "text": "Pearland is the most urgent: frustrated host, dark lot, and expiry in 3 months", "planted": true },
+    { "id": "k2", "text": "Galleria's asks (after-hours restroom, parking validation) are cheap to meet relative to $1.5M of revenue", "planted": true },
+    { "id": "k3", "text": "Sugar Land has the most revenue at risk, and the host's openness to a canopy cost share is the lever", "planted": true },
+    { "id": "k4", "text": "Baytown needs a retain-or-consolidate decision, given low volume, an unresponsive host and a site 3 miles away", "planted": true },
+    { "id": "k5", "text": "Katy is a top retention risk because it wants more stalls", "planted": false },
+    { "id": "k6", "text": "The Woodlands should get the canopy because its rating is high", "planted": false }
+  ]
+}

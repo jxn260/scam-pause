@@ -34,7 +34,7 @@ export interface Progress {
   questions: Record<string, { rating: number; at: string }>; // self rating 1..5
   stories: StarStory[] | null; // null = use defaults
   cases: CaseSubmission[];
-  caseDrafts: Record<string, { scratch: string; slides: string[]; answers: Record<string, string> }>;
+  caseDrafts: Record<string, { scratch: string; slides: string[]; notes?: string[]; answers: Record<string, string | string[]> }>;
   plan: { startDate: string | null; done: string[] }; // done = "day:index"
   settings: { lang: 'en' | 'es' };
 }

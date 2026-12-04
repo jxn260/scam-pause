@@ -1,0 +1,39 @@
+{
+  "id": "austin",
+  "kind": "issues",
+  "title": "Austin non-charging issues",
+  "disclaimer": "Fictional practice case. Sites, tickets, costs and vendors are invented.",
+  "prompt": "You just took over the Austin submarket. Over the last 90 days there were 127 non-charging tickets across 8 sites. The SLA rate is 59% against a 90% target, and spend is $40,260 against a $40,000 quarterly budget. Your director wants a 10-minute readout: what's going on, why, and your 90-day plan to get SLA above 90% within budget.",
+  "slaTarget": 0.9,
+  "budget": 40000,
+  "categories": ["lighting", "access", "app_info", "amenities", "cleanliness", "signage", "damage"],
+  "categoryNames": { "lighting": "Lighting", "access": "Access / gate", "app_info": "App info", "amenities": "Host amenities", "cleanliness": "Cleanliness", "signage": "Signage", "damage": "Damage" },
+  "sites": [
+    { "id": "S1", "name": "Congress Ave hotel garage (opened 10 weeks ago)", "note": "App listing shows 24/7. Several drivers report the gate locked late at night.", "counts": { "lighting": 1, "access": 9, "app_info": 14, "amenities": 2, "cleanliness": 1, "signage": 2, "damage": 1 } },
+    { "id": "S2", "name": "2nd Street office garage (downtown)", "note": "The garage operator changed entry to a new ramp in month 1. Tickets mention a 'closed entrance'.", "counts": { "lighting": 1, "access": 12, "app_info": 3, "amenities": 0, "cleanliness": 2, "signage": 2, "damage": 1 } },
+    { "id": "S3", "name": "Burnet Rd retail center", "note": "Pole lights installed about 12 years ago (metal halide).", "counts": { "lighting": 16, "access": 0, "app_info": 1, "amenities": 1, "cleanliness": 2, "signage": 1, "damage": 2 } },
+    { "id": "S4", "name": "Ben White grocery", "note": "Original lighting, frequent ballast failures.", "counts": { "lighting": 13, "access": 1, "app_info": 1, "amenities": 1, "cleanliness": 1, "signage": 1, "damage": 2 } },
+    { "id": "S5", "name": "Domain retail", "note": "High traffic, well lit.", "counts": { "lighting": 1, "access": 1, "app_info": 1, "amenities": 3, "cleanliness": 2, "signage": 1, "damage": 3 } },
+    { "id": "S6", "name": "Mueller grocery", "note": "", "counts": { "lighting": 1, "access": 0, "app_info": 1, "amenities": 2, "cleanliness": 3, "signage": 0, "damage": 3 } },
+    { "id": "S7", "name": "Riverside travel center", "note": "", "counts": { "lighting": 0, "access": 1, "app_info": 0, "amenities": 3, "cleanliness": 2, "signage": 1, "damage": 2 } },
+    { "id": "S8", "name": "Round Rock outlet", "note": "", "counts": { "lighting": 0, "access": 0, "app_info": 0, "amenities": 0, "cleanliness": 0, "signage": 0, "damage": 2 } }
+  ],
+  "metByCategory": { "lighting": 22, "access": 10, "app_info": 9, "amenities": 9, "cleanliness": 11, "signage": 7, "damage": 7 },
+  "costPerTicket": { "lighting": 520, "access": 310, "app_info": 0, "amenities": 150, "cleanliness": 180, "signage": 400, "damage": 520 },
+  "vendors": [
+    { "name": "Lighting vendor", "sla": "Repair within 72 h" },
+    { "name": "Gate vendor", "sla": "Respond within 24 h" },
+    { "name": "Damage repair vendor", "sla": "None in contract (time-and-materials, 'as available')" },
+    { "name": "Cleaning vendor", "sla": "Respond within 24 h" }
+  ],
+  "led": { "costPerSite": 6000, "reduction": 0.8, "sites": ["S3", "S4"] },
+  "rootCauses": [
+    { "id": "rc1", "text": "New hotel garage: the app says 24/7 but the gate locks at 11 pm (a site-opening validation miss)", "planted": true },
+    { "id": "rc2", "text": "Aging lighting at Burnet Rd and Ben White drives repeat lighting calls", "planted": true },
+    { "id": "rc3", "text": "Downtown garage entry change was never communicated (app instructions and signage are stale)", "planted": true },
+    { "id": "rc4", "text": "Damage vendor has no SLA in its contract, so jobs wait", "planted": true },
+    { "id": "rc5", "text": "Cleaning vendor is the main driver of missed SLAs", "planted": false },
+    { "id": "rc6", "text": "Charger hardware failures are driving tickets", "planted": false },
+    { "id": "rc7", "text": "Customer volume grew too fast. The issue is staffing, not specific sites", "planted": false }
+  ]
+}
