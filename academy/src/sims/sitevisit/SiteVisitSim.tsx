@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { clearSession } from '../../lib/progress';
 import { Button, Card, Choice, Fictional, Page, Pill, Stat, scoreTone } from '../../components/ui';
 import { LangToggle, useLang } from '../../components/LangToggle';
 import data from '../../content/sims/sitevisits.json';
@@ -6,7 +6,7 @@ import tdata from '../../content/sims/tickets.json';
 import { t } from '../../lib/i18n';
 import { recordSim } from '../../lib/progress';
 import { scoreVisit, scoreDocumentation, scorePlanItem, type Finding, type PlanItem } from '../../lib/sitevisit';
-import { useStore } from '../../store';
+import { useSaved, useStore } from '../../store';
 
 type Site = (typeof data.sites)[number];
 type Shape = Site['shapes'][number] & { label?: string; n?: number; fill?: string };
@@ -61,8 +61,8 @@ function SiteMap({ site, findings, onTap }: { site: Site; findings: Finding[]; o
 
 function Inspect({ site, id, lang, existing, onSave, onClose }: { site: Site; id: string; lang: 'en' | 'es'; existing?: Finding; onSave: (f: Finding) => void; onClose: () => void }) {
   const h = site.hotspots.find((x) => x.id === id)!;
-  const [f, setF] = useState<Finding>(existing ?? { hotspotId: id, isIssue: false });
-  const [decided, setDecided] = useState(!!existing);
+  const [f, setF] = useSaved<Finding>(`sim:sitevisit:form:${id}`, existing ?? { hotspotId: id, isIssue: false });
+  const [decided, setDecided] = useSaved(`sim:sitevisit:decided:${id}`, !!existing);
   const canSave = decided && (!f.isIssue || (f.category && f.severity));
   return (
     <div className="fixed inset-0 z-40 flex flex-col bg-black/40" onClick={onClose}>
@@ -108,11 +108,11 @@ function Inspect({ site, id, lang, existing, onSave, onClose }: { site: Site; id
 export default function SiteVisitSim() {
   const [lang] = useLang();
   const { update } = useStore();
-  const [siteId, setSiteId] = useState<string | null>(null);
-  const [findings, setFindings] = useState<Finding[]>([]);
-  const [plan, setPlan] = useState<PlanItem[]>([]);
-  const [open, setOpen] = useState<string | null>(null);
-  const [phase, setPhase] = useState<'walk' | 'plan' | 'done'>('walk');
+  const [siteId, setSiteId] = useSaved<string | null>('sim:sitevisit:siteId', null);
+  const [findings, setFindings] = useSaved<Finding[]>('sim:sitevisit:findings', []);
+  const [plan, setPlan] = useSaved<PlanItem[]>('sim:sitevisit:plan', []);
+  const [open, setOpen] = useSaved<string | null>('sim:sitevisit:open', null);
+  const [phase, setPhase] = useSaved<'walk' | 'plan' | 'done'>('sim:sitevisit:phase', 'walk');
   const site = data.sites.find((s) => s.id === siteId);
 
   if (!site)
@@ -122,7 +122,7 @@ export default function SiteVisitSim() {
         <p className="mb-4 text-sm text-slate-600">Walk a site on the map. Tap each numbered point, decide whether it's an issue, and document it. Then build a follow-up plan with owners and timeframes. Scoring: 50% what you found (false alarms cost points), 20% documentation, 30% follow-up plan.</p>
         <div className="space-y-3">
           {data.sites.map((s) => (
-            <Card key={s.id} onClick={() => { setSiteId(s.id); setFindings([]); setPlan([]); setPhase('walk'); }}>
+            <Card key={s.id} onClick={() => { update((p) => clearSession(clearSession(p, 'sim:sitevisit:form:'), 'sim:sitevisit:decided:')); setSiteId(s.id); setFindings([]); setPlan([]); setPhase('walk'); }}>
               <div className="font-semibold">{s.name}</div>
               <div className="text-sm text-slate-500">{s.time}</div>
               <p className="mt-1 text-sm text-slate-600">{s.brief}</p>
@@ -153,7 +153,7 @@ export default function SiteVisitSim() {
           {t(lang, 'finishWalk')} → {t(lang, 'followUp')}
         </Button>
         {open && (
-          <Inspect site={site} id={open} lang={lang} existing={findings.find((f) => f.hotspotId === open)} onClose={() => setOpen(null)} onSave={(f) => { setFindings([...findings.filter((x) => x.hotspotId !== f.hotspotId), f]); setOpen(null); }} />
+          <Inspect key={open} site={site} id={open} lang={lang} existing={findings.find((f) => f.hotspotId === open)} onClose={() => setOpen(null)} onSave={(f) => { setFindings([...findings.filter((x) => x.hotspotId !== f.hotspotId), f]); setOpen(null); }} />
         )}
       </Page>
     );

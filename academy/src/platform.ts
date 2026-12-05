@@ -29,7 +29,8 @@ export const inClaudeViewer = () => getUse() !== null;
 // ---- Minimal shapes of the capabilities we use ----
 export interface DbDoc {
   get(): Promise<{ exists?: boolean; data?: () => unknown } | unknown>;
-  set(value: unknown): Promise<unknown>;
+  set(value: Record<string, unknown>): Promise<unknown>;
+  onSnapshot?(next: (snap: unknown) => void, error?: (e: unknown) => void): () => void;
 }
 export interface Db {
   doc(path: string): DbDoc;

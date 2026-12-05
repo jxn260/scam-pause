@@ -48,6 +48,19 @@ export default function Dashboard() {
         </div>
       </Card>
 
+      {progress.lastRoute && (
+        <LinkCard href={progress.lastRoute.route} className="mb-4 border-2 border-brand-500 bg-brand-50">
+          <div className="flex items-center justify-between gap-3">
+            <div className="min-w-0">
+              <div className="text-xs font-medium uppercase text-brand-700">Pick up where you left off</div>
+              <div className="truncate font-semibold">{progress.lastRoute.label}</div>
+              <div className="text-xs text-slate-500">Everything autosaves, so you can stop and start any time.</div>
+            </div>
+            <span className="shrink-0 text-2xl text-brand-700">›</span>
+          </div>
+        </LinkCard>
+      )}
+
       {r.job && (
         <Section title="Can you do the job?">
           <LinkCard href="/job" className={r.job.verdict === 'ready' ? 'border-emerald-500 bg-emerald-50' : r.job.verdict === 'almost' ? 'border-amber-500 bg-amber-50' : r.job.verdict === 'not_yet' ? 'border-rose-500 bg-rose-50' : 'border-brand-500'}>

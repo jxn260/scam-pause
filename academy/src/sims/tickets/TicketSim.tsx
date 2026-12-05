@@ -3,8 +3,8 @@ import { Button, Card, Choice, Fictional, Page, Pill, Stat, scoreTone } from '..
 import { LangToggle, useLang } from '../../components/LangToggle';
 import data from '../../content/sims/tickets.json';
 import { t } from '../../lib/i18n';
-import { recordSim } from '../../lib/progress';
-import { useStore } from '../../store';
+import { clearSession, recordSim } from '../../lib/progress';
+import { useSaved, useStore } from '../../store';
 import {
   buildShift,
   DIFFICULTY,
@@ -39,7 +39,7 @@ function ChipGroup({ opts, value, onChange, lang }: { opts: Opt[]; value: string
 }
 
 function TriagePanel({ ticket, lang, onSubmit, onClose }: { ticket: ShiftTicket; lang: 'en' | 'es'; onSubmit: (t: Triage) => void; onClose: () => void }) {
-  const [tr, setTr] = useState<Triage>({ category: '', priority: '', owner: '', action: '', dueHours: 0 });
+  const [tr, setTr] = useSaved<Triage>(`sim:tickets:tr:${ticket.def.id}`, { category: '', priority: '', owner: '', action: '', dueHours: 0 });
   const ready = tr.category && tr.priority && tr.owner && tr.action && tr.dueHours;
   const set = (k: keyof Triage) => (v: string) => setTr({ ...tr, [k]: k === 'dueHours' ? Number(v) : v });
   return (
@@ -122,15 +122,30 @@ function Feedback({ ticket, lang }: { ticket: ShiftTicket; lang: 'en' | 'es' }) 
 export default function TicketSim() {
   const [lang] = useLang();
   const { update } = useStore();
-  const [difficulty, setDifficulty] = useState<Difficulty>('easy');
-  const [phase, setPhase] = useState<'setup' | 'run' | 'done'>('setup');
-  const [tickets, setTickets] = useState<ShiftTicket[]>([]);
-  const [now, setNow] = useState(0);
-  const [paused, setPaused] = useState(false);
-  const [open, setOpen] = useState<string | null>(null);
-  const [lastDone, setLastDone] = useState<string | null>(null);
+  // The whole shift autosaves. Reopening mid-shift brings it back paused, exactly where you left it.
+  const [difficulty, setDifficulty] = useSaved<Difficulty>('sim:tickets:difficulty', 'easy');
+  const [phase, setPhase] = useSaved<'setup' | 'run' | 'done'>('sim:tickets:phase', 'setup');
+  const [tickets, setTickets] = useSaved<ShiftTicket[]>('sim:tickets:tickets', []);
+  const [savedNow, setSavedNow] = useSaved('sim:tickets:now', 0);
+  const [now, setNow] = useState(savedNow);
+  const [paused, setPaused] = useState(phase === 'run');
+  const [open, setOpen] = useSaved<string | null>('sim:tickets:open', null);
+  const [lastDone, setLastDone] = useSaved<string | null>('sim:tickets:lastDone', null);
   const [eventBanner, setEventBanner] = useState<ShiftTicket | null>(null);
-  const seenEvents = useRef(new Set<string>());
+  const seenEvents = useRef(new Set<string>(tickets.filter((x) => x.isEvent && x.arrival <= savedNow).map((x) => x.def.id)));
+  const lastSave = useRef(0);
+  // The clock ticks 4 times a second: save it every 2 seconds, and whenever the shift pauses or ends
+  useEffect(() => {
+    if (paused || phase !== 'run' || Date.now() - lastSave.current > 2000) {
+      lastSave.current = Date.now();
+      setSavedNow(now);
+    }
+  }, [now, paused, phase, setSavedNow]);
+  useEffect(() => {
+    const hide = () => document.visibilityState === 'hidden' && setPaused(true);
+    document.addEventListener('visibilitychange', hide);
+    return () => document.removeEventListener('visibilitychange', hide);
+  }, []);
   const cfg = DIFFICULTY[difficulty];
 
   // Game clock
@@ -169,6 +184,7 @@ export default function TicketSim() {
 
   const start = () => {
     seenEvents.current = new Set();
+    update((p) => clearSession(p, 'sim:tickets:tr:'));
     setTickets(buildShift(Date.now() % 1e9, difficulty, data.tickets as TicketDef[], data.events as TicketDef[]));
     setNow(0);
     setPaused(false);
@@ -319,6 +335,7 @@ export default function TicketSim() {
 
       {openTicket && (
         <TriagePanel
+          key={openTicket.def.id}
           ticket={openTicket}
           lang={lang}
           onClose={() => setOpen(null)}

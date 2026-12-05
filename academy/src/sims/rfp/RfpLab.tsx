@@ -1,4 +1,3 @@
-import { useMemo, useState } from 'react';
 import { Bar, Button, Card, Choice, Fictional, Page, Pill, Stat, money } from '../../components/ui';
 import data from '../../content/sims/rfp.json';
 import { recordSim } from '../../lib/progress';
@@ -18,7 +17,7 @@ import {
   type SowClause,
   type Weights,
 } from '../../lib/rfp';
-import { useStore } from '../../store';
+import { useSaved, useStore } from '../../store';
 
 const bids = data.bids as Bid[];
 const req = data.requirements;
@@ -27,13 +26,14 @@ const LABEL: Record<string, string> = { price: 'Price', response: 'Response SLA'
 
 export default function RfpLab() {
   const { update } = useStore();
-  const [step, setStep] = useState(0);
-  const [sow, setSow] = useState<string[]>([]);
-  const [w, setW] = useState<Weights>({ price: 20, response: 20, references: 20, insurance: 20, capacity: 20 });
-  const [choice, setChoice] = useState<string | null>(null);
-  const [reasons, setReasons] = useState<number[]>([]);
-  const [renewal, setRenewal] = useState<RenewalChoice | null>(null);
-  const scenario = useMemo(() => rpick(mulberry32(Date.now() % 100000), data.renewals), []);
+  const [step, setStep] = useSaved('sim:rfp:step', 0);
+  const [sow, setSow] = useSaved<string[]>('sim:rfp:sow', []);
+  const [w, setW] = useSaved<Weights>('sim:rfp:w', { price: 20, response: 20, references: 20, insurance: 20, capacity: 20 });
+  const [choice, setChoice] = useSaved<string | null>('sim:rfp:choice', null);
+  const [reasons, setReasons] = useSaved<number[]>('sim:rfp:reasons', []);
+  const [renewal, setRenewal] = useSaved<RenewalChoice | null>('sim:rfp:renewal', null);
+  const [scenarioIdx] = useSaved('sim:rfp:scenario', () => data.renewals.indexOf(rpick(mulberry32(Date.now() % 100000), data.renewals)));
+  const scenario = data.renewals[scenarioIdx] ?? data.renewals[0];
   const sum = CRITERIA.reduce((s, c) => s + w[c], 0);
   const cs = criterionScores(bids, req);
   const mine = rankBids(bids, req, w);

@@ -45,6 +45,10 @@ export interface Progress {
   job?: Record<string, JobAnswer>;
   /** Writing Lab and mock-interview graded attempts. */
   graded?: GradedAttempt[];
+  /** Autosaved in-progress state of every screen (answers typed, simulator runs, timers), keyed by screen. */
+  session?: Record<string, unknown>;
+  /** The last activity opened, for "pick up where you left off". */
+  lastRoute?: { route: string; label: string; at: string };
 }
 
 export interface JobAnswer {
@@ -191,9 +195,66 @@ export function saveProgress(p: Progress, storage: Pick<Storage, 'setItem'> | un
   }
 }
 
-/** Choose the copy to keep when local and synced progress differ: the most recently updated wins. */
-export function newerProgress(a: Progress | null, b: Progress | null): Progress | null {
-  if (!a) return b;
-  if (!b) return a;
-  return (a.updatedAt ?? a.createdAt) >= (b.updatedAt ?? b.createdAt) ? a : b;
+/** A copy that has never been changed (fresh install, or storage the device cleared). */
+export const isBlank = (p: Progress) => !p.updatedAt;
+
+function unionRecord<T>(older: Record<string, T> | undefined, newer: Record<string, T> | undefined): Record<string, T> {
+  return { ...(older ?? {}), ...(newer ?? {}) };
+}
+function unionBy<T>(a: T[] | undefined, b: T[] | undefined, key: (x: T) => string): T[] {
+  const seen = new Map<string, T>();
+  for (const x of [...(a ?? []), ...(b ?? [])]) seen.set(key(x), x);
+  return [...seen.values()];
+}
+
+/** Combine two copies without losing anything: every entry from both, `newer` winning where both have one. */
+export function mergeProgress(older: Progress, newer: Progress): Progress {
+  const sims: Progress['sims'] = { ...older.sims };
+  for (const [id, s] of Object.entries(newer.sims)) {
+    const o = sims[id];
+    sims[id] = o ? { best: Math.max(o.best, s.best), runs: unionBy(o.runs, s.runs, (r) => r.at).sort((x, y) => x.at.localeCompare(y.at)).slice(-20) } : s;
+  }
+  const lastDay = [older.streak.lastDay, newer.streak.lastDay].filter(Boolean).sort().pop() ?? null;
+  const streakFrom = newer.streak.lastDay === lastDay ? newer.streak : older.streak;
+  return {
+    ...older,
+    ...newer,
+    createdAt: older.createdAt < newer.createdAt ? older.createdAt : newer.createdAt,
+    xp: Math.max(older.xp, newer.xp),
+    streak: { current: streakFrom.current, best: Math.max(older.streak.best, newer.streak.best), lastDay },
+    activeDays: [...new Set([...older.activeDays, ...newer.activeDays])].sort(),
+    lessons: unionRecord(older.lessons, newer.lessons),
+    sims,
+    cards: unionRecord(older.cards, newer.cards),
+    questions: unionRecord(older.questions, newer.questions),
+    stories: newer.stories ?? older.stories,
+    cases: unionBy(older.cases, newer.cases, (c) => c.caseId + c.at),
+    caseDrafts: unionRecord(older.caseDrafts, newer.caseDrafts),
+    plan: { startDate: newer.plan.startDate ?? older.plan.startDate, done: [...new Set([...older.plan.done, ...newer.plan.done])] },
+    portfolioGame: newer.portfolioGame ?? older.portfolioGame,
+    job: unionRecord(older.job, newer.job),
+    graded: unionBy(older.graded, newer.graded, (g) => g.kind + g.ref + g.at),
+    session: unionRecord(older.session, newer.session),
+    lastRoute: [older.lastRoute, newer.lastRoute].filter(Boolean).sort((a, b) => a!.at.localeCompare(b!.at)).pop(),
+  };
+}
+
+/**
+ * Decide what to keep when this device's copy meets the synced copy.
+ * - The device started blank (new install, or the app cleared its storage): never let it erase the synced copy.
+ *   Anything done on the device since opening is merged on top of it.
+ * - Both are real copies: the more recently changed one wins whole, so a deliberate redo or reset on one device sticks.
+ */
+export function reconcile(local: Progress, localStartedBlank: boolean, remote: Progress | null): Progress {
+  if (!remote) return local;
+  if (localStartedBlank) return isBlank(local) ? remote : { ...mergeProgress(remote, local), updatedAt: local.updatedAt };
+  if (isBlank(remote)) return local;
+  return (local.updatedAt ?? '') >= (remote.updatedAt ?? '') ? local : remote;
+}
+
+/** Drop autosaved state for keys starting with `prefix` (when an activity is finished or restarted). */
+export function clearSession(p: Progress, prefix: string): Progress {
+  if (!p.session) return p;
+  const session = Object.fromEntries(Object.entries(p.session).filter(([k]) => !k.startsWith(prefix)));
+  return { ...p, session };
 }

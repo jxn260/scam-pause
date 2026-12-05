@@ -1,11 +1,11 @@
-import { useMemo, useState } from 'react';
+import { useMemo } from 'react';
 import { Bar, Button, Card, Choice, Fictional, Page, Pill, Stat, money, pct, scoreTone } from '../../components/ui';
 import { TimerCard, fmtSec, useCountdown } from '../../components/Timer';
 import austin from '../../content/cases/austin.json';
 import houston from '../../content/cases/houston.json';
 import { RUBRIC, analyzeIssues, analyzeRenewals, generateCase, gradeAnswer, mathScore, modelAnswer, rootCauseScore, slideTitleIssues, type CaseData, type IssuesCase, type RenewalsCase } from '../../lib/cases';
 import { recordSim } from '../../lib/progress';
-import { useStore } from '../../store';
+import { useSaved, useStore } from '../../store';
 
 function loadCase(id: string | undefined): CaseData | null {
   if (id === 'austin') return austin as IssuesCase;
@@ -213,11 +213,11 @@ function RenewalsModel({ c }: { c: RenewalsCase }) {
 export default function CaseStudio({ param }: { param?: string }) {
   const c = useMemo(() => loadCase(param), [param]);
   const { progress, update } = useStore();
-  const [tab, setTab] = useState<Tab>('Brief');
-  const [rubric, setRubric] = useState<Record<string, number>>({});
-  const [submitted, setSubmitted] = useState(false);
-  const [slideIdx, setSlideIdx] = useState(0);
-  const pres = useCountdown(10 * 60);
+  const [tab, setTab] = useSaved<Tab>(`case:${param}:tab`, 'Brief');
+  const [rubric, setRubric] = useSaved<Record<string, number>>(`case:${param}:rubric`, {});
+  const [submitted, setSubmitted] = useSaved(`case:${param}:submitted`, false);
+  const [slideIdx, setSlideIdx] = useSaved(`case:${param}:slide`, 0);
+  const pres = useCountdown(10 * 60, `case:${param}:present`);
   if (!c) return <Page title="Case not found" back="/case">Unknown case.</Page>;
   const id = c.id;
   const draft = progress.caseDrafts[id] ?? { scratch: '', slides: Array(8).fill(''), notes: Array(8).fill(''), answers: {} };
@@ -249,7 +249,7 @@ export default function CaseStudio({ param }: { param?: string }) {
 
       {tab === 'Prep' && (
         <>
-          <TimerCard label="Prep timer" presets={[45, 50, 60]} defaultMin={45} />
+          <TimerCard label="Prep timer" presets={[45, 50, 60]} defaultMin={45} saveKey={`case:${param}:prep`} />
           <h3 className="mb-1 mt-4 font-semibold">Scratchpad</h3>
           <p className="mb-2 text-xs text-slate-500">Saved automatically. A suggested flow: answer first → what's driving it → root causes → plan with owners and dates → money → metrics.</p>
           <textarea value={draft.scratch} onChange={(e) => setDraft({ scratch: e.target.value })} rows={14} className="w-full rounded-xl border border-slate-300 p-3 font-mono text-sm" placeholder="Math, hypotheses, notes…" />

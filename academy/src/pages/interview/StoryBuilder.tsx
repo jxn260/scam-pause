@@ -1,10 +1,10 @@
-import { useState } from 'react';
 import { Button, Card, Choice, Page, Pill, Section, ConfirmButton } from '../../components/ui';
 import { competencies, competencyName, defaultStories } from '../../content';
 import { useStories } from '../../hooks';
 import { storyCoverage } from '../../lib/activities';
 import { addXp } from '../../lib/progress';
-import { useStore } from '../../store';
+import { useSaved, useStore } from '../../store';
+import { clearSession } from '../../lib/progress';
 import type { CompetencyId, StarStory } from '../../types';
 
 const FIELDS = [
@@ -15,7 +15,8 @@ const FIELDS = [
 ] as const;
 
 function Editor({ story, onSave, onCancel, onDelete }: { story: StarStory; onSave: (s: StarStory) => void; onCancel: () => void; onDelete?: () => void }) {
-  const [s, setS] = useState(story);
+  // Unsaved edits autosave as a draft, so closing the app mid-edit loses nothing
+  const [s, setS] = useSaved(`stories:draft:${story.id}`, story);
   const hasPlaceholder = /\[edit[^\]]*\]/i.test(Object.values(s).join(' '));
   return (
     <Card>
@@ -46,10 +47,14 @@ function Editor({ story, onSave, onCancel, onDelete }: { story: StarStory; onSav
 export default function StoryBuilder() {
   const { update } = useStore();
   const stories = useStories();
-  const [editing, setEditing] = useState<string | null>(null);
+  const [editing, setEditing] = useSaved<string | null>('stories:editing', null);
   const all = competencies.map((c) => c.id).filter((c) => c !== 'interview') as CompetencyId[];
   const cov = storyCoverage(stories, all);
-  const save = (list: StarStory[]) => update((p, day) => addXp({ ...p, stories: list }, 5, day));
+  const save = (list: StarStory[]) => update((p, day) => addXp(clearSession({ ...p, stories: list }, 'stories:draft:'), 5, day));
+  const close = () => {
+    update((p) => clearSession(p, 'stories:draft:'));
+    setEditing(null);
+  };
 
   if (editing) {
     const existing = stories.find((s) => s.id === editing);
@@ -57,10 +62,11 @@ export default function StoryBuilder() {
     return (
       <Page title={existing ? 'Edit story' : 'New story'} back="/interview/stories">
         <Editor
+          key={editing}
           story={existing ?? blank}
-          onCancel={() => setEditing(null)}
-          onDelete={existing ? () => { save(stories.filter((s) => s.id !== editing)); setEditing(null); } : undefined}
-          onSave={(s) => { save(existing ? stories.map((x) => (x.id === s.id ? s : x)) : [...stories, s]); setEditing(null); }}
+          onCancel={close}
+          onDelete={existing ? () => { save(stories.filter((s) => s.id !== editing)); close(); } : undefined}
+          onSave={(s) => { save(existing ? stories.map((x) => (x.id === s.id ? s : x)) : [...stories, s]); close(); }}
         />
       </Page>
     );

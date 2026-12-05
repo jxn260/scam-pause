@@ -4,15 +4,15 @@ import { aiAvailable, gradeWritten, interviewRequest, type GradeResult } from '.
 import { Button, Card, Markdown, Page, Pill } from '../../components/ui';
 import { fmtSec, useCountdown } from '../../components/Timer';
 import { competencyName, questions } from '../../content';
-import { addXp } from '../../lib/progress';
-import { useStore } from '../../store';
+import { addXp, clearSession } from '../../lib/progress';
+import { useSaved, useStore } from '../../store';
 import type { InterviewQuestion } from '../../types';
 
 const TYPES = ['all', 'property', 'behavioral', 'situational', 'technical'] as const;
 
 function Drill({ q, onNext }: { q: InterviewQuestion; onNext: () => void }) {
   const { progress, update } = useStore();
-  const [reveal, setReveal] = useState(false);
+  const [reveal, setReveal] = useSaved(`q:${q.id}:reveal`, false);
   const timer = useCountdown(q.type === 'technical' ? 180 : 120);
   const prev = progress.questions[q.id];
   const rate = (n: number, next = true) => {
@@ -23,8 +23,8 @@ function Drill({ q, onNext }: { q: InterviewQuestion; onNext: () => void }) {
   useEffect(() => {
     aiAvailable().then(setAi);
   }, []);
-  const [text, setText] = useState('');
-  const [grade, setGrade] = useState<GradeResult | null>(null);
+  const [text, setText] = useSaved(`q:${q.id}:text`, '');
+  const [grade, setGrade] = useSaved<GradeResult | null>(`q:${q.id}:grade`, null);
   const [busy, setBusy] = useState(false);
   const ctl = useRef<AbortController | null>(null);
   const gradeIt = async () => {
@@ -100,29 +100,43 @@ function Drill({ q, onNext }: { q: InterviewQuestion; onNext: () => void }) {
 
 export default function QuestionBank() {
   const { progress } = useStore();
-  const [type, setType] = useState<(typeof TYPES)[number]>('property');
-  const [mode, setMode] = useState<'weakest' | 'order'>('weakest');
-  const [i, setI] = useState(0);
-  const list = useMemo(() => {
+  const [type, setType] = useSaved<(typeof TYPES)[number]>('qbank:type', 'property');
+  const [mode, setMode] = useSaved<'weakest' | 'order'>('qbank:mode', 'weakest');
+  const { update } = useStore();
+  // The list order is frozen when you pick a filter, and saved, so reopening lands on the same question
+  const [order, setOrder] = useSaved<{ f: string; ids: string[] } | null>('qbank:order', null);
+  const f = `${type}:${mode}`;
+  const [currentId, setCurrentId] = useSaved<string | null>('qbank:current', null);
+  const computed = useMemo(() => {
     const qs = questions.filter((q) => type === 'all' || q.type === type);
     if (mode === 'order') return qs;
     // unpracticed first, then lowest-rated
     return [...qs].sort((a, b) => (progress.questions[a.id]?.rating ?? 0) - (progress.questions[b.id]?.rating ?? 0));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [type, mode]);
-  const q = list[i % Math.max(1, list.length)];
+  const list = order?.f === f ? order.ids.map((id) => questions.find((q) => q.id === id)).filter((q): q is (typeof questions)[number] => !!q) : computed;
+  useEffect(() => {
+    if (order?.f !== f) setOrder({ f, ids: computed.map((q) => q.id) });
+  }, [order, f, computed, setOrder]);
+  const i = Math.max(0, list.findIndex((q) => q.id === currentId));
+  const q = list[i];
+  const setI = (n: number) => {
+    const nextQ = list[((n % list.length) + list.length) % list.length];
+    if (q) update((p) => clearSession(p, `q:${q.id}:`)); // moving on: the next visit to this question starts fresh
+    setCurrentId(nextQ?.id ?? null);
+  };
   return (
     <Page title="Question bank" back="/interview">
       <div className="-mx-4 mb-2 flex gap-1 overflow-x-auto px-4 pb-1">
         {TYPES.map((t) => (
-          <button key={t} onClick={() => { setType(t); setI(0); }} className={`min-h-10 shrink-0 rounded-full px-3.5 text-sm capitalize ${type === t ? 'bg-slate-800 text-white' : 'bg-white ring-1 ring-slate-200'}`}>{t}</button>
+          <button key={t} onClick={() => { setType(t); setCurrentId(null); }} className={`min-h-10 shrink-0 rounded-full px-3.5 text-sm capitalize ${type === t ? 'bg-slate-800 text-white' : 'bg-white ring-1 ring-slate-200'}`}>{t}</button>
         ))}
       </div>
       <div className="mb-3 flex items-center justify-between text-sm text-slate-500">
-        <span>Question {(i % Math.max(1, list.length)) + 1} of {list.length}</span>
-        <button className="text-brand-700" onClick={() => setMode(mode === 'weakest' ? 'order' : 'weakest')}>{mode === 'weakest' ? 'Weakest first' : 'In order'} ⇄</button>
+        <span>Question {i + 1} of {list.length}</span>
+        <button className="text-brand-700" onClick={() => { setMode(mode === 'weakest' ? 'order' : 'weakest'); setCurrentId(null); }}>{mode === 'weakest' ? 'Weakest first' : 'In order'} ⇄</button>
       </div>
-      {q ? <Drill key={q.id + i} q={q} onNext={() => setI(i + 1)} /> : <Card>No questions.</Card>}
+      {q ? <Drill key={q.id} q={q} onNext={() => setI(i + 1)} /> : <Card>No questions.</Card>}
       <Button variant="ghost" className="mt-2 w-full" onClick={() => setI(i + 1)}>Skip ›</Button>
     </Page>
   );

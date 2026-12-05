@@ -5,9 +5,9 @@ import { fmtSec } from '../../components/Timer';
 import { competencyName, jobsim } from '../../content';
 import { gradeCalc, gradeDecision, gradeMulti, gradeRank, timeFactor } from '../../lib/jobsim';
 import { gradeWritten, type GradeResult } from '../../lib/ai';
-import { addXp, type JobAnswer } from '../../lib/progress';
+import { addXp, clearSession, type JobAnswer } from '../../lib/progress';
 import { mulberry32, shuffle } from '../../lib/rng';
-import { navigate, useStore } from '../../store';
+import { navigate, useSaved, useStore } from '../../store';
 import type { JobTask } from '../../types';
 
 export const CHANNEL_ICON: Record<JobTask['channel'], string> = { email: '✉️', ticket: '🎫', call: '📞', text: '💬', report: '📊', meeting: '👥', site: '📍' };
@@ -18,20 +18,23 @@ function hashSeed(s: string) {
   return h >>> 0;
 }
 
-function useElapsed(running: boolean) {
-  const [sec, setSec] = useState(0);
+/** Time spent on a task. Autosaved, and only counts while the task is on screen and the app is open. */
+function useElapsed(key: string, running: boolean) {
+  const [sec, setSec] = useSaved(key, 0);
   useEffect(() => {
     if (!running) return;
-    const t = window.setInterval(() => setSec((s) => s + 1), 1000);
+    const t = window.setInterval(() => {
+      if (document.visibilityState === 'visible') setSec((s) => s + 1);
+    }, 1000);
     return () => window.clearInterval(t);
-  }, [running]);
+  }, [running, setSec]);
   return sec;
 }
 
 type Saver = (answer: unknown, raw: number, extra?: Partial<JobAnswer>) => void;
 
 function DecisionInput({ t, done, save }: { t: Extract<JobTask, { kind: 'decision' }>; done?: JobAnswer; save: Saver }) {
-  const [pick, setPick] = useState<number | null>(null);
+  const [pick, setPick] = useSaved<number | null>(`job:${t.id}:pick`, null);
   const chosen = done ? (done.answer as number) : null;
   const best = Math.max(...t.options.map((o) => o.points));
   return (
@@ -53,7 +56,7 @@ function DecisionInput({ t, done, save }: { t: Extract<JobTask, { kind: 'decisio
 }
 
 function MultiInput({ t, done, save }: { t: Extract<JobTask, { kind: 'multi' }>; done?: JobAnswer; save: Saver }) {
-  const [picked, setPicked] = useState<number[]>([]);
+  const [picked, setPicked] = useSaved<number[]>(`job:${t.id}:picked`, []);
   const chosen = done ? (done.answer as number[]) : picked;
   return (
     <div className="space-y-2">
@@ -76,7 +79,7 @@ function MultiInput({ t, done, save }: { t: Extract<JobTask, { kind: 'multi' }>;
 
 function RankInput({ t, done, save }: { t: Extract<JobTask, { kind: 'rank' }>; done?: JobAnswer; save: Saver }) {
   const shown = useMemo(() => shuffle(mulberry32(hashSeed(t.id)), t.items), [t]);
-  const [seq, setSeq] = useState<string[]>([]);
+  const [seq, setSeq] = useSaved<string[]>(`job:${t.id}:seq`, []);
   if (done) {
     const yours = done.answer as string[];
     return (
@@ -115,7 +118,7 @@ function RankInput({ t, done, save }: { t: Extract<JobTask, { kind: 'rank' }>; d
 }
 
 function CalcInput({ t, done, save }: { t: Extract<JobTask, { kind: 'calc' }>; done?: JobAnswer; save: Saver }) {
-  const [v, setV] = useState('');
+  const [v, setV] = useSaved(`job:${t.id}:value`, '');
   const num = Number(v.replace(/[$,%\s]/g, ''));
   return (
     <div className="space-y-2">
@@ -140,17 +143,10 @@ function CalcInput({ t, done, save }: { t: Extract<JobTask, { kind: 'calc' }>; d
 }
 
 function WriteInput({ t, done, save, situation }: { t: Extract<JobTask, { kind: 'write' }>; done?: JobAnswer; save: Saver; situation: string }) {
-  const { progress, update } = useStore();
-  const draftKey = `job:${t.id}`;
-  const [text, setText] = useState<string>(() => (done ? String(done.answer) : ((progress.caseDrafts[draftKey]?.scratch as string | undefined) ?? '')));
+  const [draft, setText] = useSaved(`job:${t.id}:text`, '');
+  const text = done ? String(done.answer) : draft;
   const [busy, setBusy] = useState(false);
   const ctl = useRef<AbortController | null>(null);
-  // Keep a draft so nothing is lost when switching devices or tabs
-  useEffect(() => {
-    if (done) return;
-    const h = window.setTimeout(() => update((p) => ({ ...p, caseDrafts: { ...p.caseDrafts, [draftKey]: { scratch: text, slides: [], answers: {} } } })), 800);
-    return () => window.clearTimeout(h);
-  }, [text, done, draftKey, update]);
 
   const submit = async () => {
     setBusy(true);
@@ -201,7 +197,7 @@ export default function JobTaskPage({ param }: { param?: string }) {
   const idx = tasks.findIndex((x) => x.id === param);
   const t = tasks[idx];
   const done = t ? progress.job?.[t.id] : undefined;
-  const elapsed = useElapsed(!done);
+  const elapsed = useElapsed(`job:${param}:seconds`, !done);
   if (!t) return <Page title="Task not found" back="/job"><Card>That task doesn't exist.</Card></Page>;
 
   const situation = [t.from ? `From: ${t.from}` : '', t.brief, ...(t.facts ?? []).map((f) => `${f.label}: ${f.value}`)].filter(Boolean).join('\n');
@@ -210,7 +206,8 @@ export default function JobTaskPage({ param }: { param?: string }) {
     const score = Math.round(raw * tf);
     const a: JobAnswer = { answer, score, gradedBy: 'auto', seconds: elapsed, at: new Date().toISOString(), ...extra };
     if (tf < 1) a.feedback = `${a.feedback ? a.feedback + '\n\n' : ''}Time: you took ${fmtSec(elapsed)} against a ${t.targetMinutes}-minute target, so the score is ×${tf}.`;
-    update((p, day) => addXp({ ...p, job: { ...(p.job ?? {}), [t.id]: a } }, 10 + Math.round(score / 5), day));
+    // The answer is final now: drop its autosaved draft and timer
+    update((p, day) => addXp(clearSession({ ...p, job: { ...(p.job ?? {}), [t.id]: a } }, `job:${t.id}:`), 10 + Math.round(score / 5), day));
   };
   const next = tasks[idx + 1];
   const target = t.targetMinutes ? t.targetMinutes * 60 : 0;
@@ -258,7 +255,7 @@ export default function JobTaskPage({ param }: { param?: string }) {
           {t.kind !== 'write' && done.feedback && <p className="mt-2 whitespace-pre-line text-sm text-slate-600">{done.feedback}</p>}
           <div className="mt-3 grid gap-2">
             {next ? <Button onClick={() => navigate(`/job/${next.id}`)}>Next task ›</Button> : <Button onClick={() => navigate('/job')}>See my scorecard</Button>}
-            <ConfirmButton confirmText="Tap again to clear this answer" onConfirm={() => update((p) => { const j = { ...(p.job ?? {}) }; delete j[t.id]; return { ...p, job: j }; })}>Redo this task</ConfirmButton>
+            <ConfirmButton confirmText="Tap again to clear this answer" onConfirm={() => update((p) => { const j = { ...(p.job ?? {}) }; delete j[t.id]; return clearSession({ ...p, job: j }, `job:${t.id}:`); })}>Redo this task</ConfirmButton>
           </div>
         </Card>
       )}

@@ -1,19 +1,19 @@
-import { useMemo, useState } from 'react';
+import { useMemo } from 'react';
 import { Button, Card, Markdown, Page, Pill, Stat } from '../components/ui';
 import { competencyName, flashcards } from '../content';
 import { dueCards, mastery, reviewCard } from '../lib/flashcards';
 import { addXp, today } from '../lib/progress';
-import { useStore } from '../store';
+import { useSaved, useStore } from '../store';
 
 export default function Flashcards() {
   const { progress, update } = useStore();
-  const [tag, setTag] = useState<'all' | 'term' | 'metric' | 'formula' | 'spanish'>('all');
+  const [tag, setTag] = useSaved<'all' | 'term' | 'metric' | 'formula' | 'spanish'>('cards:tag', 'all');
   const day = today();
   const pool = flashcards.filter((c) => tag === 'all' || c.tag === tag);
   // Freeze the session queue when it starts so reviewed cards don't reshuffle mid-session
-  const [session, setSession] = useState<string[] | null>(null);
-  const [i, setI] = useState(0);
-  const [flipped, setFlipped] = useState(false);
+  const [session, setSession] = useSaved<string[] | null>('cards:session', null);
+  const [i, setI] = useSaved('cards:i', 0);
+  const [flipped, setFlipped] = useSaved('cards:flipped', false);
   const due = useMemo(() => dueCards(pool, progress.cards, day, 20), [pool, progress.cards, day]);
   const m = Math.round(mastery(flashcards.map((c) => c.id), progress.cards) * 100);
 

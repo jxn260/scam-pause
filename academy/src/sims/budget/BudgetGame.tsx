@@ -1,11 +1,10 @@
-import { useState } from 'react';
 import { Bar, Button, Card, Choice, Fictional, Page, Pill, Stat, money } from '../../components/ui';
 import data from '../../content/sims/budget.json';
 import { recordSim } from '../../lib/progress';
 import { auditInvoice, budgetGameScore, budgetLanding, correctPayable, poDecision, scoreAudit, type Invoice, type InvoiceError, type Po, type PoDecision, type PoRequest } from '../../lib/budget';
 
 const POS = data.pos as unknown as Po[];
-import { useStore } from '../../store';
+import { useSaved, useStore } from '../../store';
 
 type PoItem = PoRequest & { kind: 'po'; vendor: string; text: string };
 type InvItem = Invoice & { kind: 'invoice'; vendor: string };
@@ -23,11 +22,11 @@ interface Result {
 
 export default function BudgetGame() {
   const { update } = useStore();
-  const [i, setI] = useState(-1);
-  const [approvals, setApprovals] = useState<{ category: string; amount: number; exception: boolean }[]>([]);
-  const [results, setResults] = useState<Result[]>([]);
-  const [flags, setFlags] = useState<InvoiceError[]>([]);
-  const [feedback, setFeedback] = useState<Result | null>(null);
+  const [i, setI] = useSaved('sim:budget:i', -1);
+  const [approvals, setApprovals] = useSaved<{ category: string; amount: number; exception: boolean }[]>('sim:budget:approvals', []);
+  const [results, setResults] = useSaved<Result[]>('sim:budget:results', []);
+  const [flags, setFlags] = useSaved<InvoiceError[]>('sim:budget:flags', []);
+  const [feedback, setFeedback] = useSaved<Result | null>('sim:budget:feedback', null);
 
   const spent = (cat: string) => (data.categories.find((c) => c.id === cat)?.committed ?? 0) + approvals.filter((a) => a.category === cat).reduce((s, a) => s + a.amount, 0);
   const remaining = (cat: string) => (data.categories.find((c) => c.id === cat)?.budget ?? 0) - spent(cat);

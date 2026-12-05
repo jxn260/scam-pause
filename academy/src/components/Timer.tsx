@@ -1,12 +1,28 @@
 import { useEffect, useRef, useState } from 'react';
 import { Button } from './ui';
+import { useSaved } from '../store';
 
-export function useCountdown(initialSec: number) {
-  const [total, setTotal] = useState(initialSec);
-  const [elapsed, setElapsed] = useState(0);
+/** A pausable countdown. With saveKey it autosaves, and comes back paused at the same time after the app is closed. */
+export function useCountdown(initialSec: number, saveKey?: string) {
+  const [saved, setSaved] = useSaved(saveKey ? `timer:${saveKey}` : '', { total: initialSec, elapsed: 0 });
+  const [total, setTotal] = useState(saveKey ? saved.total : initialSec);
+  const [elapsed, setElapsed] = useState(saveKey ? saved.elapsed : 0);
   const [running, setRunning] = useState(false);
   const startRef = useRef<number | null>(null);
-  const baseRef = useRef(0);
+  const baseRef = useRef(saveKey ? saved.elapsed : 0);
+  const lastSave = useRef(0);
+  useEffect(() => {
+    if (!saveKey) return;
+    if (!running || Date.now() - lastSave.current > 2000) {
+      lastSave.current = Date.now();
+      setSaved({ total, elapsed: Math.round(elapsed) });
+    }
+  }, [saveKey, total, elapsed, running, setSaved]);
+  useEffect(() => {
+    const hide = () => document.visibilityState === 'hidden' && setRunning(false);
+    document.addEventListener('visibilitychange', hide);
+    return () => document.removeEventListener('visibilitychange', hide);
+  }, []);
   useEffect(() => {
     if (!running) return;
     startRef.current = Date.now();
@@ -31,8 +47,8 @@ export const fmtSec = (s: number) => {
   return `${neg ? '-' : ''}${Math.floor(a / 60)}:${String(a % 60).padStart(2, '0')}`;
 };
 
-export function TimerCard({ label, presets, defaultMin }: { label: string; presets: number[]; defaultMin: number }) {
-  const t = useCountdown(defaultMin * 60);
+export function TimerCard({ label, presets, defaultMin, saveKey }: { label: string; presets: number[]; defaultMin: number; saveKey?: string }) {
+  const t = useCountdown(defaultMin * 60, saveKey);
   const over = t.remaining < 0;
   return (
     <div className={`rounded-2xl border p-4 ${over ? 'border-rose-300 bg-rose-50' : 'border-slate-200 bg-white'}`}>

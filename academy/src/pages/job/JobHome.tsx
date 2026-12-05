@@ -2,6 +2,7 @@ import { Bar, Card, ConfirmButton, Fictional, LinkCard, Markdown, Page, Pill, Se
 import { allLessons, competencyName, jobsim } from '../../content';
 import { scorecard, VERDICT_TEXT } from '../../lib/jobsim';
 import { useStore, link } from '../../store';
+import { clearSession } from '../../lib/progress';
 import { CHANNEL_ICON } from './JobTask';
 
 const VERDICT_STYLE = {
@@ -114,7 +115,7 @@ export default function JobHome() {
       })}
 
       {sc.completed > 0 && (
-        <ConfirmButton className="w-full" confirmText="Tap again to clear the whole week" onConfirm={() => update((p) => ({ ...p, job: {} }))}>
+        <ConfirmButton className="w-full" confirmText="Tap again to clear the whole week" onConfirm={() => update((p) => clearSession({ ...p, job: {} }, 'job:'))}>
           Retake the whole week
         </ConfirmButton>
       )}

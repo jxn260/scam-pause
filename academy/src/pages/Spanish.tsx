@@ -1,14 +1,14 @@
-import { useMemo, useState } from 'react';
+import { useMemo } from 'react';
 import { Button, Card, Choice, Page, Pill, Stat } from '../components/ui';
 import { spanish } from '../content';
-import { recordSim } from '../lib/progress';
+import { clearSession, recordSim } from '../lib/progress';
 import { roleplayScore } from '../lib/quiz';
-import { useStore } from '../store';
+import { useSaved, useStore } from '../store';
 import type { Roleplay } from '../types';
 
 function RoleplayRunner({ rp, onDone }: { rp: Roleplay; onDone: (score: number) => void }) {
-  const [step, setStep] = useState(0);
-  const [picks, setPicks] = useState<Record<number, number[]>>({}); // turn index → option indexes tried
+  const [step, setStep] = useSaved(`spanish:rp:${rp.id}:step`, 0);
+  const [picks, setPicks] = useSaved<Record<number, number[]>>(`spanish:rp:${rp.id}:picks`, {}); // turn index → option indexes tried
   const visible = rp.turns.slice(0, step + 1);
   const cur = rp.turns[step];
   const youTurns = rp.turns.map((t, i) => (t.speaker === 'you' ? i : -1)).filter((i) => i >= 0);
@@ -52,11 +52,16 @@ function RoleplayRunner({ rp, onDone }: { rp: Roleplay; onDone: (score: number) 
 
 export default function Spanish() {
   const { update, progress } = useStore();
-  const [tab, setTab] = useState<'glossary' | 'phrases' | 'roleplay'>('roleplay');
-  const [q, setQ] = useState('');
-  const [cat, setCat] = useState('all');
-  const [rp, setRp] = useState<Roleplay | null>(null);
-  const [result, setResult] = useState<number | null>(null);
+  const [tab, setTab] = useSaved<'glossary' | 'phrases' | 'roleplay'>('spanish:tab', 'roleplay');
+  const [q, setQ] = useSaved('spanish:q', '');
+  const [cat, setCat] = useSaved('spanish:cat', 'all');
+  const [rpId, setRpId] = useSaved<string | null>('spanish:rp', null);
+  const rp = spanish.roleplays.find((r) => r.id === rpId) ?? null;
+  const setRp = (r: Roleplay | null) => {
+    if (r) update((p) => clearSession(p, `spanish:rp:${r.id}:`));
+    setRpId(r?.id ?? null);
+  };
+  const [result, setResult] = useSaved<number | null>('spanish:result', null);
   const cats = useMemo(() => ['all', ...new Set(spanish.glossary.map((g) => g.category))], []);
   const gl = spanish.glossary.filter((g) => (cat === 'all' || g.category === cat) && (!q || `${g.en} ${g.es}`.toLowerCase().includes(q.toLowerCase())));
 
@@ -64,7 +69,7 @@ export default function Spanish() {
     return (
       <Page title={rp.title} back="/spanish">
         {result === null ? (
-          <RoleplayRunner rp={rp} onDone={(s) => { setResult(s); update((p, day) => recordSim(p, 'spanish', s, day, rp.id)); }} />
+          <RoleplayRunner key={rp.id} rp={rp} onDone={(s) => { setResult(s); update((p, day) => recordSim(p, 'spanish', s, day, rp.id)); }} />
         ) : (
           <>
             <Stat label="First-try accuracy" value={`${result}%`} />

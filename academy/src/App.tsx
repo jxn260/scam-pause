@@ -1,10 +1,12 @@
 import { lazy, Suspense, type ComponentType } from 'react';
-import { StoreProvider, useRoute, link } from './store';
+import { useEffect } from 'react';
+import { StoreProvider, useRoute, useStore, link } from './store';
 import Dashboard from './pages/Dashboard';
 import { LearnPage, ModulePage } from './pages/Learn';
 import LessonPage from './pages/Lesson';
 import PracticePage from './pages/Practice';
 import MorePage from './pages/More';
+import { findLesson, jobsim } from './content';
 
 const TicketSim = lazy(() => import('./sims/tickets/TicketSim'));
 const SiteVisitSim = lazy(() => import('./sims/sitevisit/SiteVisitSim'));
@@ -83,13 +85,35 @@ const TABS = [
   { href: '/more', label: 'More', icon: '☰', match: (r: string) => /^\/(more|flashcards|plan|spanish|settings|data|coverage|writing)/.test(r) },
 ];
 
+// Screens worth resuming, with a label for the "pick up where you left off" card
+function resumeLabel(route: string): string | null {
+  const [, a, b] = route.split('/');
+  if (a === 'job' && b) {
+    const t = jobsim?.tasks.find((x) => x.id === b);
+    return t ? `First week, Day ${t.day}: ${t.title}` : null;
+  }
+  if (a === 'lesson' && b) return findLesson(b)?.title ?? null;
+  if (a === 'sim' && b) return { tickets: 'Ticket Queue', sitevisit: 'Site Visit', rfp: 'RFP & Vendor Lab', budget: 'Budget & Invoice Audit', portfolio: 'Host Portfolio' }[b] ?? null;
+  if (a === 'case' && b) return `Case study: ${b.charAt(0).toUpperCase() + b.slice(1)}`;
+  if (a === 'interview' && b) return b === 'questions' ? 'Interview question bank' : b === 'stories' ? 'STAR stories' : null;
+  if (a === 'flashcards') return 'Flashcards';
+  if (a === 'spanish') return 'Spanish practice';
+  return null;
+}
+
 function Shell() {
   const route = useRoute();
+  const { sync, update } = useStore();
   const { C, param } = match(route);
+  const ready = sync !== 'connecting' || route === '/';
+  useEffect(() => {
+    const label = resumeLabel(route);
+    if (label && ready) update((p) => (p.lastRoute?.route === route ? p : { ...p, lastRoute: { route, label, at: new Date().toISOString() } }));
+  }, [route, ready, update]);
   return (
     <div className="min-h-dvh bg-slate-50 lg:pl-56">
       <Suspense fallback={<div className="p-8 text-center text-slate-400">Loading…</div>}>
-        <C key={route} param={param} />
+        {ready ? <C key={route} param={param} /> : <div className="p-8 text-center text-slate-400">Loading your progress…</div>}
       </Suspense>
       <nav className="safe-bottom fixed inset-x-0 bottom-0 z-30 border-t border-slate-200 bg-white/95 backdrop-blur lg:inset-y-0 lg:right-auto lg:w-56 lg:border-r lg:border-t-0">
         <div className="hidden px-5 pb-4 pt-6 lg:block">

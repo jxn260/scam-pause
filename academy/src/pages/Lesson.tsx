@@ -1,20 +1,20 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef } from 'react';
 import { Button, Card, Choice, Markdown, Page, Pill } from '../components/ui';
 import { allLessons, competencyName, findLesson } from '../content';
-import { useStore, navigate } from '../store';
-import { recordLesson } from '../lib/progress';
+import { useSaved, useStore, navigate } from '../store';
+import { clearSession, recordLesson } from '../lib/progress';
 import { checkScore, scoreOrder } from '../lib/quiz';
 import { mulberry32, shuffle } from '../lib/rng';
 import type { CheckQuestion } from '../types';
 
-function OrderQuestion({ q, onDone }: { q: Extract<CheckQuestion, { type: 'order' }>; onDone: (score: number) => void }) {
+function OrderQuestion({ q, onDone, k }: { q: Extract<CheckQuestion, { type: 'order' }>; onDone: (score: number) => void; k: string }) {
   const shuffled = useMemo(() => {
     let s = shuffle(mulberry32(q.items.length * 7919 + q.prompt.length), q.items);
     if (s.every((x, i) => x === q.items[i])) s = [...s].reverse();
     return s;
   }, [q]);
-  const [picked, setPicked] = useState<string[]>([]);
-  const [submitted, setSubmitted] = useState(false);
+  const [picked, setPicked] = useSaved<string[]>(`${k}:picked`, []);
+  const [submitted, setSubmitted] = useSaved(`${k}:submitted`, false);
   const remaining = shuffled.filter((x) => !picked.includes(x));
   return (
     <div>
@@ -67,8 +67,8 @@ function OrderQuestion({ q, onDone }: { q: Extract<CheckQuestion, { type: 'order
   );
 }
 
-function ChoiceQuestion({ q, onDone }: { q: Extract<CheckQuestion, { type: 'mc' | 'scenario' }>; onDone: (score: number) => void }) {
-  const [sel, setSel] = useState<number | null>(null);
+function ChoiceQuestion({ q, onDone, k }: { q: Extract<CheckQuestion, { type: 'mc' | 'scenario' }>; onDone: (score: number) => void; k: string }) {
+  const [sel, setSel] = useSaved<number | null>(`${k}:sel`, null);
   return (
     <div>
       <div className="space-y-1.5">
@@ -90,8 +90,8 @@ function ChoiceQuestion({ q, onDone }: { q: Extract<CheckQuestion, { type: 'mc' 
   );
 }
 
-export function Quiz({ questions, onComplete }: { questions: CheckQuestion[]; onComplete: (score: number) => void }) {
-  const [scores, setScores] = useState<(number | null)[]>(() => questions.map(() => null));
+export function Quiz({ questions, onComplete, saveKey }: { questions: CheckQuestion[]; onComplete: (score: number) => void; saveKey: string }) {
+  const [scores, setScores] = useSaved<(number | null)[]>(`${saveKey}:scores`, () => questions.map(() => null));
   const done = scores.every((s) => s !== null);
   return (
     <div className="space-y-4">
@@ -105,9 +105,9 @@ export function Quiz({ questions, onComplete }: { questions: CheckQuestion[]; on
           </div>
           <p className="mb-3 font-medium">{q.prompt}</p>
           {q.type === 'order' ? (
-            <OrderQuestion q={q} onDone={(s) => setScores((x) => x.map((v, j) => (j === i ? s : v)))} />
+            <OrderQuestion k={`${saveKey}:q${i}`} q={q} onDone={(s) => setScores((x) => x.map((v, j) => (j === i ? s : v)))} />
           ) : (
-            <ChoiceQuestion q={q} onDone={(s) => setScores((x) => x.map((v, j) => (j === i ? s : v)))} />
+            <ChoiceQuestion k={`${saveKey}:q${i}`} q={q} onDone={(s) => setScores((x) => x.map((v, j) => (j === i ? s : v)))} />
           )}
         </Card>
       ))}
@@ -123,7 +123,26 @@ export function Quiz({ questions, onComplete }: { questions: CheckQuestion[]; on
 export default function LessonPage({ param }: { param?: string }) {
   const lesson = param ? findLesson(param) : undefined;
   const { update, progress } = useStore();
-  const [finished, setFinished] = useState<number | null>(null);
+  const [finished, setFinished] = useSaved<number | null>(`lesson:${param}:finished`, null);
+  // Reading position autosaves: reopening the lesson scrolls back to where you were
+  const [scrollY, setScrollY] = useSaved(`lesson:${param}:scroll`, 0);
+  const restored = useRef(false);
+  useEffect(() => {
+    if (!restored.current) {
+      restored.current = true;
+      if (scrollY > 0) window.setTimeout(() => window.scrollTo(0, scrollY), 50);
+    }
+    let t = 0;
+    const on = () => {
+      window.clearTimeout(t);
+      t = window.setTimeout(() => setScrollY(Math.round(window.scrollY)), 400);
+    };
+    window.addEventListener('scroll', on, { passive: true });
+    return () => {
+      window.clearTimeout(t);
+      window.removeEventListener('scroll', on);
+    };
+  }, [setScrollY]); // eslint-disable-line react-hooks/exhaustive-deps
   if (!lesson) return <Page title="Not found" back="/learn">Lesson not found.</Page>;
   const idx = allLessons.findIndex((l) => l.id === lesson.id);
   const next = allLessons[idx + 1];
@@ -159,16 +178,18 @@ export default function LessonPage({ param }: { param?: string }) {
       <h2 className="mb-2 text-lg font-semibold">Quick check</h2>
       {finished === null ? (
         <Quiz
+          saveKey={`lesson:${lesson.id}:quiz`}
           questions={lesson.check}
           onComplete={(score) => {
             setFinished(score);
-            update((p, day) => recordLesson(p, lesson.id, score, day));
+            update((p, day) => recordLesson(clearSession(p, `lesson:${lesson.id}:quiz`), lesson.id, score, day));
           }}
         />
       ) : (
         <Card className="text-center">
           <div className="text-3xl font-bold">{finished}</div>
           <div className="text-sm text-slate-500">Check score saved</div>
+          <Button variant="ghost" className="mt-1" onClick={() => setFinished(null)}>Retake the quick check</Button>
         </Card>
       )}
 
